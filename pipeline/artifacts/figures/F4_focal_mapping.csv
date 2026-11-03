@@ -2,7 +2,6 @@ step,unit,count,pct_of_llm_methods,applications
 LLM methods (enclose a framework call site),methods,18911,100.0,644
 in a file some test targets,methods,2534,13.4,276
 the focal method of >=1 test,methods,262,1.4,110
-the focal method of >=1 ND test,methods,22,0.1,16
 tests whose focal method is an LLM method,tests,558,,110
 call sites inside a tested LLM method,call sites,296,,110
 framework LLM call sites (for reference),call sites,23990,,644

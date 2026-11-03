@@ -30,7 +30,7 @@ Table: [`F3_frameworks_called.csv`](figures/F3_frameworks_called.csv)
 
 ## F4. How many of the methods that call an LLM are tested?
 
-**262 of 18,911 LLM methods (1.4%, in 110 of 644 applications) are the focal method of some test — 558 tests in all; 22 methods (0.1%) are the focal method of a test that itself calls the model. The other 98.6% of the methods that call an LLM are targeted by no test.**
+**262 of 18,911 LLM methods (1.4%, in 110 of 644 applications) are the focal method of some test — 558 tests in all. The other 98.6% of the methods that call an LLM are targeted by no test.**
 
 ![F4](figures/F4_focal_mapping.png)
 

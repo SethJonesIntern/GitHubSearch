@@ -165,11 +165,12 @@ it; before this F5 counted direct invokers by `(file, line)` and got 18,961 to F
 | LLM methods | 18,911 | 100% | 644 |
 | in a file some test targets | 2,534 | 13.4% | 276 |
 | **the focal method of ≥1 test** | **262** | **1.4%** | **110** |
-| the focal method of ≥1 ND test | 22 | 0.1% | 16 |
 
 534 of 644 apps have no tested LLM method; 4 have all of them tested. Excluding
 `haystack-core-integrations`: 258 of 16,847 (1.5%). The 558 tests and 296 call sites
-behind the 262 stay in `F4_focal_mapping.csv` as counts, never as percentages.
+behind the 262 stay in `F4_focal_mapping.csv` as counts, never as percentages. Whether
+the targeting test also calls the model itself (22 methods, 16 apps) is **not reported**
+(Seth, 2026-11-03): an ND test is a set-aside for the coverage question, not a metric.
 
 Not yet done: hand-check a precision sample of the 391; report with and without
 haystack-core-integrations.

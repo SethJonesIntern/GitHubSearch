@@ -63,11 +63,10 @@ def llm_methods():
     test signal as the max over the method's call sites."""
     fc = pd.read_csv(paths.ARTIFACTS_DIR / "pym2t_focal_calls.csv")
     m = (fc.assign(in_file=fc["tests_focal_method"].gt(0) | fc["tests_focal_file"].gt(0),
-                   tested=fc["tests_focal_method"].gt(0),
-                   nd_tested=fc["nd_tests_focal_method"].gt(0))
+                   tested=fc["tests_focal_method"].gt(0))
            .groupby(["repo", "file", "enclosing_qname"], as_index=False)
            .agg(calls=("call_id", "size"), in_file=("in_file", "max"),
-                tested=("tested", "max"), nd_tested=("nd_tested", "max")))
+                tested=("tested", "max")))
     return fc, m
 
 
@@ -239,10 +238,10 @@ def f4():
     framework call site (decided 2026-11-03). Not tests (1.2M, mostly unrelated
     to the model) and not call sites (a method with ten calls is one unit of
     testing). A method is tested when it is the focal method pyMethods2Test
-    resolves for some test — "what is under test" — and ND-tested when that test
-    also calls the model in its own body. Every test the tool identified is
-    considered, not only ND tests: starting from those would drop the commonest
-    shape, a test that calls repo code which in turn calls the model.
+    resolves for some test — "what is under test". Every test the tool identified
+    is considered, not only ND tests: starting from those would drop the commonest
+    shape, a test that calls repo code which in turn calls the model. Whether the
+    test also calls the model itself is not reported here (dropped 2026-11-03).
     """
     fc, m = llm_methods()
     t = pd.read_csv(paths.ARTIFACTS_DIR / "pym2t_focal_tests.csv", low_memory=False)
@@ -260,9 +259,8 @@ def f4():
         ("LLM methods", total),
         ("in a file some test targets", int(m["in_file"].sum())),
         ("the focal method of a test", int(m["tested"].sum())),
-        ("… of a test that calls the model", int(m["nd_tested"].sum())),
     ]
-    colors = [S.CONTEXT, S.CONTEXT, S.EMPHASIS, S.CONTEXT]
+    colors = [S.CONTEXT, S.CONTEXT, S.EMPHASIS]
 
     fig, ax = S.figure("How many of the methods that call an LLM are tested?",
                        plot_height_in=0.46 * len(rows) + 0.35)
@@ -287,7 +285,6 @@ def f4():
 
     apps_file = m.loc[m["in_file"], "repo"].nunique()
     apps_tested = m.loc[m["tested"], "repo"].nunique()
-    apps_nd = m.loc[m["nd_tested"], "repo"].nunique()
     sites_tested = int(m.loc[m["tested"], "calls"].sum())
     S.table(OUT, "F4_focal_mapping", ["step", "unit", "count", "pct_of_llm_methods",
                                       "applications"],
@@ -297,8 +294,6 @@ def f4():
               round(100 * rows[1][1] / total, 1), apps_file],
              ["the focal method of >=1 test", "methods", rows[2][1],
               round(100 * rows[2][1] / total, 1), apps_tested],
-             ["the focal method of >=1 ND test", "methods", rows[3][1],
-              round(100 * rows[3][1] / total, 1), apps_nd],
              ["tests whose focal method is an LLM method", "tests", len(hit), "",
               hit["repo"].nunique()],
              ["call sites inside a tested LLM method", "call sites", sites_tested, "",
@@ -306,12 +301,10 @@ def f4():
              ["framework LLM call sites (for reference)", "call sites", len(fc), "",
               fc["repo"].nunique()]])
     answer = ("%d of %s LLM methods (%.1f%%, in %d of %d applications) are the focal "
-              "method of some test — %d tests in all; %d methods (%.1f%%) are the focal "
-              "method of a test that itself calls the model. The other %.1f%% of the "
-              "methods that call an LLM are targeted by no test."
+              "method of some test — %d tests in all. The other %.1f%% of the methods "
+              "that call an LLM are targeted by no test."
               % (rows[2][1], format(total, ","), 100 * rows[2][1] / total, apps_tested,
-                 n_apps, len(hit), rows[3][1], 100 * rows[3][1] / total,
-                 100 * (total - rows[2][1]) / total))
+                 n_apps, len(hit), 100 * (total - rows[2][1]) / total))
     return ("F4_focal_mapping", fig,
             ("How many of the methods that call an LLM are tested?", answer))
 
