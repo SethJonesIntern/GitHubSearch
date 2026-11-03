@@ -28,10 +28,18 @@ Table: [`F2_determinism_parameters.csv`](figures/F2_determinism_parameters.csv)
 
 Table: [`F3_frameworks_called.csv`](figures/F3_frameworks_called.csv)
 
-## F4. Is the code that calls the LLM ever what a test is written against?
+## F4. How many of the methods that call an LLM are tested?
 
-**558 tests in 110 applications (0.05% of the 1,217,210 identified) are written against a method that calls an LLM; 36 of those call the model in their own body as well. From the other side, 296 of 23,990 framework call sites (1.2%) sit inside such a method.**
+**262 of 18,911 LLM methods (1.4%, in 110 of 644 applications) are the focal method of some test — 558 tests in all; 22 methods (0.1%) are the focal method of a test that itself calls the model. The other 98.6% of the methods that call an LLM are targeted by no test.**
 
 ![F4](figures/F4_focal_mapping.png)
 
 Table: [`F4_focal_mapping.csv`](figures/F4_focal_mapping.csv)
+
+## F5. Does focal mapping reach the code that calls the LLM?
+
+**pyMethods2Test resolves a focal method for 14.1% of tests (171,902 of 1,217,210). Of the 18,911 LLM methods, 1.39% (262, in 110 applications) are what a test targets — an order of magnitude below the tool's own hit rate, so the gap is coverage, not only tooling.**
+
+![F5](figures/F5_mapping_rates.png)
+
+Table: [`F5_mapping_rates.csv`](figures/F5_mapping_rates.csv)

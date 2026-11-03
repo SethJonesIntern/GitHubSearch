@@ -151,6 +151,26 @@ only LLM call goes straight to the framework API can never be LLM-focal.
 - 3 repos crash on non-UTF-8 files (dd-trace-py, artiphishell,
   astrbot_plugin_self_evolution).
 
+**Denominator rule (Seth, 2026-11-03): LLM methods are the denominator for every
+testing percentage.** An LLM method is a distinct repo-defined method enclosing a
+framework call site: `make_figures.llm_methods()`, one row per
+`(repo, file, enclosing_qname)` of `pym2t_focal_calls.csv`, test signals taken as the
+max over the method's call sites. Not tests (1.2M, mostly unrelated to the model) and
+not call sites (a method with ten calls is one unit of testing). F4 and F5 both import
+it; before this F5 counted direct invokers by `(file, line)` and got 18,961 to F4's
+18,911. Measured on the 644 observed apps:
+
+| | methods | share | apps |
+|---|---:|---:|---:|
+| LLM methods | 18,911 | 100% | 644 |
+| in a file some test targets | 2,534 | 13.4% | 276 |
+| **the focal method of ≥1 test** | **262** | **1.4%** | **110** |
+| the focal method of ≥1 ND test | 22 | 0.1% | 16 |
+
+534 of 644 apps have no tested LLM method; 4 have all of them tested. Excluding
+`haystack-core-integrations`: 258 of 16,847 (1.5%). The 558 tests and 296 call sites
+behind the 262 stay in `F4_focal_mapping.csv` as counts, never as percentages.
+
 Not yet done: hand-check a precision sample of the 391; report with and without
 haystack-core-integrations.
 

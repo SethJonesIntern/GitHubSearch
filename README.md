@@ -28,9 +28,10 @@ The full-population run is complete. Current work is data quality and test trace
 **Headline results** (observed scope):
 - **98.9% of framework LLM call sites set none of the eight determinism-relevant
   parameters.** Temperature is set on 0.1% of calls, seed on none.
-- **Only 25 of 23,990 call sites (0.1%) lie inside the focal method of a direct
-  non-deterministic test**, as mapped by pyMethods2Test. Tests that reach an LLM rarely
-  target the function that makes the call.
+- **Only 262 of 18,911 methods that call an LLM (1.4%, in 110 apps) are what any test
+  is written against**, as mapped by pyMethods2Test; 22 (0.1%) are targeted by a test
+  that itself calls the model. Testing percentages use LLM methods as the denominator,
+  not tests or call sites.
 
 ---
 
