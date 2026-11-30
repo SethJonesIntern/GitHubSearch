@@ -165,3 +165,47 @@ test identification. Existing name/location heuristics may miss unconventional t
 Return `summary.json` and `by_repo.csv` for review; individual methods can be inspected
 on the PC. This replaces the earlier unfiltered 262/18,911 estimate for any
 production-only claim. It does not overwrite existing F4 figures or historical results.
+
+## Tool availability audit (opt-in)
+
+Run on the data PC with retained clones and the existing canonical analysis
+environment. This stage reads source; it never imports or executes application
+code. It traces call arguments and associated constructor arguments, retaining
+uncertainty when a source association or collection cannot be resolved.
+
+```powershell
+py -3.14 -B -m pipeline run --stages tools --tool-output pipeline/artifacts/tool_parameters/NEW_RUN
+node pipeline/verify_tool_availability_audit.mjs pipeline/artifacts/tool_parameters/NEW_RUN pipeline/artifacts/tool_parameters/NEW_VALIDATION
+```
+
+Replace both output names with fresh directories: existing paths are refused.
+The default frame is the tracked `pipeline/artifacts/slice_calls_by_call.csv`;
+the canonical call inventory still comes from `Applications.make_figures.POP/CALLS`.
+The frame must match that inventory exactly, including call identities and source
+coordinates. A stale frame fails rather than being regenerated or silently joined.
+No dated guardrail snapshot is required. Existing CSVs are read-only inputs.
+
+Use `--tool-frame-csv CSV` and `--tool-repos-dir DIR` to override the frame and
+source root. The standalone audit accepts `--frame-csv`, `--repos-dir` and
+`--limit-repos N`; runner `--smoke` limits tools to the first two sorted repos and
+records that selection. The verifier accepts `--repos-dir DIR` and an optional
+`--baseline-manifest FILE` for comparing an earlier source snapshot.
+
+The tools stage is excluded from default runs and `--from analysis`. Explicitly
+co-selecting `--stages analysis tools` retains clones using `--keep-clones`.
+This does not refresh the saved call frame: a changed inventory requires a separately
+prepared matching frame. Inspect `--dry-run` before launching a combined run.
+The standalone audit fails if its source root is absent; missing or unparseable
+individual sources remain unresolved records rather than negative tool evidence.
+
+Outputs are `calls.json`, `tools.json`, `sources.json`, `summary.json` and a
+schema-2 `manifest.json` with input/output hashes and full/subset selection metadata.
+Independent verification rechecks frame membership, counts, inventories and source
+hashes. Preserve historical outputs locally; put reviewed summaries and provenance
+through a separate results PR instead of committing every development run.
+Historical results predate later fixes; do not attribute them to newer code without
+a new run. Hash/count agreement does not validate static-analysis precision or recall.
+
+These are exploratory static call-site associations, not observed tool executions,
+correct tool choices or correct return values. No-identified configuration is not
+proof of absent tools. Production-method guardrail prevalence remains unmeasured.

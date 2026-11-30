@@ -51,6 +51,13 @@ A guardrail may live inside the method or in associated caller, validator, or do
 code. Establishing that association and identifying the checked property are part of the
 analysis; proximity or a matching library name alone is insufficient evidence.
 
+An optional source-only tool audit traces detected call sites back to tool arguments
+and associated object construction. It records identified collections, unresolved
+configuration and source evidence; it does not execute applications or establish
+tool execution, correct tool choice, correct tool returns or guardrail prevalence.
+These exploratory call-site measurements have a different unit from the primary
+production-method guardrail denominator. See RUNBOOK.md's tool availability audit.
+
 When inspecting contents, record **what is checked** separately from **how it is
 checked**. Candidate properties include response availability, required structure,
 expected content, behavioral constraints and semantic correctness. Mechanisms may

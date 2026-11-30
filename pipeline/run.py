@@ -67,37 +67,53 @@ STAGES = {
         [PY, "-m", "pipeline.eval_frequency"],
         [],
     ),
+    "tools": (
+        "Tool availability source audit (opt-in; requires retained clones)",
+        [PY, "-m", "pipeline.tool_availability_audit"],
+        ["--limit-repos", "2"],
+    ),
 }
 ORDER = list(STAGES)
+DEFAULT_ORDER = [key for key in ORDER if key != "tools"]
 
 
 def _stage_extra_args(key: str, args) -> list[str]:
     """Per-stage args injected from run-level flags (currently: --slice onto analysis)."""
+    extra = []
+    if key == "tools":
+        for flag, value in (("--output", args.tool_output),
+                            ("--frame-csv", args.tool_frame_csv),
+                            ("--repos-dir", args.tool_repos_dir)):
+            if value is not None:
+                extra.extend([flag, str(value)])
+    if key == "analysis" and args.stages and "tools" in args.stages:
+        extra.append("--keep-clones")
     if key == "analysis" and args.slice:
-        extra = ["--slice",
+        extra += ["--slice",
                  "--joern-parse", args.joern_parse,
                  "--joern", args.joern,
                  "--slice-workers", str(args.slice_workers)]
         if args.keep_cpg:
             extra.append("--keep-cpg")
-        return extra
-    return []
+    return extra
 
 
 def _select(args) -> list[str]:
     if args.stages:
         unknown = [s for s in args.stages if s not in STAGES]
         if unknown:
-            sys.exit(f"unknown stage(s): {', '.join(unknown)}; choose from {', '.join(ORDER)}")
+            raise ValueError(f"unknown stage(s): {', '.join(unknown)}; choose from {', '.join(ORDER)}")
         return [s for s in ORDER if s in args.stages]
     if args.from_stage:
         if args.from_stage not in STAGES:
-            sys.exit(f"unknown --from stage: {args.from_stage}; choose from {', '.join(ORDER)}")
-        return ORDER[ORDER.index(args.from_stage):]
-    return list(ORDER)
+            raise ValueError(f"unknown --from stage: {args.from_stage}; choose from {', '.join(ORDER)}")
+        if args.from_stage == "tools":
+            return ["tools"]
+        return DEFAULT_ORDER[DEFAULT_ORDER.index(args.from_stage):]
+    return list(DEFAULT_ORDER)
 
 
-def main() -> None:
+def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--stages", nargs="+", metavar="STAGE",
@@ -119,14 +135,22 @@ def main() -> None:
                     help="per-file workers inside each repo's slice (with --slice)")
     ap.add_argument("--keep-cpg", action="store_true",
                     help="persist each repo's CPG under its slice dir instead of a temp dir (with --slice)")
-    args = ap.parse_args()
+    ap.add_argument("--tool-output", metavar="PATH")
+    ap.add_argument("--tool-frame-csv", metavar="CSV")
+    ap.add_argument("--tool-repos-dir", metavar="DIR")
+    args = ap.parse_args(argv)
 
     if args.list:
         for key in ORDER:
             print(f"  {key:<13} {STAGES[key][0]}")
         return
 
-    selected = _select(args)
+    try:
+        selected = _select(args)
+    except ValueError as error:
+        ap.error(str(error))
+    if "tools" in selected and not args.tool_output:
+        ap.error("--tool-output is required when tools is selected")
     print(f"Pipeline: {' -> '.join(selected)}"
           f"{'  (smoke)' if args.smoke else ''}\n")
 

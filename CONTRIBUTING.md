@@ -32,6 +32,12 @@ validate the entire discovery/call-graph pipeline. See RUNBOOK.md and CLAUDE.md 
 research commands, additional tests, runtime dependencies and the data-PC workflow.
 The root requirements.txt records an older environment; do not use it as the CI lockfile.
 
+CI also runs the source-only tool audit and routing tests with
+`python -B -m unittest pipeline.test_tool_availability_audit pipeline.test_tool_object_association pipeline.test_tool_pipeline_integration`
+and the independent verifier tests with
+`node --test pipeline/test_verify_tool_availability_audit.mjs` (Node 22).
+Both suites use temporary synthetic fixtures and preserve saved research inputs.
+
 ## Research artifacts and local data
 
 Read README.md's contribution/status statement and AGENTS.md before changing analyses.
