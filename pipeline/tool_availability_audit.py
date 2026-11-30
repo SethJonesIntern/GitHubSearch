@@ -11,6 +11,7 @@ import csv
 import hashlib
 import json
 from pathlib import Path
+import re
 import sys
 import warnings
 
@@ -499,15 +500,28 @@ class Analyzer:
                     continue
                 targets = stmt.targets if isinstance(stmt, ast.Assign) else [stmt.target]
                 names = {text(t) for t in targets}
-                creation_lines = [e['line'] for e in conf['trace'] if e['file'] == edge['file']]
-                start = max(creation_lines, default=edge['line'])
-                for later in owner.calls:
-                    if not (start < later.lineno < node.lineno):
+                creation_points = [(e['line'], e.get('col', 0)) for e in conf['trace']
+                                   if e['file'] == edge['file'] and e['role'] in
+                                   {'construction', 'configuration', 'receiver_configuration', 'factory_call'}]
+                start = max(creation_points, default=(edge['line'], edge.get('col', 0)))
+                for later in owner.nodes:
+                    point = (getattr(later, 'lineno', 0), getattr(later, 'col_offset', 0))
+                    if not (start < point < (node.lineno, node.col_offset)):
                         continue
-                    if ((isinstance(later.func, ast.Attribute) and text(later.func.value) in names)
-                            or any(text(a) in names for a in list(later.args) + [k.value for k in later.keywords])):
+                    if owner.scopes[later] not in (owner.scopes[stmt], owner.scopes[node]):
+                        continue
+                    mutated = False
+                    if isinstance(later, ast.Call):
+                        mutated = ((isinstance(later.func, ast.Attribute) and text(later.func.value) in names)
+                                   or any(text(a) in names for a in list(later.args) + [k.value for k in later.keywords]))
+                    elif isinstance(later, (ast.Assign, ast.AnnAssign, ast.AugAssign)):
+                        targets = later.targets if isinstance(later, ast.Assign) else [later.target]
+                        mutated = (any(isinstance(t, ast.Subscript) and text(t.value) in names for t in targets)
+                                   or (getattr(later, 'value', None) is not None and text(later.value) in names))
+                    if mutated:
                         conf['collection']['state'] = 'unresolved'
-                        conf['collection']['reasons'].append('possible_collection_mutation_after_configuration')
+                        conf['collection']['reasons'] = sorted(set(conf['collection']['reasons'] +
+                            ['possible_collection_mutation_after_configuration']))
         states = {r['collection']['state'] for r in configs}
         if 'nonempty' in states and 'unresolved' not in states:
             status = 'identified_nonempty_collection'
@@ -522,39 +536,158 @@ class Analyzer:
                 'object_association': association}
 
 
-def main():
-    p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--output', type=Path, required=True)
-    args = p.parse_args()
-    if args.output.exists():
-        p.error('Output exists; select a fresh directory')
+def load_canonical_calls() -> tuple[list[dict], list[Path]]:
+    """Use the figure population rather than maintaining another scope filter."""
+    from pipeline import paths
     sys.path.insert(0, str(ROOT / 'Applications'))
     import make_figures as F
-    frozen_path = ROOT / 'pipeline/artifacts/response_guardrail_slices/2026-11-04-v1/calls.csv'
-    with frozen_path.open(encoding='utf-8-sig', newline='') as stream:
-        frozen = {r['call_id']: r for r in csv.DictReader(stream)}
-    calls = {r['call_id']: r for r in F.CALLS.to_dict('records')}
-    if set(calls) != set(frozen) or len(calls) != len(F.CALLS):
-        raise ValueError('Canonical frame differs from frozen call identities')
-    inputs = [frozen_path, ROOT / 'pipeline/artifacts/llm_calls_all.csv',
-              ROOT / 'pipeline/artifacts/application_audit.csv', ROOT / 'pipeline/artifacts/.batch_progress.json',
-              ROOT / 'Applications/make_figures.py', ROOT / 'Applications/analyze.py',
-              ROOT / 'pipeline/cuts.py', ROOT / 'Wrapper/FrameworkDict.py', Path(__file__),
-              ROOT / 'pipeline/tool_object_association.py']
-    before = {str(x.relative_to(ROOT)).replace('\\', '/'): sha(x) for x in inputs}
+    inputs = [paths.ARTIFACTS_DIR / 'llm_calls_all.csv', F.AZ.cuts.AUDIT_CSV,
+              paths.BATCH_PROGRESS_JSON, Path(F.__file__), Path(F.AZ.__file__),
+              Path(F.AZ.cuts.__file__), ROOT / 'Wrapper/FrameworkDict.py',
+              ROOT / 'pipeline/engines.py', ROOT / 'Applications/figstyle.py',
+              ROOT / 'Applications/keep_frequency.py', ROOT / 'pipeline/eval_calls.py']
+    return F.CALLS.to_dict('records'), [p for p in inputs if p.is_file()]
+
+
+def _safe_repo(value):
+    if not isinstance(value, str) or not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', value):
+        raise ValueError(f'Unsafe repo: {value!r}')
+    if any(part in {'.', '..'} for part in value.split('/')):
+        raise ValueError(f'Unsafe repo: {value!r}')
+    return value
+
+
+def _safe_rel_path(value):
+    if (not isinstance(value, str) or not value or '\\' in value or ':' in value
+            or any(part in {'', '.', '..'} for part in value.split('/'))
+            or any(ord(c) < 32 for c in value)):
+        raise ValueError(f'Unsafe rel_path: {value!r}')
+    return value
+
+
+def _coordinate(value, field):
+    if isinstance(value, bool) or not re.fullmatch(r'[0-9]+', str(value)):
+        raise ValueError(f'Invalid {field}: {value!r}')
+    result = int(value)
+    if result < (1 if field == 'call_line' else 0):
+        raise ValueError(f'Invalid {field}: {value!r}')
+    return result
+
+
+def load_call_frame(frame_csv: Path, canonical_calls: list[dict]) -> list[dict]:
+    required = {'call_id', 'repo', 'rel_path', 'code_kind', 'framework', 'pattern', 'call_line'}
+    canonical = {}
+    for record in canonical_calls:
+        for field in {'call_id', 'repo', 'file', 'framework', 'pattern', 'call_line', 'call_col', 'call_source'}:
+            if field not in record or record[field] is None:
+                raise ValueError(f'Missing canonical {field}')
+        cid = record['call_id']
+        if not isinstance(cid, str) or not cid or cid in canonical:
+            raise ValueError(f'Invalid or duplicate canonical call_id: {cid!r}')
+        _safe_repo(record['repo'])
+        _safe_rel_path(record['file'])
+        line = _coordinate(record['call_line'], 'call_line')
+        column = _coordinate(record['call_col'], 'call_col')
+        if not record['file'].startswith(record['repo'].replace('/', '_') + '/'):
+            raise ValueError(f'Canonical file does not match repo for {cid}')
+        if cid != f"{record['file']}::{line}::{column}":
+            raise ValueError(f'Canonical call_id does not match file/call_line/call_col: {cid}')
+        canonical[cid] = record
+    result, seen = [], set()
+    try:
+        with Path(frame_csv).open(encoding='utf-8-sig', newline='') as stream:
+            reader = csv.DictReader(stream, strict=True)
+            headers = reader.fieldnames or []
+            missing = sorted(required - set(headers))
+            if missing:
+                raise ValueError('Missing frame headers: ' + ', '.join(missing))
+            duplicates = sorted({h for h in headers if headers.count(h) > 1})
+            if duplicates:
+                raise ValueError('Duplicate frame headers: ' + ', '.join(duplicates))
+            for frame in reader:
+                if None in frame or any(frame.get(k) is None for k in headers):
+                    raise ValueError('Invalid frame fields')
+                cid = frame['call_id']
+                if not cid or cid in seen:
+                    raise ValueError(f'Duplicate or empty frame call_id: {cid!r}')
+                seen.add(cid)
+                if cid not in canonical:
+                    raise ValueError(f'frame call_id not canonical: {cid}')
+                saved = canonical[cid]
+                _safe_repo(frame['repo'])
+                _safe_rel_path(frame['rel_path'])
+                for key in ('repo', 'framework', 'pattern'):
+                    if frame[key] != saved[key]:
+                        raise ValueError(f'frame {key} mismatch for {cid}')
+                if 'repo_slug' in frame and frame['repo_slug'] != frame['repo'].replace('/', '_'):
+                    raise ValueError(f'frame repo_slug mismatch for {cid}')
+                if frame['code_kind'] not in {'production', 'test', 'test_support'}:
+                    raise ValueError(f'Unknown code_kind for {cid}')
+                if saved['file'] != frame['repo'].replace('/', '_') + '/' + frame['rel_path']:
+                    raise ValueError(f'frame rel_path/file mismatch for {cid}')
+                line = _coordinate(frame['call_line'], 'call_line')
+                column = _coordinate(saved['call_col'], 'call_col')
+                if line != _coordinate(saved['call_line'], 'call_line'):
+                    raise ValueError(f'frame call_line mismatch for {cid}')
+                if 'call_col' in frame and _coordinate(frame['call_col'], 'call_col') != column:
+                    raise ValueError(f'frame call_col mismatch for {cid}')
+                result.append({**saved, 'rel_path': frame['rel_path'], 'code_kind': frame['code_kind'],
+                               'call_line': line, 'call_col': column})
+    except csv.Error as error:
+        raise ValueError(f'Invalid frame CSV: {error}') from error
+    if seen != set(canonical):
+        raise ValueError('frame call_id set differs from canonical calls')
+    return result
+
+
+def _manifest_path(path):
+    path = Path(path).resolve()
+    return path.relative_to(ROOT).as_posix() if path.is_relative_to(ROOT) else str(path)
+
+
+def run_audit(output: Path, *, frame_csv: Path | None = None,
+              repos_dir: Path | None = None, limit_repos: int | None = None) -> dict:
+    from pipeline import paths
+    output = Path(output)
+    if output.exists() or output.is_symlink():
+        raise FileExistsError(f'Output exists: {output}; select a fresh directory')
+    if limit_repos is not None and (isinstance(limit_repos, bool) or not isinstance(limit_repos, int) or limit_repos <= 0):
+        raise ValueError('limit_repos must be a positive integer')
+    frame_csv = Path(paths.TOOL_CALL_FRAME_CSV if frame_csv is None else frame_csv).resolve()
+    repos_dir = Path(paths.REPOS_DIR if repos_dir is None else repos_dir).resolve()
+    if not repos_dir.is_dir():
+        raise FileNotFoundError(f'repos directory is missing: {repos_dir}; retain or restore source clones first')
+    frame_hash = sha(frame_csv)
+    canonical_calls, canonical_inputs = load_canonical_calls()
+    inputs = list(dict.fromkeys(Path(p).resolve() for p in [frame_csv, *canonical_inputs,
+                        Path(__file__), ROOT / 'pipeline/tool_object_association.py']))
+    before = {_manifest_path(p): sha(p) for p in inputs}
+    if before[_manifest_path(frame_csv)] != frame_hash:
+        raise ValueError('frame input changed during loading')
+    framed = load_call_frame(frame_csv, canonical_calls)
+    full_repos = sorted({r['repo'] for r in framed})
+    selected_repos = full_repos if limit_repos is None else full_repos[:limit_repos]
+    selection = {'subset': selected_repos != full_repos, 'limit_repos': limit_repos,
+                 'selected_repos': selected_repos, 'full_call_count': len(framed),
+                 'full_repo_count': len(full_repos)}
+    calls = {r['call_id']: r for r in framed}
     grouped = defaultdict(list)
-    for cid, c in frozen.items():
-        grouped[c['repo']].append(cid)
+    for cid, c in calls.items():
+        if c['repo'] in selected_repos:
+            grouped[c['repo']].append(cid)
     records, sources = [], []
     for index, (repo, ids) in enumerate(sorted(grouped.items()), 1):
-        analyzer = Analyzer(ROOT / 'pipeline/repos' / repo.replace('/', '_'))
+        analyzer = Analyzer(repos_dir / repo.replace('/', '_'))
         for cid in sorted(ids):
-            c, saved = frozen[cid], calls[cid]
+            c = saved = calls[cid]
             src = analyzer.load(analyzer.repo_root / c['rel_path'])
             row = {k: c[k] for k in ('call_id', 'repo', 'rel_path', 'code_kind', 'framework', 'call_line')}
             row.update(source_match='missing_or_unparseable', status='source_unresolved', configurations=[])
             if src:
-                normalized = text(ast.parse(saved['call_source'], mode='eval').body)
+                try:
+                    normalized = text(ast.parse(saved['call_source'], mode='eval').body)
+                except (SyntaxError, TypeError, ValueError) as error:
+                    raise ValueError(f'Invalid call_source for {cid}') from error
                 if src.call_expressions is None:
                     src.call_expressions = defaultdict(list)
                     for n in src.calls:
@@ -608,7 +741,7 @@ def main():
                   'production_calls': len(v['production']), 'repos': sorted(v['repos']), 'example': v['example']}
                  for k, v in labels.items()]
     inventory.sort(key=lambda r: (-r['production_calls'], -r['call_sites'], r['label']))
-    summary = {'all_calls': stats(records), 'by_code_kind': {kind: stats([r for r in records if r['code_kind'] == kind])
+    summary = {'selection': selection, 'all_calls': stats(records), 'by_code_kind': {kind: stats([r for r in records if r['code_kind'] == kind])
                         for kind in sorted({r['code_kind'] for r in records})},
                'source_matches': dict(Counter(r['source_match'] for r in records)),
                'api_route_references': [
@@ -621,15 +754,39 @@ def main():
                    'Imported state, helper returns, class fields, mutation and branch resolution are deliberately bounded.',
                    'Positive item labels are names/references/factories, not globally deduplicated tool implementations.',
                    'Current source is matched by expression; relocated calls are explicit. Context may differ from the mining snapshot.']}
-    if any(sha(ROOT / name) != value for name, value in before.items()):
+    try:
+        changed = any(sha(p) != before[_manifest_path(p)] for p in inputs)
+    except OSError as error:
+        raise ValueError('Inputs changed during audit') from error
+    if changed:
         raise ValueError('Inputs changed during audit')
-    args.output.mkdir(parents=True, exist_ok=False)
+    output.mkdir(parents=True, exist_ok=False)
     for name, data in {'calls.json': records, 'summary.json': summary, 'tools.json': inventory, 'sources.json': sources}.items():
-        (args.output / name).write_text(json.dumps(data, indent=2, ensure_ascii=True) + '\n', encoding='utf-8')
-    manifest = {'inputs_sha256': before, 'outputs_sha256': {x.name: sha(x) for x in args.output.iterdir()}}
-    (args.output / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8')
+        (output / name).write_text(json.dumps(data, indent=2, ensure_ascii=True) + '\n', encoding='utf-8')
+    manifest = {'schema_version': 2, 'inputs_sha256': before,
+                'outputs_sha256': {x.name: sha(x) for x in output.iterdir()},
+                'selection': selection, 'frame_csv': _manifest_path(frame_csv),
+                'repos_dir': _manifest_path(repos_dir)}
+    (output / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8')
+    return summary
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--frame-csv', type=Path)
+    parser.add_argument('--repos-dir', type=Path)
+    parser.add_argument('--limit-repos', type=int)
+    args = parser.parse_args(argv)
+    try:
+        summary = run_audit(args.output, frame_csv=args.frame_csv, repos_dir=args.repos_dir,
+                            limit_repos=args.limit_repos)
+    except (OSError, ValueError) as error:
+        print(f'Tool audit failed: {error}', file=sys.stderr)
+        return 1
     print(json.dumps(summary, indent=2))
+    return 0
 
 
 if __name__ == '__main__':
-    main()
+    raise SystemExit(main())

@@ -44,6 +44,8 @@ BATCH_PROGRESS_JSON = ARTIFACTS_DIR / ".batch_progress.json"
 
 # ── Stage 6: JOERN per-variable slicing ─────────────────────────────────────────
 SLICES_DIR = ARTIFACTS_DIR / "slices"   # one subdir per repo: programs.jsonl + summary
+TOOL_CALL_FRAME_CSV = ARTIFACTS_DIR / "slice_calls_by_call.csv"
+TOOL_ARTIFACTS_DIR = ARTIFACTS_DIR / "tool_parameters"
 
 # ── Stage 7: semantic evaluation ────────────────────────────────────────────────
 EVAL_INVOKERS_CSV = ARTIFACTS_DIR / "eval_invokers_all.csv"   # all direct+transitive eval invokers

@@ -28,8 +28,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.14"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
       - name: Install test runner
         run: python -m pip install pytest==8.4.2
       - name: Test method counts, slice filters, and evaluation frequency
         run: python -m pytest pipeline/test_method_test_baseline.py pipeline/test_slice_repo_filter.py pipeline/test_eval_frequency.py -q
+      - name: Test tool source analysis and pipeline routing
+        run: python -B -m unittest pipeline.test_tool_availability_audit pipeline.test_tool_object_association pipeline.test_tool_pipeline_integration
+      - name: Test independent tool audit verification
+        run: node --test pipeline/test_verify_tool_availability_audit.mjs
 

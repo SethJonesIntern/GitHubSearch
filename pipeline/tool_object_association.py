@@ -176,14 +176,20 @@ class _Tracer:
             # Attribute bindings refer to one exact field. Replacing its base
             # invalidates that field's identity, even when the field text matches.
             if isinstance(node, ast.Attribute):
-                base = text(node.value)
+                bases = set()
+                base = node.value
+                while isinstance(base, (ast.Attribute, ast.Name)):
+                    bases.add(text(base))
+                    if not isinstance(base, ast.Attribute):
+                        break
+                    base = base.value
                 for n in src.nodes:
                     if not (order(d) < order(n) < order(node)):
                         continue
                     if src.scopes[n] is not src.scopes[node]:
                         continue
                     ts = n.targets if isinstance(n, ast.Assign) else [n.target] if isinstance(n, (ast.AnnAssign, ast.AugAssign)) else []
-                    if any(text(t) == base for t in ts):
+                    if any(text(t) in bases for t in ts):
                         return src, node, ['attribute_base_reassigned'], [edge]
             other, value, rs, edges = self.definition(src, d.value, env, seen)
             return other, value, rs, [edge] + edges
@@ -239,7 +245,7 @@ class _Tracer:
             result = self.collection(other, actual, caller_env, seen)
             reasons, edges = self.formal_uncertainty(src, node)
             result['reasons'] = sorted(set(result['reasons'] + reasons))
-            result['trace'] = unique(edges + result['trace'])
+            result['trace'] = unique([evidence(src, node, 'argument')] + edges + result['trace'])
             if result['reasons']:
                 result['state'] = 'unresolved'
             return result
@@ -286,6 +292,31 @@ class _Tracer:
                     'items': items, 'reasons': reasons, 'trace': unique(left['trace'] + right['trace'])}
         return self.analyzer.collection(src, node)
 
+    def mapping(self, src, node, env, seen=frozenset()):
+        token = (str(src.path), id(node))
+        if token in seen or len(seen) > 24:
+            return src, node, ['cycle_or_depth_limit'], []
+        seen = seen | {token}
+        if self.use_parameter(src, node, env):
+            other, actual, caller_env = env[node.id]
+            mod, value, rs, edges = self.mapping(other, actual, caller_env, seen)
+            more, trace = self.formal_uncertainty(src, node)
+            return mod, value, sorted(set(rs + more)), [evidence(src, node, 'argument')] + trace + edges
+        if isinstance(node, (ast.Name, ast.Attribute)):
+            binding, reasons = self.binding(src, node)
+            if isinstance(binding, (ast.Assign, ast.AnnAssign, ast.NamedExpr)) and binding.value is not None:
+                other, value, rs, edges = self.mapping(src, binding.value, env, seen)
+                _, _, legacy_reasons, legacy_edges = self.analyzer.resolve(src, node)
+                if isinstance(node, ast.Name):
+                    more, trace = self.formal_uncertainty(src, node, binding)
+                    legacy_reasons += more
+                    legacy_edges += trace
+                return other, value, sorted(set(reasons + rs + legacy_reasons)), unique(
+                    [evidence(src, binding, 'binding')] + legacy_edges + edges)
+            if reasons:
+                return src, node, reasons, []
+        return self.definition(src, node, env, frozenset())
+
     def argument(self, src, node, position, keyword, env, inspect=False):
         record = {'position': position, 'keyword': keyword, 'expression': text(node),
                   'evidence': evidence(src, node, 'argument'), 'inspection': 'source_only',
@@ -316,7 +347,7 @@ class _Tracer:
             result.append(self.argument(src, kw.value, None, kw.arg or '**', env,
                                         inspect=kw.arg in self.keys))
             if kw.arg is None:
-                other, value, rs, edges = self.definition(src, kw.value, env, frozenset())
+                other, value, rs, edges = self.mapping(src, kw.value, env)
                 if isinstance(value, ast.Dict):
                     for key, val in zip(value.keys, value.values):
                         if isinstance(key, ast.Constant) and key.value in self.keys:
@@ -435,7 +466,25 @@ class _Tracer:
         for arg in records:
             if arg['inspection'] != 'tool_collection':
                 continue
-            for edge in arg['trace']:
+            for edge in list(arg['trace']):
+                if edge['role'] == 'argument':
+                    owner = self.analyzer.sources.get((self.analyzer.repo_root / edge['file']).resolve())
+                    formal = next((n for n in owner.nodes if isinstance(n, ast.Name)
+                                   and order(n) == (edge['line'], edge['col'])
+                                   and text(n) == edge['expression']), None) if owner else None
+                    if formal is not None:
+                        returns = [n for n in owner.nodes if isinstance(n, ast.Return)
+                                   and owner.scopes[n] is owner.scopes[formal]
+                                   and any(e['role'] == 'factory_return' and e['file'] == edge['file']
+                                           and (e['line'], e['col']) == order(n) for e in result['trace'])]
+                        for returned in returns:
+                            for later in owner.nodes:
+                                if (owner.scopes[later] is owner.scopes[formal]
+                                        and order(formal) < order(later) < order(returned)
+                                        and self.mutates(later, {formal.id})):
+                                    arg['value_state'] = 'unresolved'
+                                    arg['reasons'] = sorted(set(arg['reasons'] + ['factory_parameter_collection_mutation_after_configuration']))
+                                    arg['trace'] = unique(arg['trace'] + [evidence(owner, later, 'configuration')])
                 if edge['role'] != 'binding' or edge['file'] != source.path.relative_to(self.analyzer.repo_root).as_posix():
                     continue
                 stmt = next((n for n in source.nodes if isinstance(n, (ast.Assign, ast.AnnAssign))
@@ -444,24 +493,28 @@ class _Tracer:
                     continue
                 targets = stmt.targets if isinstance(stmt, ast.Assign) else [stmt.target]
                 names = {text(t) for t in targets}
-                start = max([edge['line']] + [e['line'] for e in result['trace']
+                start = max([(edge['line'], edge['col'])] + [(e['line'], e['col']) for e in result['trace']
                                              if e['file'] == edge['file'] and e['role'] in {'construction', 'configuration', 'factory_call'}])
                 mutated = False
                 for n in source.nodes:
-                    if not (start < getattr(n, 'lineno', 0) < invocation.lineno):
+                    if not (start < order(n) < order(invocation)):
                         continue
                     if source.scopes[n] not in (source.scopes[stmt], source.scopes[invocation]):
                         continue
-                    if isinstance(n, ast.Call):
-                        mutated |= ((isinstance(n.func, ast.Attribute) and text(n.func.value) in names)
-                                    or any(text(a) in names for a in list(n.args) + [k.value for k in n.keywords]))
-                    if isinstance(n, (ast.Assign, ast.AnnAssign, ast.AugAssign)):
-                        ts = n.targets if isinstance(n, ast.Assign) else [n.target]
-                        mutated |= any(isinstance(t, ast.Subscript) and text(t.value) in names for t in ts)
-                        mutated |= getattr(n, 'value', None) is not None and text(n.value) in names
+                    mutated |= self.mutates(n, names)
                 if mutated:
                     arg['value_state'] = 'unresolved'
                     arg['reasons'] = sorted(set(arg['reasons'] + ['possible_collection_mutation_after_configuration']))
+
+    def mutates(self, node, names):
+        if isinstance(node, ast.Call):
+            return ((isinstance(node.func, ast.Attribute) and text(node.func.value) in names)
+                    or any(text(a) in names for a in list(node.args) + [k.value for k in node.keywords]))
+        if isinstance(node, (ast.Assign, ast.AnnAssign, ast.AugAssign)):
+            targets = node.targets if isinstance(node, ast.Assign) else [node.target]
+            return (any(isinstance(t, ast.Subscript) and text(t.value) in names for t in targets)
+                    or (getattr(node, 'value', None) is not None and text(node.value) in names))
+        return False
 
 
 def trace_invocation(analyzer: 'Analyzer', source: 'Source', call: ast.Call) -> dict:

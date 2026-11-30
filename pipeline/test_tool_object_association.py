@@ -43,6 +43,18 @@ class ObjectAssociationContractTests(unittest.TestCase):
         analyzer, source, call, _ = self.fixture(code, **kwargs)
         return trace_invocation(analyzer, source, call)
 
+    def public_associations(self, code, **kwargs):
+        """Check each public entry point with an independent fixture/cache."""
+        for endpoint in ("trace_invocation", "analyze_call"):
+            analyzer, source, call, _ = self.fixture(code, **kwargs)
+            if endpoint == "trace_invocation":
+                association = trace_invocation(analyzer, source, call)
+            else:
+                record = analyzer.analyze_call(source, call)
+                self.assertIn("object_association", record)
+                association = record["object_association"]
+            yield endpoint, association
+
     def argument(self, result, keyword):
         return next(arg for arg in result["constructor_arguments"]
                     if arg["keyword"] == keyword)
@@ -207,6 +219,39 @@ class ObjectAssociationContractTests(unittest.TestCase):
         self.assertEqual((tools["evidence"]["line"], tools["evidence"]["col"],
                           tools["evidence"]["end_line"], tools["evidence"]["end_col"]), (2, 22, 2, 24))
 
+    def test_mutation_of_keyword_dictionary_before_expansion_keeps_tools_uncertain(self):
+        code = """
+            from agents import Agent
+            options = {'tools': []}
+            options.update(tools=unknown)
+            a = Agent(**options)
+            a.run('q')
+        """
+        for endpoint, result in self.public_associations(code):
+            with self.subTest(endpoint=endpoint):
+                self.assert_resolved(result)
+                self.assertEqual(self.argument(result, "**")["inspection"], "source_only")
+                tools = self.argument(result, "tools")
+                self.assertEqual(tools["inspection"], "tool_collection")
+                self.assertEqual(tools["value_state"], "unresolved")
+                self.assertTrue(tools["reasons"])
+
+    def test_escape_of_keyword_dictionary_before_expansion_keeps_tools_uncertain(self):
+        code = """
+            from agents import Agent
+            options = {'tools': []}
+            external(options)
+            a = Agent(**options)
+            a.run('q')
+        """
+        for endpoint, result in self.public_associations(code):
+            with self.subTest(endpoint=endpoint):
+                self.assert_resolved(result)
+                tools = self.argument(result, "tools")
+                self.assertEqual(tools["inspection"], "tool_collection")
+                self.assertEqual(tools["value_state"], "unresolved")
+                self.assertTrue(tools["reasons"])
+
     def test_trace_retains_backward_edges_original_coordinates_and_hash(self):
         analyzer, source, call, raw = self.fixture("from agents import Agent\na = Agent(tools=[])\nalias = a\nalias.run('q')\n")
         result = trace_invocation(analyzer, source, call)
@@ -289,6 +334,32 @@ class ObjectAssociationContractTests(unittest.TestCase):
         result = self.trace("from agents import Agent\ndef ask(holder, replacement):\n    holder.agent = Agent(tools=[])\n    holder = replacement; holder.agent.run('q')\n",
                             call_text="holder.agent.run('q')")
         self.assert_no_construction(result)
+
+    def test_replacing_any_nested_attribute_ancestor_invalidates_old_field(self):
+        for ancestor in ("holder", "holder.connection", "holder.connection.client"):
+            code = (
+                "from agents import Agent\n"
+                "def ask(holder, replacement):\n"
+                "    holder.connection.client.agent = Agent(tools=[])\n"
+                f"    {ancestor} = replacement\n"
+                "    holder.connection.client.agent.run('q')\n"
+            )
+            for endpoint, result in self.public_associations(
+                    code, call_text="holder.connection.client.agent.run('q')"):
+                with self.subTest(ancestor=ancestor, endpoint=endpoint):
+                    self.assert_no_construction(result)
+
+    def test_same_line_nested_attribute_ancestor_replacement_invalidates_old_field(self):
+        code = (
+            "from agents import Agent\n"
+            "def ask(holder, replacement):\n"
+            "    holder.connection.client.agent = Agent(tools=[])\n"
+            "    holder.connection = replacement; holder.connection.client.agent.run('q')\n"
+        )
+        for endpoint, result in self.public_associations(
+                code, call_text="holder.connection.client.agent.run('q')"):
+            with self.subTest(endpoint=endpoint):
+                self.assert_no_construction(result)
 
     def test_distinct_initializer_fields_are_not_conflated(self):
         result = self.trace("from agents import Agent\nclass Service:\n    def __init__(self):\n        self.first = Agent(tools=[])\n        self.second = Agent(tools=None)\n    def ask(self):\n        self.second.run('q')\n")
@@ -403,6 +474,23 @@ class ObjectAssociationContractTests(unittest.TestCase):
         self.assertEqual(argument["value_state"], "unresolved")
         self.assertTrue(argument["reasons"])
 
+    def test_factory_formal_mutation_after_construction_keeps_known_object_and_uncertain_tools(self):
+        code = """
+            from agents import Agent
+            def make(tools):
+                agent = Agent(tools=tools)
+                tools.append(unknown)
+                return agent
+            a = make([])
+            a.run('q')
+        """
+        for endpoint, result in self.public_associations(code):
+            with self.subTest(endpoint=endpoint):
+                self.assert_resolved(result)
+                tools = self.argument(result, "tools")
+                self.assertEqual(tools["value_state"], "unresolved")
+                self.assertTrue(tools["reasons"])
+
     def test_same_line_object_reassignment_before_use_invalidates_old_constructor(self):
         result = self.trace("from agents import Agent\ndef f():\n    a = Agent(tools=[]); a = unknown; a.run('q')\n",
                             call_text="a.run('q')")
@@ -423,6 +511,20 @@ class ObjectAssociationContractTests(unittest.TestCase):
         result = self.trace("from agents import Agent\ndef make(tools):\n    return Agent(tools=tools)\nactual = []; actual.append(unknown); a = make(actual)\na.run('q')\n")
         self.assert_resolved(result)
         self.assertEqual(self.argument(result, "tools")["value_state"], "unresolved")
+
+    def test_same_line_mutation_between_construction_and_invocation_keeps_tools_uncertain(self):
+        code = (
+            "from agents import Agent\n"
+            "def ask():\n"
+            "    tools = []\n"
+            "    a = Agent(tools=tools); tools.append(unknown); a.run('q')\n"
+        )
+        for endpoint, result in self.public_associations(code, call_text="a.run('q')"):
+            with self.subTest(endpoint=endpoint):
+                self.assert_resolved(result)
+                tools = self.argument(result, "tools")
+                self.assertEqual(tools["value_state"], "unresolved")
+                self.assertTrue(tools["reasons"])
 
     def test_recursive_or_multiple_return_factory_is_unresolved(self):
         factories = ["def make():\n    return make()\n",
