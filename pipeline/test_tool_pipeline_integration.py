@@ -34,7 +34,9 @@ class Fixture(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
-        self.root = Path(self.temp.name)
+        # Windows tempfile may use an 8.3 alias; compare the canonical identity
+        # consistently with manifest paths while keeping exact hash-map lookups.
+        self.root = Path(self.temp.name).resolve()
         self.frame = self.root / 'frame.csv'
         self.repos = self.root / 'repos'
         self.repos.mkdir()
