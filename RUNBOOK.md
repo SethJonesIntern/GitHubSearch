@@ -165,3 +165,27 @@ test identification. Existing name/location heuristics may miss unconventional t
 Return `summary.json` and `by_repo.csv` for review; individual methods can be inspected
 on the PC. This replaces the earlier unfiltered 262/18,911 estimate for any
 production-only claim. It does not overwrite existing F4 figures or historical results.
+
+## Tool-regulation association review (bounded pilot)
+
+The additive source audit annotates saved calls with their innermost function
+and flags a narrow, source-linked form of registered-tool dispatch. It does not
+change the invocation registry, remove raw rows, or recalculate research counts.
+Unknown receiver roles remain unknown; this is not a guardrail detector.
+
+```powershell
+py -3.14 -B -m pipeline.tool_regulation_associations --frame-csv pipeline/artifacts/slice_calls_by_call.csv --repos-dir pipeline/repos --output NEW_REVIEW_DIR --limit-repos 2
+```
+
+Use a fresh output directory outside tracked data. The frame and saved sources are
+read-only; outputs are JSON associations, summary and provenance. `--limit-repos`
+selects the first N sorted repository names after full frame validation, not a
+representative sample. The Python `analyze_call` API supports individual-site
+inspection without scanning the corpus. Inputs and readable source hashes are
+rechecked before writing. Retain unresolved records for missing/unparseable source.
+
+Review annotations before using them in any method-level join. Existing saved
+owner names and call labels remain intact; static registration evidence neither
+proves execution nor validates tool selection or returned values. Production-method
+guardrail prevalence remains pending. Synthetic checks run with
+`py -3.14 -B -m unittest pipeline.test_tool_regulation_associations`.
