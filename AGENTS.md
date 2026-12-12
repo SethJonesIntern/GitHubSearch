@@ -35,6 +35,17 @@ runtime guardrails, and 105 with identified automated test-suite guardrails.
 These counts inherit the frozen source-review and detection limitations. The
 call-graph blast-radius rerun is tracked separately below.
 
+**Testing terminology and Joern follow-up (2026-12-12).** In current reporting,
+checks made by tests are **tests of LLM responses or response-dependent effects**.
+Use **guardrail** for runtime mechanisms. Historical artifacts retain their saved
+`test_suite` field names. The 105 retained methods with source-reviewed test
+checks are a baseline for this testing question. Their positive annotations carry
+no Joern slice IDs. For a slice-based reassessment, trace the production response
+binding to the returned value or observable effect. Trace the corresponding test
+value or observed effect to an assertion or equivalent test failure. Verify the
+connection across the production/test boundary in source, and record mocks,
+slice identifiers, and unresolved links. The slice-based reassessment has not run.
+
 ### User instructions and decisions to preserve
 
 - Two arms: **test-suite guardrails** (pyMethods2Test correspondence plus
@@ -390,6 +401,11 @@ revised analyzed frame and the downstream (one or more call-graph hops) share
 over repos with usable graphs. Count each repo once, require downstream paths
 to reach an in-scope framework call, and report graph coverage. Record the
 per-repo function medians separately for comparison with the historical check.
+Run `py -3.14 -B -m pipeline.repo_blast_radius --decisions FINAL_REPORT --output NEW.json`
+from the repository root. The runner reads pass/fail repository decisions, the
+frozen all-context framework calls, and saved Stage-5 invoker and graph-health
+CSVs. Supply `--calls` if the finalized cuts also change eligible call sites.
+The JSON includes input hashes, denominators and one row per retained repo.
 
 1. **An agentic application is one that imports an agentic framework** (2026-08-27).
    A repo reaching a model only through a raw SDK (`openai`, `anthropic`, `ollama`,
