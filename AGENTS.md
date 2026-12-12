@@ -35,6 +35,15 @@ runtime guardrails, and 105 with identified automated test-suite guardrails.
 These counts inherit the frozen source-review and detection limitations. The
 call-graph blast-radius rerun is tracked separately below.
 
+The same 353 complete-case repositories support a focal-method comparison.
+pyMethods2Test mapped at least one test to 189/4,517 methods with a detected
+direct framework call (4.18%) and 69,645/1,111,898 other production methods
+(6.26%). The groups have 415 and 145,263 distinct mapped tests, respectively.
+Other methods have no detected direct in-scope framework call and may include
+transitive invokers or missed calls. See
+`pipeline/artifacts/test_code_ratio/2026-12-12-paired-focal-comparison-v1/summary.json`
+for per-repo counts, exact-match sensitivity, and saved input hashes.
+
 **Testing terminology and Joern follow-up (2026-12-12).** In current reporting,
 checks made by tests are **tests of LLM responses or response-dependent effects**.
 Use **guardrail** for runtime mechanisms. Historical artifacts retain their saved

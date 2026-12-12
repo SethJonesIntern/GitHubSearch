@@ -1,0 +1,5714 @@
+{
+  "population": "Same 353 retained complete-case repos contributing the 4,517 production LLM methods.",
+  "repository_count": 353,
+  "definitions": {
+    "llm": "Production method with at least one detected direct in-scope framework call.",
+    "other": "Production method with no detected direct in-scope framework call. May include transitive invokers or missed calls.",
+    "focal_mapped": "At least one saved pyMethods2Test focal-method mapping. Includes exact and fuzzy method matching."
+  },
+  "inputs": [
+    {
+      "path": "pipeline/artifacts/test_code_ratio/2026-12-12-retained-statistics-v1/methods.csv",
+      "sha256": "f388d8d99128b09ef0ba1835928951c07e1ea1a9d28ad80935afc608462480e8"
+    },
+    {
+      "path": "pipeline/artifacts/method_test_baseline/methods.csv",
+      "sha256": "8404f9480b9cce87eab691fb0063f2495853e42103c93f9329380f70eafd1882"
+    },
+    {
+      "path": "pipeline/artifacts/method_test_baseline/by_repo.csv",
+      "sha256": "7a032368fe11f7aa9118bee8ba3b711be5256666ae737afafcc4959e769798e5"
+    },
+    {
+      "path": "pipeline/artifacts/pym2t_focal_tests.csv",
+      "sha256": "de53b0f8073d4c5f098f0e2c6607c4689876edca4cb4030bdcb8179e7d470097"
+    }
+  ],
+  "pooled": {
+    "llm": {
+      "methods": 4517,
+      "focal_mapped_methods": 189,
+      "exact_focal_mapped_methods": 41,
+      "mapped_pairs": 415,
+      "exact_mapped_pairs": 51,
+      "distinct_mapped_tests": 415,
+      "focal_mapped_pct": 4.184193048483507,
+      "exact_focal_mapped_pct": 0.9076820898826655,
+      "mapped_pairs_per_matched_method": 2.195767195767196
+    },
+    "other": {
+      "methods": 1111898,
+      "focal_mapped_methods": 69645,
+      "exact_focal_mapped_methods": 23608,
+      "mapped_pairs": 145263,
+      "exact_mapped_pairs": 28632,
+      "distinct_mapped_tests": 145263,
+      "focal_mapped_pct": 6.263614108488369,
+      "exact_focal_mapped_pct": 2.1232163381892946,
+      "mapped_pairs_per_matched_method": 2.0857635149687703
+    }
+  },
+  "other_minus_llm_pp": 2.0794210600048624,
+  "tests_mapped_in_both_groups": 0,
+  "macro_repo_mean_pct": {
+    "llm": 5.162336524683033,
+    "other": 6.472041326987915
+  },
+  "median_within_repo_other_minus_llm_pp": 2.5220680958385877,
+  "repos_with_higher_rate": {
+    "other": 265,
+    "llm": 68,
+    "tie": 20
+  },
+  "by_repo": {
+    "0ca/BoxPwnr": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1118,
+        "focal_mapped_methods": 60,
+        "exact_focal_mapped_methods": 20,
+        "mapped_pairs": 93,
+        "exact_mapped_pairs": 24
+      }
+    },
+    "10xHub/Agentflow": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1733,
+        "focal_mapped_methods": 213,
+        "exact_focal_mapped_methods": 73,
+        "mapped_pairs": 356,
+        "exact_mapped_pairs": 79
+      }
+    },
+    "AI-NAtive-I/agent-ros-bridge": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2275,
+        "focal_mapped_methods": 354,
+        "exact_focal_mapped_methods": 168,
+        "mapped_pairs": 709,
+        "exact_mapped_pairs": 197
+      }
+    },
+    "Acacian/aegis": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2314,
+        "focal_mapped_methods": 383,
+        "exact_focal_mapped_methods": 153,
+        "mapped_pairs": 679,
+        "exact_mapped_pairs": 197
+      }
+    },
+    "Aggregate-Intellect/sherpa": {
+      "llm": {
+        "methods": 27,
+        "focal_mapped_methods": 3,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 4,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 658,
+        "focal_mapped_methods": 47,
+        "exact_focal_mapped_methods": 17,
+        "mapped_pairs": 77,
+        "exact_mapped_pairs": 20
+      }
+    },
+    "AleksNeStu/ai-real-estate-assistant": {
+      "llm": {
+        "methods": 18,
+        "focal_mapped_methods": 5,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 8,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2875,
+        "focal_mapped_methods": 540,
+        "exact_focal_mapped_methods": 206,
+        "mapped_pairs": 1065,
+        "exact_mapped_pairs": 240
+      }
+    },
+    "Alex8791-cyber/cognithor": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 10345,
+        "focal_mapped_methods": 1431,
+        "exact_focal_mapped_methods": 648,
+        "mapped_pairs": 2541,
+        "exact_mapped_pairs": 792
+      }
+    },
+    "ArchAI-Labs/code_explainer": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 45,
+        "focal_mapped_methods": 8,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 15,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "Arize-ai/openinference": {
+      "llm": {
+        "methods": 42,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2817,
+        "focal_mapped_methods": 16,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 24,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "AstraSolis/astrbot_proactive_reply": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 337,
+        "focal_mapped_methods": 4,
+        "exact_focal_mapped_methods": 2,
+        "mapped_pairs": 5,
+        "exact_mapped_pairs": 2
+      }
+    },
+    "Ayleovelle/astrbot_plugin_sylanne": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3755,
+        "focal_mapped_methods": 21,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 33,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "AzulClaw/AzulClaw-Core": {
+      "llm": {
+        "methods": 8,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1010,
+        "focal_mapped_methods": 24,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 34,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "Azure-Samples/holiday-peak-hub": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2292,
+        "focal_mapped_methods": 185,
+        "exact_focal_mapped_methods": 41,
+        "mapped_pairs": 268,
+        "exact_mapped_pairs": 47
+      }
+    },
+    "Azure/agentops": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1222,
+        "focal_mapped_methods": 67,
+        "exact_focal_mapped_methods": 10,
+        "mapped_pairs": 154,
+        "exact_mapped_pairs": 10
+      }
+    },
+    "Azure/gpt-rag-orchestrator": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 518,
+        "focal_mapped_methods": 29,
+        "exact_focal_mapped_methods": 7,
+        "mapped_pairs": 49,
+        "exact_mapped_pairs": 7
+      }
+    },
+    "BG8CFB/TradingAgents-CN": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2918,
+        "focal_mapped_methods": 88,
+        "exact_focal_mapped_methods": 20,
+        "mapped_pairs": 137,
+        "exact_mapped_pairs": 24
+      }
+    },
+    "BeautyyuYanli/Kapybara": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 639,
+        "focal_mapped_methods": 24,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 43,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "BioGeMT/agentomics-ml": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 515,
+        "focal_mapped_methods": 5,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 7,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "BjornMelin/docmind-ai-llm": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1305,
+        "focal_mapped_methods": 87,
+        "exact_focal_mapped_methods": 7,
+        "mapped_pairs": 133,
+        "exact_mapped_pairs": 7
+      }
+    },
+    "Chrisolande/Medical-Research-Assistant": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 157,
+        "focal_mapped_methods": 36,
+        "exact_focal_mapped_methods": 19,
+        "mapped_pairs": 60,
+        "exact_mapped_pairs": 19
+      }
+    },
+    "Cisco-Talos/PEAK-Assistant": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 268,
+        "focal_mapped_methods": 10,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 20,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "Citrus-bit/Anaxa": {
+      "llm": {
+        "methods": 8,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1700,
+        "focal_mapped_methods": 46,
+        "exact_focal_mapped_methods": 18,
+        "mapped_pairs": 107,
+        "exact_mapped_pairs": 27
+      }
+    },
+    "Corpus-OS/corpusos": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2511,
+        "focal_mapped_methods": 144,
+        "exact_focal_mapped_methods": 13,
+        "mapped_pairs": 296,
+        "exact_mapped_pairs": 16
+      }
+    },
+    "Devsoul2026/Hermes-One-Click": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 13403,
+        "focal_mapped_methods": 1049,
+        "exact_focal_mapped_methods": 137,
+        "mapped_pairs": 2013,
+        "exact_mapped_pairs": 154
+      }
+    },
+    "ENDEVSOLS/Long-Trainer": {
+      "llm": {
+        "methods": 12,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 242,
+        "focal_mapped_methods": 5,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 8,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "EPFLiGHT/mmore": {
+      "llm": {
+        "methods": 16,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 910,
+        "focal_mapped_methods": 21,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 40,
+        "exact_mapped_pairs": 6
+      }
+    },
+    "EfficientContext/ContextPilot": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 733,
+        "focal_mapped_methods": 33,
+        "exact_focal_mapped_methods": 14,
+        "mapped_pairs": 47,
+        "exact_mapped_pairs": 15
+      }
+    },
+    "EvoScientist/EvoScientist": {
+      "llm": {
+        "methods": 16,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2881,
+        "focal_mapped_methods": 118,
+        "exact_focal_mapped_methods": 28,
+        "mapped_pairs": 220,
+        "exact_mapped_pairs": 33
+      }
+    },
+    "ExtensionShield/ExtensionShield": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 846,
+        "focal_mapped_methods": 39,
+        "exact_focal_mapped_methods": 4,
+        "mapped_pairs": 67,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "FaustoS88/Pydantic-AI-Pinescript-Expert": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 76,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "FlanChanXwO/astrbot_plugin_rsshub": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1398,
+        "focal_mapped_methods": 45,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 72,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "FlanChanXwO/astrbot_plugin_status": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 114,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "GetBindu/Bindu": {
+      "llm": {
+        "methods": 33,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 878,
+        "focal_mapped_methods": 112,
+        "exact_focal_mapped_methods": 40,
+        "mapped_pairs": 251,
+        "exact_mapped_pairs": 43
+      }
+    },
+    "Gianthard-cyh/ValiRef": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 312,
+        "focal_mapped_methods": 9,
+        "exact_focal_mapped_methods": 2,
+        "mapped_pairs": 14,
+        "exact_mapped_pairs": 2
+      }
+    },
+    "GoogleCloudPlatform/cloud-learning-platform": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 5499,
+        "focal_mapped_methods": 86,
+        "exact_focal_mapped_methods": 83,
+        "mapped_pairs": 99,
+        "exact_mapped_pairs": 83
+      }
+    },
+    "GoogleCloudPlatform/core-solution-services": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 932,
+        "focal_mapped_methods": 4,
+        "exact_focal_mapped_methods": 2,
+        "mapped_pairs": 5,
+        "exact_mapped_pairs": 2
+      }
+    },
+    "GoogleCloudPlatform/terraform-genai-rag": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 263,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "GrafeoDB/grafeo-memory": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 211,
+        "focal_mapped_methods": 3,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 9,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "Grigorij-Dudnik/Clean-Coder-AI": {
+      "llm": {
+        "methods": 13,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 179,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "HKUDS/MGP": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 639,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "HKUDS/ViMax": {
+      "llm": {
+        "methods": 17,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 375,
+        "focal_mapped_methods": 6,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 7,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "Haohao-end/openagent": {
+      "llm": {
+        "methods": 35,
+        "focal_mapped_methods": 5,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 10,
+        "exact_mapped_pairs": 1
+      },
+      "other": {
+        "methods": 1905,
+        "focal_mapped_methods": 116,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 200,
+        "exact_mapped_pairs": 6
+      }
+    },
+    "Health-Informatics-UoN/lettuce": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 133,
+        "focal_mapped_methods": 5,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 8,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "HimanshuMohanty-Git24/RakshaQuant": {
+      "llm": {
+        "methods": 11,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 597,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "Hmbown/rlmagents": {
+      "llm": {
+        "methods": 14,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2235,
+        "focal_mapped_methods": 97,
+        "exact_focal_mapped_methods": 42,
+        "mapped_pairs": 162,
+        "exact_mapped_pairs": 42
+      }
+    },
+    "IABTechLab/buyer-agent": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1277,
+        "focal_mapped_methods": 131,
+        "exact_focal_mapped_methods": 36,
+        "mapped_pairs": 313,
+        "exact_mapped_pairs": 48
+      }
+    },
+    "IABTechLab/seller-agent": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1155,
+        "focal_mapped_methods": 65,
+        "exact_focal_mapped_methods": 18,
+        "mapped_pairs": 100,
+        "exact_mapped_pairs": 19
+      }
+    },
+    "IBM/ibm-watsonx-orchestrate-adk": {
+      "llm": {
+        "methods": 8,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3036,
+        "focal_mapped_methods": 73,
+        "exact_focal_mapped_methods": 30,
+        "mapped_pairs": 133,
+        "exact_mapped_pairs": 31
+      }
+    },
+    "Insight-Services-APAC/ingenious": {
+      "llm": {
+        "methods": 16,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1199,
+        "focal_mapped_methods": 153,
+        "exact_focal_mapped_methods": 44,
+        "mapped_pairs": 369,
+        "exact_mapped_pairs": 44
+      }
+    },
+    "JetXu-LLM/llama-github": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 186,
+        "focal_mapped_methods": 14,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 17,
+        "exact_mapped_pairs": 6
+      }
+    },
+    "JohnnyFiv3r/Core-Memory": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3236,
+        "focal_mapped_methods": 167,
+        "exact_focal_mapped_methods": 19,
+        "mapped_pairs": 218,
+        "exact_mapped_pairs": 20
+      }
+    },
+    "KasarLabs/cairo-coder": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 244,
+        "focal_mapped_methods": 18,
+        "exact_focal_mapped_methods": 11,
+        "mapped_pairs": 36,
+        "exact_mapped_pairs": 11
+      }
+    },
+    "LearningCircuit/local-deep-research": {
+      "llm": {
+        "methods": 62,
+        "focal_mapped_methods": 24,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 68,
+        "exact_mapped_pairs": 6
+      },
+      "other": {
+        "methods": 4559,
+        "focal_mapped_methods": 839,
+        "exact_focal_mapped_methods": 145,
+        "mapped_pairs": 2449,
+        "exact_mapped_pairs": 201
+      }
+    },
+    "MODSetter/SurfSense": {
+      "llm": {
+        "methods": 14,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 6699,
+        "focal_mapped_methods": 188,
+        "exact_focal_mapped_methods": 27,
+        "mapped_pairs": 305,
+        "exact_mapped_pairs": 27
+      }
+    },
+    "MSDLLCpapers/teal-agents": {
+      "llm": {
+        "methods": 17,
+        "focal_mapped_methods": 3,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 13,
+        "exact_mapped_pairs": 1
+      },
+      "other": {
+        "methods": 892,
+        "focal_mapped_methods": 100,
+        "exact_focal_mapped_methods": 36,
+        "mapped_pairs": 222,
+        "exact_mapped_pairs": 37
+      }
+    },
+    "MantisAI/sieves": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 580,
+        "focal_mapped_methods": 3,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 10,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "MarksStuff/github-agent": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 809,
+        "focal_mapped_methods": 81,
+        "exact_focal_mapped_methods": 58,
+        "mapped_pairs": 129,
+        "exact_mapped_pairs": 60
+      }
+    },
+    "MemMachine/MemMachine": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2569,
+        "focal_mapped_methods": 201,
+        "exact_focal_mapped_methods": 82,
+        "mapped_pairs": 385,
+        "exact_mapped_pairs": 88
+      }
+    },
+    "MigoXLab/dingo": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1195,
+        "focal_mapped_methods": 33,
+        "exact_focal_mapped_methods": 22,
+        "mapped_pairs": 50,
+        "exact_mapped_pairs": 23
+      }
+    },
+    "NVIDIA-AI-Blueprints/aiq": {
+      "llm": {
+        "methods": 23,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 3,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1961,
+        "focal_mapped_methods": 116,
+        "exact_focal_mapped_methods": 32,
+        "mapped_pairs": 221,
+        "exact_mapped_pairs": 32
+      }
+    },
+    "NVIDIA-AI-Blueprints/biomedical-aiq-research-agent": {
+      "llm": {
+        "methods": 15,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 48,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "NVIDIA/NeMo-Agent-Toolkit": {
+      "llm": {
+        "methods": 79,
+        "focal_mapped_methods": 3,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 4,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 5123,
+        "focal_mapped_methods": 244,
+        "exact_focal_mapped_methods": 83,
+        "mapped_pairs": 476,
+        "exact_mapped_pairs": 85
+      }
+    },
+    "NVIDIA/SkillSpector": {
+      "llm": {
+        "methods": 8,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 668,
+        "focal_mapped_methods": 34,
+        "exact_focal_mapped_methods": 5,
+        "mapped_pairs": 58,
+        "exact_mapped_pairs": 5
+      }
+    },
+    "Nantero1/ai-first-devops-toolkit": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 87,
+        "focal_mapped_methods": 27,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 86,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "NorthlandPositronics/Cogtrix": {
+      "llm": {
+        "methods": 8,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2825,
+        "focal_mapped_methods": 292,
+        "exact_focal_mapped_methods": 75,
+        "mapped_pairs": 523,
+        "exact_mapped_pairs": 84
+      }
+    },
+    "NousResearch/hermes-agent": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 26019,
+        "focal_mapped_methods": 1323,
+        "exact_focal_mapped_methods": 126,
+        "mapped_pairs": 1857,
+        "exact_mapped_pairs": 138
+      }
+    },
+    "Noveum/noveum-trace": {
+      "llm": {
+        "methods": 49,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1539,
+        "focal_mapped_methods": 228,
+        "exact_focal_mapped_methods": 92,
+        "mapped_pairs": 579,
+        "exact_mapped_pairs": 111
+      }
+    },
+    "OPPO-PersonalAI/Agent-KB": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2767,
+        "focal_mapped_methods": 61,
+        "exact_focal_mapped_methods": 40,
+        "mapped_pairs": 140,
+        "exact_mapped_pairs": 57
+      }
+    },
+    "Open-Source-Legal/OpenContracts": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 4,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 5253,
+        "focal_mapped_methods": 158,
+        "exact_focal_mapped_methods": 46,
+        "mapped_pairs": 310,
+        "exact_mapped_pairs": 46
+      }
+    },
+    "OpenDCAI/Mycel": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3464,
+        "focal_mapped_methods": 54,
+        "exact_focal_mapped_methods": 4,
+        "mapped_pairs": 84,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "OpenDCAI/OpenResearchFlow": {
+      "llm": {
+        "methods": 23,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3869,
+        "focal_mapped_methods": 55,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 66,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "OpenDataBox/Workspace-Bench": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1989,
+        "focal_mapped_methods": 167,
+        "exact_focal_mapped_methods": 44,
+        "mapped_pairs": 299,
+        "exact_mapped_pairs": 46
+      }
+    },
+    "OpenGradient/tee-gateway": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 222,
+        "focal_mapped_methods": 7,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 9,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "PlagueHO/microsoft-foundry-jumpstart": {
+      "llm": {
+        "methods": 9,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 346,
+        "focal_mapped_methods": 75,
+        "exact_focal_mapped_methods": 50,
+        "mapped_pairs": 140,
+        "exact_mapped_pairs": 50
+      }
+    },
+    "PostHog/posthog": {
+      "llm": {
+        "methods": 66,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 64075,
+        "focal_mapped_methods": 1421,
+        "exact_focal_mapped_methods": 443,
+        "mapped_pairs": 2344,
+        "exact_mapped_pairs": 449
+      }
+    },
+    "PostHog/posthog-python": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1163,
+        "focal_mapped_methods": 99,
+        "exact_focal_mapped_methods": 46,
+        "mapped_pairs": 174,
+        "exact_mapped_pairs": 66
+      }
+    },
+    "PrefectHQ/marvin": {
+      "llm": {
+        "methods": 15,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 649,
+        "focal_mapped_methods": 28,
+        "exact_focal_mapped_methods": 8,
+        "mapped_pairs": 52,
+        "exact_mapped_pairs": 8
+      }
+    },
+    "Privatris/AgentLeak": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 800,
+        "focal_mapped_methods": 16,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 23,
+        "exact_mapped_pairs": 8
+      }
+    },
+    "PurpleAILAB/Decepticon": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2558,
+        "focal_mapped_methods": 169,
+        "exact_focal_mapped_methods": 13,
+        "mapped_pairs": 304,
+        "exact_mapped_pairs": 14
+      }
+    },
+    "PyPilot-ai/PyPilot-ai": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 496,
+        "focal_mapped_methods": 21,
+        "exact_focal_mapped_methods": 12,
+        "mapped_pairs": 37,
+        "exact_mapped_pairs": 14
+      }
+    },
+    "Qredence/agentic-kernel": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1044,
+        "focal_mapped_methods": 93,
+        "exact_focal_mapped_methods": 64,
+        "mapped_pairs": 122,
+        "exact_mapped_pairs": 67
+      }
+    },
+    "RHEcosystemAppEng/sast-ai-workflow": {
+      "llm": {
+        "methods": 8,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 711,
+        "focal_mapped_methods": 32,
+        "exact_focal_mapped_methods": 4,
+        "mapped_pairs": 73,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "Rishabh-Bajpai/Chanakya-Local-Friend": {
+      "llm": {
+        "methods": 18,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1207,
+        "focal_mapped_methods": 9,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 15,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "Root-IO-Labs/open-agent-teams": {
+      "llm": {
+        "methods": 17,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1115,
+        "focal_mapped_methods": 111,
+        "exact_focal_mapped_methods": 38,
+        "mapped_pairs": 187,
+        "exact_mapped_pairs": 39
+      }
+    },
+    "Rvosy/Sakura": {
+      "llm": {
+        "methods": 41,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 4886,
+        "focal_mapped_methods": 112,
+        "exact_focal_mapped_methods": 5,
+        "mapped_pairs": 155,
+        "exact_mapped_pairs": 5
+      }
+    },
+    "SALT-NLP/autometrics": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1235,
+        "focal_mapped_methods": 85,
+        "exact_focal_mapped_methods": 31,
+        "mapped_pairs": 128,
+        "exact_mapped_pairs": 39
+      }
+    },
+    "SHAdd0WTAka/Zen-Ai-Pentest": {
+      "llm": {
+        "methods": 9,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 10395,
+        "focal_mapped_methods": 1785,
+        "exact_focal_mapped_methods": 991,
+        "mapped_pairs": 6166,
+        "exact_mapped_pairs": 1783
+      }
+    },
+    "SREGym/SREGym": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2390,
+        "focal_mapped_methods": 14,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 16,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "SarthakJariwala/sqlsaber": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1334,
+        "focal_mapped_methods": 53,
+        "exact_focal_mapped_methods": 17,
+        "mapped_pairs": 74,
+        "exact_mapped_pairs": 17
+      }
+    },
+    "ScrapeGraphAI/Scrapegraph-ai": {
+      "llm": {
+        "methods": 28,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 373,
+        "focal_mapped_methods": 31,
+        "exact_focal_mapped_methods": 13,
+        "mapped_pairs": 84,
+        "exact_mapped_pairs": 14
+      }
+    },
+    "Serverless-Devs/agentrun-sdk-python": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2538,
+        "focal_mapped_methods": 798,
+        "exact_focal_mapped_methods": 532,
+        "mapped_pairs": 1313,
+        "exact_mapped_pairs": 550
+      }
+    },
+    "Significant-Gravitas/AutoGPT": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 9261,
+        "focal_mapped_methods": 505,
+        "exact_focal_mapped_methods": 71,
+        "mapped_pairs": 1148,
+        "exact_mapped_pairs": 81
+      }
+    },
+    "SocialAI-tianji/Tianji": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 218,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "SponsioLabs/Sponsio": {
+      "llm": {
+        "methods": 8,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1512,
+        "focal_mapped_methods": 35,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 60,
+        "exact_mapped_pairs": 6
+      }
+    },
+    "SuperagenticAI/superqode": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 9486,
+        "focal_mapped_methods": 157,
+        "exact_focal_mapped_methods": 23,
+        "mapped_pairs": 230,
+        "exact_mapped_pairs": 25
+      }
+    },
+    "TauricResearch/TradingAgents": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 299,
+        "focal_mapped_methods": 15,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 20,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "TencentBlueKing/bk-aidev-agent": {
+      "llm": {
+        "methods": 18,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1890,
+        "focal_mapped_methods": 140,
+        "exact_focal_mapped_methods": 63,
+        "mapped_pairs": 294,
+        "exact_mapped_pairs": 66
+      }
+    },
+    "Text2SqlAgent/text2sql-framework": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 100,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "The-Swarm-Corporation/swarms-memory": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 168,
+        "focal_mapped_methods": 13,
+        "exact_focal_mapped_methods": 12,
+        "mapped_pairs": 16,
+        "exact_mapped_pairs": 13
+      }
+    },
+    "TracecatHQ/tracecat": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 8166,
+        "focal_mapped_methods": 445,
+        "exact_focal_mapped_methods": 120,
+        "mapped_pairs": 800,
+        "exact_mapped_pairs": 124
+      }
+    },
+    "Trampoline-AI/predict-rlm": {
+      "llm": {
+        "methods": 9,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2120,
+        "focal_mapped_methods": 30,
+        "exact_focal_mapped_methods": 2,
+        "mapped_pairs": 46,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "UiPath/uipath-integrations-python": {
+      "llm": {
+        "methods": 24,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 921,
+        "focal_mapped_methods": 45,
+        "exact_focal_mapped_methods": 5,
+        "mapped_pairs": 79,
+        "exact_mapped_pairs": 5
+      }
+    },
+    "Upsonic/Upsonic": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 6498,
+        "focal_mapped_methods": 214,
+        "exact_focal_mapped_methods": 126,
+        "mapped_pairs": 371,
+        "exact_mapped_pairs": 136
+      }
+    },
+    "VirtualPatientEngine/AIAgents4Pharma": {
+      "llm": {
+        "methods": 20,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 497,
+        "focal_mapped_methods": 50,
+        "exact_focal_mapped_methods": 9,
+        "mapped_pairs": 97,
+        "exact_mapped_pairs": 9
+      }
+    },
+    "Wh1isper/ya-mono": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 4082,
+        "focal_mapped_methods": 187,
+        "exact_focal_mapped_methods": 64,
+        "mapped_pairs": 415,
+        "exact_mapped_pairs": 69
+      }
+    },
+    "Yanyutin753/LambChat": {
+      "llm": {
+        "methods": 21,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 4,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 4080,
+        "focal_mapped_methods": 72,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 117,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "Zhenhaooo/PCASim": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1184,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "aaronjmars/MiroShark": {
+      "llm": {
+        "methods": 17,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1850,
+        "focal_mapped_methods": 32,
+        "exact_focal_mapped_methods": 4,
+        "mapped_pairs": 54,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "aegra/aegra": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 715,
+        "focal_mapped_methods": 126,
+        "exact_focal_mapped_methods": 29,
+        "mapped_pairs": 315,
+        "exact_mapped_pairs": 29
+      }
+    },
+    "agencyenterprise/draft-detective": {
+      "llm": {
+        "methods": 58,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1106,
+        "focal_mapped_methods": 28,
+        "exact_focal_mapped_methods": 2,
+        "mapped_pairs": 53,
+        "exact_mapped_pairs": 2
+      }
+    },
+    "agentbay-ai/wuying-agentbay-sdk": {
+      "llm": {
+        "methods": 18,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3544,
+        "focal_mapped_methods": 27,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 77,
+        "exact_mapped_pairs": 8
+      }
+    },
+    "agentguard-ai/tealtiger": {
+      "llm": {
+        "methods": 11,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 616,
+        "focal_mapped_methods": 19,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 33,
+        "exact_mapped_pairs": 10
+      }
+    },
+    "agentiqs/mcp-kit-python": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 149,
+        "focal_mapped_methods": 41,
+        "exact_focal_mapped_methods": 18,
+        "mapped_pairs": 112,
+        "exact_mapped_pairs": 22
+      }
+    },
+    "agentscope-ai/agentscope": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2196,
+        "focal_mapped_methods": 7,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 8,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "agentscope-ai/agentscope-runtime": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2042,
+        "focal_mapped_methods": 60,
+        "exact_focal_mapped_methods": 37,
+        "mapped_pairs": 94,
+        "exact_mapped_pairs": 41
+      }
+    },
+    "agiresearch/Cerebrum": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 820,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 3,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "ai-christianson/RA.Aid": {
+      "llm": {
+        "methods": 17,
+        "focal_mapped_methods": 8,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 11,
+        "exact_mapped_pairs": 3
+      },
+      "other": {
+        "methods": 558,
+        "focal_mapped_methods": 112,
+        "exact_focal_mapped_methods": 70,
+        "mapped_pairs": 232,
+        "exact_mapped_pairs": 74
+      }
+    },
+    "ai-forever/giga_agent": {
+      "llm": {
+        "methods": 49,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3196,
+        "focal_mapped_methods": 19,
+        "exact_focal_mapped_methods": 2,
+        "mapped_pairs": 25,
+        "exact_mapped_pairs": 2
+      }
+    },
+    "aiteachme/AITeachMe": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 5425,
+        "focal_mapped_methods": 36,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 62,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "aivrar/portable-hermes-agent": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 16952,
+        "focal_mapped_methods": 1179,
+        "exact_focal_mapped_methods": 142,
+        "mapped_pairs": 2199,
+        "exact_mapped_pairs": 159
+      }
+    },
+    "alibaba/loongsuite-python": {
+      "llm": {
+        "methods": 14,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 4391,
+        "focal_mapped_methods": 29,
+        "exact_focal_mapped_methods": 13,
+        "mapped_pairs": 70,
+        "exact_mapped_pairs": 15
+      }
+    },
+    "allenai/agent-baselines": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 286,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "amazon-science/CodeAssistBench": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 941,
+        "focal_mapped_methods": 147,
+        "exact_focal_mapped_methods": 71,
+        "mapped_pairs": 261,
+        "exact_mapped_pairs": 72
+      }
+    },
+    "anchorco/anchor-sdk": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 133,
+        "focal_mapped_methods": 9,
+        "exact_focal_mapped_methods": 5,
+        "mapped_pairs": 16,
+        "exact_mapped_pairs": 5
+      }
+    },
+    "andrewbartels1/SolidworksMCP-python": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 7,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1228,
+        "focal_mapped_methods": 181,
+        "exact_focal_mapped_methods": 26,
+        "mapped_pairs": 481,
+        "exact_mapped_pairs": 30
+      }
+    },
+    "apache/airflow": {
+      "llm": {
+        "methods": 8,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 3,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 22908,
+        "focal_mapped_methods": 1178,
+        "exact_focal_mapped_methods": 696,
+        "mapped_pairs": 2054,
+        "exact_mapped_pairs": 764
+      }
+    },
+    "apache/burr": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1630,
+        "focal_mapped_methods": 103,
+        "exact_focal_mapped_methods": 47,
+        "mapped_pairs": 207,
+        "exact_mapped_pairs": 53
+      }
+    },
+    "arcprize/ARC-AGI-3-Agents": {
+      "llm": {
+        "methods": 8,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 162,
+        "focal_mapped_methods": 5,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 7,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "arieradle/shekel": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 448,
+        "focal_mapped_methods": 61,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 116,
+        "exact_mapped_pairs": 8
+      }
+    },
+    "arklexai/arksim": {
+      "llm": {
+        "methods": 13,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 512,
+        "focal_mapped_methods": 25,
+        "exact_focal_mapped_methods": 4,
+        "mapped_pairs": 44,
+        "exact_mapped_pairs": 6
+      }
+    },
+    "arm/metis": {
+      "llm": {
+        "methods": 8,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1356,
+        "focal_mapped_methods": 20,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 59,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "arun-gupta/agentic-tictactoe": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 189,
+        "focal_mapped_methods": 4,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 9,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "ascending-llc/jarvis-registry": {
+      "llm": {
+        "methods": 9,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2422,
+        "focal_mapped_methods": 230,
+        "exact_focal_mapped_methods": 47,
+        "mapped_pairs": 484,
+        "exact_mapped_pairs": 47
+      }
+    },
+    "auth0/auth0-ai-python": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 283,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "avnlp/dspy-opt": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 57,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "aws-samples/sample-apj-sup-sa": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3075,
+        "focal_mapped_methods": 36,
+        "exact_focal_mapped_methods": 9,
+        "mapped_pairs": 55,
+        "exact_mapped_pairs": 9
+      }
+    },
+    "awslabs/llm-evaluation-system": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 836,
+        "focal_mapped_methods": 48,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 94,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "awslabs/threat-designer": {
+      "llm": {
+        "methods": 20,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 678,
+        "focal_mapped_methods": 31,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 66,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "axsaucedo/pydantic-ai-server": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 270,
+        "focal_mapped_methods": 19,
+        "exact_focal_mapped_methods": 8,
+        "mapped_pairs": 39,
+        "exact_mapped_pairs": 12
+      }
+    },
+    "baserow/baserow": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 4,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 11066,
+        "focal_mapped_methods": 646,
+        "exact_focal_mapped_methods": 393,
+        "mapped_pairs": 1298,
+        "exact_mapped_pairs": 606
+      }
+    },
+    "basicmachines-co/basic-memory": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3715,
+        "focal_mapped_methods": 445,
+        "exact_focal_mapped_methods": 95,
+        "mapped_pairs": 929,
+        "exact_mapped_pairs": 100
+      }
+    },
+    "basnijholt/agent-cli": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 5,
+        "exact_mapped_pairs": 1
+      },
+      "other": {
+        "methods": 1211,
+        "focal_mapped_methods": 132,
+        "exact_focal_mapped_methods": 48,
+        "mapped_pairs": 224,
+        "exact_mapped_pairs": 50
+      }
+    },
+    "beatwad/LinkedIn-AI-Job-Applier-Ultimate": {
+      "llm": {
+        "methods": 34,
+        "focal_mapped_methods": 9,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 12,
+        "exact_mapped_pairs": 6
+      },
+      "other": {
+        "methods": 644,
+        "focal_mapped_methods": 101,
+        "exact_focal_mapped_methods": 25,
+        "mapped_pairs": 230,
+        "exact_mapped_pairs": 28
+      }
+    },
+    "benseverndev-oss/goldenmatch": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 10811,
+        "focal_mapped_methods": 551,
+        "exact_focal_mapped_methods": 117,
+        "mapped_pairs": 847,
+        "exact_mapped_pairs": 122
+      }
+    },
+    "bibinprathap/VeritasGraph": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 4673,
+        "focal_mapped_methods": 444,
+        "exact_focal_mapped_methods": 211,
+        "mapped_pairs": 809,
+        "exact_mapped_pairs": 224
+      }
+    },
+    "bmigette/BA2TradePlatform": {
+      "llm": {
+        "methods": 15,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 5737,
+        "focal_mapped_methods": 109,
+        "exact_focal_mapped_methods": 27,
+        "mapped_pairs": 151,
+        "exact_mapped_pairs": 27
+      }
+    },
+    "borealBytes/dokploy-wizard": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2253,
+        "focal_mapped_methods": 62,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 89,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "boringdata/boring-semantic-layer": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1248,
+        "focal_mapped_methods": 29,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 59,
+        "exact_mapped_pairs": 6
+      }
+    },
+    "braintrustdata/braintrust-sdk-python": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3243,
+        "focal_mapped_methods": 59,
+        "exact_focal_mapped_methods": 18,
+        "mapped_pairs": 111,
+        "exact_mapped_pairs": 21
+      }
+    },
+    "brevia-ai/brevia": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 1
+      },
+      "other": {
+        "methods": 266,
+        "focal_mapped_methods": 43,
+        "exact_focal_mapped_methods": 31,
+        "mapped_pairs": 76,
+        "exact_mapped_pairs": 31
+      }
+    },
+    "bvcyber/Cyber-AutoAgent-ng": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 888,
+        "focal_mapped_methods": 79,
+        "exact_focal_mapped_methods": 14,
+        "mapped_pairs": 137,
+        "exact_mapped_pairs": 14
+      }
+    },
+    "chaosblade-io/chaosblade": {
+      "llm": {
+        "methods": 30,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1849,
+        "focal_mapped_methods": 149,
+        "exact_focal_mapped_methods": 39,
+        "mapped_pairs": 231,
+        "exact_mapped_pairs": 40
+      }
+    },
+    "chattermate/chattermate.chat": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 3,
+        "exact_focal_mapped_methods": 2,
+        "mapped_pairs": 8,
+        "exact_mapped_pairs": 2
+      },
+      "other": {
+        "methods": 2060,
+        "focal_mapped_methods": 143,
+        "exact_focal_mapped_methods": 47,
+        "mapped_pairs": 374,
+        "exact_mapped_pairs": 47
+      }
+    },
+    "cisco-ai-defense/ai-defense-python-sdk": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1351,
+        "focal_mapped_methods": 136,
+        "exact_focal_mapped_methods": 50,
+        "mapped_pairs": 270,
+        "exact_mapped_pairs": 51
+      }
+    },
+    "cmpnd-ai/dspy-cli": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 214,
+        "focal_mapped_methods": 3,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 4,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "codeligence/dev-agents": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1051,
+        "focal_mapped_methods": 67,
+        "exact_focal_mapped_methods": 34,
+        "mapped_pairs": 132,
+        "exact_mapped_pairs": 34
+      }
+    },
+    "codemie-ai/codemie": {
+      "llm": {
+        "methods": 50,
+        "focal_mapped_methods": 7,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 11,
+        "exact_mapped_pairs": 3
+      },
+      "other": {
+        "methods": 8948,
+        "focal_mapped_methods": 1180,
+        "exact_focal_mapped_methods": 404,
+        "mapped_pairs": 2389,
+        "exact_mapped_pairs": 418
+      }
+    },
+    "cognizant-ai-lab/neuro-san-studio": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 934,
+        "focal_mapped_methods": 25,
+        "exact_focal_mapped_methods": 11,
+        "mapped_pairs": 31,
+        "exact_mapped_pairs": 11
+      }
+    },
+    "coredipper/operon": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2387,
+        "focal_mapped_methods": 243,
+        "exact_focal_mapped_methods": 132,
+        "mapped_pairs": 390,
+        "exact_mapped_pairs": 136
+      }
+    },
+    "crestalnetwork/intentkit": {
+      "llm": {
+        "methods": 55,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2070,
+        "focal_mapped_methods": 117,
+        "exact_focal_mapped_methods": 26,
+        "mapped_pairs": 202,
+        "exact_mapped_pairs": 28
+      }
+    },
+    "cvs-health/uqlm": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 3,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 8,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 351,
+        "focal_mapped_methods": 108,
+        "exact_focal_mapped_methods": 67,
+        "mapped_pairs": 184,
+        "exact_mapped_pairs": 67
+      }
+    },
+    "datarobot-oss/datarobot-genai": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2284,
+        "focal_mapped_methods": 391,
+        "exact_focal_mapped_methods": 128,
+        "mapped_pairs": 856,
+        "exact_mapped_pairs": 139
+      }
+    },
+    "datastax/ragstack-ai": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 393,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "datawhalechina/vibe-blog": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1485,
+        "focal_mapped_methods": 45,
+        "exact_focal_mapped_methods": 35,
+        "mapped_pairs": 66,
+        "exact_mapped_pairs": 35
+      }
+    },
+    "daxa-ai/pebblo": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 380,
+        "focal_mapped_methods": 18,
+        "exact_focal_mapped_methods": 13,
+        "mapped_pairs": 21,
+        "exact_mapped_pairs": 13
+      }
+    },
+    "dbt-labs/dbt-mcp": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 522,
+        "focal_mapped_methods": 46,
+        "exact_focal_mapped_methods": 16,
+        "mapped_pairs": 111,
+        "exact_mapped_pairs": 17
+      }
+    },
+    "deepset-ai/hayhooks": {
+      "llm": {
+        "methods": 22,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 511,
+        "focal_mapped_methods": 43,
+        "exact_focal_mapped_methods": 18,
+        "mapped_pairs": 98,
+        "exact_mapped_pairs": 18
+      }
+    },
+    "deepset-ai/haystack-core-integrations": {
+      "llm": {
+        "methods": 46,
+        "focal_mapped_methods": 4,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 16,
+        "exact_mapped_pairs": 9
+      },
+      "other": {
+        "methods": 3257,
+        "focal_mapped_methods": 235,
+        "exact_focal_mapped_methods": 182,
+        "mapped_pairs": 990,
+        "exact_mapped_pairs": 629
+      }
+    },
+    "depalmar/ai_for_the_win": {
+      "llm": {
+        "methods": 21,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1587,
+        "focal_mapped_methods": 7,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 11,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "diaomin66/astrbot_plugin_omnidraw": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 296,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "digitalocean/gradient-adk": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 437,
+        "focal_mapped_methods": 6,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 11,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "django-haystack/django-haystack": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 576,
+        "focal_mapped_methods": 36,
+        "exact_focal_mapped_methods": 33,
+        "mapped_pairs": 60,
+        "exact_mapped_pairs": 54
+      }
+    },
+    "dog-qiuqiu/invincat": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2718,
+        "focal_mapped_methods": 104,
+        "exact_focal_mapped_methods": 10,
+        "mapped_pairs": 160,
+        "exact_mapped_pairs": 10
+      }
+    },
+    "double16/Cyber-AutoAgent-ng": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1703,
+        "focal_mapped_methods": 206,
+        "exact_focal_mapped_methods": 21,
+        "mapped_pairs": 329,
+        "exact_mapped_pairs": 21
+      }
+    },
+    "drussell23/JARVIS": {
+      "llm": {
+        "methods": 15,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 76758,
+        "focal_mapped_methods": 4087,
+        "exact_focal_mapped_methods": 653,
+        "mapped_pairs": 6834,
+        "exact_mapped_pairs": 765
+      }
+    },
+    "dshivendra/crewai_mcp_adapter": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 51,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "dunetrace/dunetrace": {
+      "llm": {
+        "methods": 12,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 3,
+        "exact_mapped_pairs": 3
+      },
+      "other": {
+        "methods": 1618,
+        "focal_mapped_methods": 46,
+        "exact_focal_mapped_methods": 5,
+        "mapped_pairs": 65,
+        "exact_mapped_pairs": 8
+      }
+    },
+    "dustland/vibex-py": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1018,
+        "focal_mapped_methods": 47,
+        "exact_focal_mapped_methods": 13,
+        "mapped_pairs": 91,
+        "exact_mapped_pairs": 15
+      }
+    },
+    "emanueleielo/ciana-parrot": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 246,
+        "focal_mapped_methods": 21,
+        "exact_focal_mapped_methods": 4,
+        "mapped_pairs": 30,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "enoch3712/ExtractThinker": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 445,
+        "focal_mapped_methods": 9,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 12,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "epam/statgpt-backend": {
+      "llm": {
+        "methods": 18,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3026,
+        "focal_mapped_methods": 39,
+        "exact_focal_mapped_methods": 15,
+        "mapped_pairs": 78,
+        "exact_mapped_pairs": 16
+      }
+    },
+    "ericjiang18/Agent-Q-Mix": {
+      "llm": {
+        "methods": 696,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 8096,
+        "focal_mapped_methods": 342,
+        "exact_focal_mapped_methods": 113,
+        "mapped_pairs": 947,
+        "exact_mapped_pairs": 155
+      }
+    },
+    "eval-protocol/python-sdk": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2413,
+        "focal_mapped_methods": 114,
+        "exact_focal_mapped_methods": 33,
+        "mapped_pairs": 234,
+        "exact_mapped_pairs": 36
+      }
+    },
+    "ezyang/codemcp": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 146,
+        "focal_mapped_methods": 11,
+        "exact_focal_mapped_methods": 8,
+        "mapped_pairs": 15,
+        "exact_mapped_pairs": 8
+      }
+    },
+    "facebookresearch/prompt-siren": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 517,
+        "focal_mapped_methods": 87,
+        "exact_focal_mapped_methods": 35,
+        "mapped_pairs": 221,
+        "exact_mapped_pairs": 38
+      }
+    },
+    "forge-sdlc/forge": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 831,
+        "focal_mapped_methods": 108,
+        "exact_focal_mapped_methods": 16,
+        "mapped_pairs": 199,
+        "exact_mapped_pairs": 17
+      }
+    },
+    "future-agi/traceAI": {
+      "llm": {
+        "methods": 37,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2348,
+        "focal_mapped_methods": 295,
+        "exact_focal_mapped_methods": 161,
+        "mapped_pairs": 511,
+        "exact_mapped_pairs": 161
+      }
+    },
+    "getzep/zep": {
+      "llm": {
+        "methods": 20,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 848,
+        "focal_mapped_methods": 53,
+        "exact_focal_mapped_methods": 10,
+        "mapped_pairs": 136,
+        "exact_mapped_pairs": 11
+      }
+    },
+    "ggozad/haiku.rag": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 6,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1024,
+        "focal_mapped_methods": 44,
+        "exact_focal_mapped_methods": 5,
+        "mapped_pairs": 105,
+        "exact_mapped_pairs": 5
+      }
+    },
+    "ginlix-ai/LangAlpha": {
+      "llm": {
+        "methods": 13,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 5362,
+        "focal_mapped_methods": 203,
+        "exact_focal_mapped_methods": 36,
+        "mapped_pairs": 319,
+        "exact_mapped_pairs": 40
+      }
+    },
+    "gizmax/Sandcastle": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 3,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1635,
+        "focal_mapped_methods": 378,
+        "exact_focal_mapped_methods": 63,
+        "mapped_pairs": 1176,
+        "exact_mapped_pairs": 84
+      }
+    },
+    "googleapis/python-aiplatform": {
+      "llm": {
+        "methods": 12,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 50550,
+        "focal_mapped_methods": 30,
+        "exact_focal_mapped_methods": 7,
+        "mapped_pairs": 68,
+        "exact_mapped_pairs": 7
+      }
+    },
+    "goruck/home-generative-agent": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 3,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1041,
+        "focal_mapped_methods": 55,
+        "exact_focal_mapped_methods": 7,
+        "mapped_pairs": 193,
+        "exact_mapped_pairs": 9
+      }
+    },
+    "gravel-01/proview-desktop": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 970,
+        "focal_mapped_methods": 19,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 22,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "grll/mcpadapt": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 51,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "growgraph/ontocast": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1641,
+        "focal_mapped_methods": 58,
+        "exact_focal_mapped_methods": 9,
+        "mapped_pairs": 84,
+        "exact_mapped_pairs": 9
+      }
+    },
+    "gstranded/RAGLEX": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 342,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "haohervchb/GooseLLM": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 24555,
+        "focal_mapped_methods": 319,
+        "exact_focal_mapped_methods": 165,
+        "mapped_pairs": 553,
+        "exact_mapped_pairs": 173
+      }
+    },
+    "hashgraph/hedera-agent-kit-py": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 550,
+        "focal_mapped_methods": 5,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 6,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "hidai25/eval-view": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1881,
+        "focal_mapped_methods": 92,
+        "exact_focal_mapped_methods": 22,
+        "mapped_pairs": 169,
+        "exact_mapped_pairs": 23
+      }
+    },
+    "hinthornw/trustcall": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 52,
+        "focal_mapped_methods": 4,
+        "exact_focal_mapped_methods": 2,
+        "mapped_pairs": 7,
+        "exact_mapped_pairs": 2
+      }
+    },
+    "huggingface/optimum-habana": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2600,
+        "focal_mapped_methods": 6,
+        "exact_focal_mapped_methods": 4,
+        "mapped_pairs": 7,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "hybroai/a2a-adapter": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 341,
+        "focal_mapped_methods": 48,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 101,
+        "exact_mapped_pairs": 6
+      }
+    },
+    "ikamensh/kodo": {
+      "llm": {
+        "methods": 9,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 919,
+        "focal_mapped_methods": 42,
+        "exact_focal_mapped_methods": 8,
+        "mapped_pairs": 59,
+        "exact_mapped_pairs": 9
+      }
+    },
+    "ilanbenb/wa_llm": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 146,
+        "focal_mapped_methods": 9,
+        "exact_focal_mapped_methods": 5,
+        "mapped_pairs": 11,
+        "exact_mapped_pairs": 5
+      }
+    },
+    "inclusionAI/AWorld": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 12578,
+        "focal_mapped_methods": 223,
+        "exact_focal_mapped_methods": 21,
+        "mapped_pairs": 438,
+        "exact_mapped_pairs": 23
+      }
+    },
+    "indexedlabs/pydantic-ai-gepa": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1070,
+        "focal_mapped_methods": 42,
+        "exact_focal_mapped_methods": 8,
+        "mapped_pairs": 62,
+        "exact_mapped_pairs": 8
+      }
+    },
+    "ironcladgeek/FalconSignals": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 592,
+        "focal_mapped_methods": 140,
+        "exact_focal_mapped_methods": 56,
+        "mapped_pairs": 331,
+        "exact_mapped_pairs": 60
+      }
+    },
+    "it-at-m/zammad-ai": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 332,
+        "focal_mapped_methods": 14,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 28,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "jagmarques/asqav-sdk": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 752,
+        "focal_mapped_methods": 72,
+        "exact_focal_mapped_methods": 8,
+        "mapped_pairs": 127,
+        "exact_mapped_pairs": 8
+      }
+    },
+    "jataware/archytas": {
+      "llm": {
+        "methods": 12,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 1
+      },
+      "other": {
+        "methods": 328,
+        "focal_mapped_methods": 12,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 28,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "johnson7788/MultiUserClaw": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 16615,
+        "focal_mapped_methods": 1126,
+        "exact_focal_mapped_methods": 141,
+        "mapped_pairs": 2122,
+        "exact_mapped_pairs": 158
+      }
+    },
+    "jxxghp/MoviePilot": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 9462,
+        "focal_mapped_methods": 89,
+        "exact_focal_mapped_methods": 12,
+        "mapped_pairs": 131,
+        "exact_mapped_pairs": 12
+      }
+    },
+    "kawayiYokami/astrbot_plugin_angel_heart": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 451,
+        "focal_mapped_methods": 13,
+        "exact_focal_mapped_methods": 5,
+        "mapped_pairs": 19,
+        "exact_mapped_pairs": 5
+      }
+    },
+    "kayba-ai/agentic-context-engine": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 586,
+        "focal_mapped_methods": 10,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 23,
+        "exact_mapped_pairs": 7
+      }
+    },
+    "kd-research/Techies": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 129,
+        "focal_mapped_methods": 4,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 13,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "kenhuangus/ZeroTrustAgent": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 388,
+        "focal_mapped_methods": 116,
+        "exact_focal_mapped_methods": 11,
+        "mapped_pairs": 272,
+        "exact_mapped_pairs": 12
+      }
+    },
+    "kjgpta/tracesage": {
+      "llm": {
+        "methods": 176,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 589,
+        "focal_mapped_methods": 10,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 14,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "kmavrodis/noRAG-multiagent-doc-qna": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 187,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "kreneskyp/ix": {
+      "llm": {
+        "methods": 24,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 619,
+        "focal_mapped_methods": 26,
+        "exact_focal_mapped_methods": 18,
+        "mapped_pairs": 40,
+        "exact_mapped_pairs": 21
+      }
+    },
+    "kvyb/opentulpa": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3486,
+        "focal_mapped_methods": 33,
+        "exact_focal_mapped_methods": 9,
+        "mapped_pairs": 42,
+        "exact_mapped_pairs": 10
+      }
+    },
+    "langasync/langasync": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 140,
+        "focal_mapped_methods": 24,
+        "exact_focal_mapped_methods": 5,
+        "mapped_pairs": 67,
+        "exact_mapped_pairs": 5
+      }
+    },
+    "langchain-ai/open-swe": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 4,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1958,
+        "focal_mapped_methods": 132,
+        "exact_focal_mapped_methods": 11,
+        "mapped_pairs": 260,
+        "exact_mapped_pairs": 11
+      }
+    },
+    "lastmile-ai/mcp-agent": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2537,
+        "focal_mapped_methods": 169,
+        "exact_focal_mapped_methods": 82,
+        "mapped_pairs": 311,
+        "exact_mapped_pairs": 84
+      }
+    },
+    "learntocloud/learn-to-cloud-app": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 709,
+        "focal_mapped_methods": 68,
+        "exact_focal_mapped_methods": 4,
+        "mapped_pairs": 97,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "linora-u/AgentLoom": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3015,
+        "focal_mapped_methods": 84,
+        "exact_focal_mapped_methods": 12,
+        "mapped_pairs": 138,
+        "exact_mapped_pairs": 12
+      }
+    },
+    "lksnext-ai-lab/ai-core-tools": {
+      "llm": {
+        "methods": 8,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2127,
+        "focal_mapped_methods": 24,
+        "exact_focal_mapped_methods": 2,
+        "mapped_pairs": 35,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "llm-workflow-engine/llm-workflow-engine": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 8,
+        "exact_mapped_pairs": 1
+      },
+      "other": {
+        "methods": 621,
+        "focal_mapped_methods": 74,
+        "exact_focal_mapped_methods": 50,
+        "mapped_pairs": 131,
+        "exact_mapped_pairs": 51
+      }
+    },
+    "lxfight-s-Astrbot-Plugins/astrbot_plugin_livingmemory": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 698,
+        "focal_mapped_methods": 48,
+        "exact_focal_mapped_methods": 4,
+        "mapped_pairs": 73,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "mann1x/claude-hooks": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3336,
+        "focal_mapped_methods": 119,
+        "exact_focal_mapped_methods": 19,
+        "mapped_pairs": 172,
+        "exact_mapped_pairs": 20
+      }
+    },
+    "manthanguptaa/water": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1271,
+        "focal_mapped_methods": 122,
+        "exact_focal_mapped_methods": 72,
+        "mapped_pairs": 174,
+        "exact_mapped_pairs": 77
+      }
+    },
+    "marcgs/lob-agent-evaluation": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 68,
+        "focal_mapped_methods": 14,
+        "exact_focal_mapped_methods": 14,
+        "mapped_pairs": 21,
+        "exact_mapped_pairs": 14
+      }
+    },
+    "maseval/MASEval": {
+      "llm": {
+        "methods": 18,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 3,
+        "exact_mapped_pairs": 1
+      },
+      "other": {
+        "methods": 1381,
+        "focal_mapped_methods": 191,
+        "exact_focal_mapped_methods": 72,
+        "mapped_pairs": 416,
+        "exact_mapped_pairs": 90
+      }
+    },
+    "matthewhand/open-swarm": {
+      "llm": {
+        "methods": 56,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1329,
+        "focal_mapped_methods": 83,
+        "exact_focal_mapped_methods": 17,
+        "mapped_pairs": 201,
+        "exact_mapped_pairs": 19
+      }
+    },
+    "mattv8/ragtime": {
+      "llm": {
+        "methods": 14,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 5268,
+        "focal_mapped_methods": 70,
+        "exact_focal_mapped_methods": 4,
+        "mapped_pairs": 114,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "mcasalaina/QuestionnaireAgent_v3": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 355,
+        "focal_mapped_methods": 19,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 41,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "mdhaarishussain/chaos-kitten": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 4,
+        "exact_focal_mapped_methods": 2,
+        "mapped_pairs": 7,
+        "exact_mapped_pairs": 2
+      },
+      "other": {
+        "methods": 265,
+        "focal_mapped_methods": 36,
+        "exact_focal_mapped_methods": 20,
+        "mapped_pairs": 72,
+        "exact_mapped_pairs": 21
+      }
+    },
+    "microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 404,
+        "focal_mapped_methods": 116,
+        "exact_focal_mapped_methods": 41,
+        "mapped_pairs": 297,
+        "exact_mapped_pairs": 46
+      }
+    },
+    "microsoft/Sico": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 4908,
+        "focal_mapped_methods": 44,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 80,
+        "exact_mapped_pairs": 6
+      }
+    },
+    "microsoft/agent-governance-toolkit": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 11305,
+        "focal_mapped_methods": 853,
+        "exact_focal_mapped_methods": 411,
+        "mapped_pairs": 1348,
+        "exact_mapped_pairs": 471
+      }
+    },
+    "microsoft/agent-lightning": {
+      "llm": {
+        "methods": 23,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1947,
+        "focal_mapped_methods": 109,
+        "exact_focal_mapped_methods": 9,
+        "mapped_pairs": 203,
+        "exact_mapped_pairs": 9
+      }
+    },
+    "microsoft/content-generation-solution-accelerator": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 5,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 17,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 180,
+        "focal_mapped_methods": 45,
+        "exact_focal_mapped_methods": 9,
+        "mapped_pairs": 116,
+        "exact_mapped_pairs": 9
+      }
+    },
+    "microsoft/content-processing-solution-accelerator": {
+      "llm": {
+        "methods": 12,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 805,
+        "focal_mapped_methods": 72,
+        "exact_focal_mapped_methods": 22,
+        "mapped_pairs": 213,
+        "exact_mapped_pairs": 40
+      }
+    },
+    "microsoft/simplechat": {
+      "llm": {
+        "methods": 13,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 5264,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "microsoft/spec-to-agents": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 4,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 35,
+        "focal_mapped_methods": 9,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 28,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "mifunedev/orchestra": {
+      "llm": {
+        "methods": 11,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 824,
+        "focal_mapped_methods": 13,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 25,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "mindroom-ai/mindroom": {
+      "llm": {
+        "methods": 18,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 3,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 10452,
+        "focal_mapped_methods": 543,
+        "exact_focal_mapped_methods": 58,
+        "mapped_pairs": 1096,
+        "exact_mapped_pairs": 62
+      }
+    },
+    "mixedbread-ai/mixedbread-ai-haystack": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 51,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "mixseek/mixseek-core": {
+      "llm": {
+        "methods": 9,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 4,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 643,
+        "focal_mapped_methods": 72,
+        "exact_focal_mapped_methods": 8,
+        "mapped_pairs": 189,
+        "exact_mapped_pairs": 8
+      }
+    },
+    "mlflow/mlflow": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 13512,
+        "focal_mapped_methods": 570,
+        "exact_focal_mapped_methods": 293,
+        "mapped_pairs": 1342,
+        "exact_mapped_pairs": 329
+      }
+    },
+    "mochow13/pydantic-ai-litellm": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 21,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "modelscope/ms-agent": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3607,
+        "focal_mapped_methods": 125,
+        "exact_focal_mapped_methods": 57,
+        "mapped_pairs": 181,
+        "exact_mapped_pairs": 60
+      }
+    },
+    "mpfaffenberger/code_puppy": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 4834,
+        "focal_mapped_methods": 689,
+        "exact_focal_mapped_methods": 231,
+        "mapped_pairs": 1376,
+        "exact_mapped_pairs": 241
+      }
+    },
+    "musicmonk42/The_Code_Factory_Working_V2": {
+      "llm": {
+        "methods": 24,
+        "focal_mapped_methods": 3,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 5,
+        "exact_mapped_pairs": 1
+      },
+      "other": {
+        "methods": 12733,
+        "focal_mapped_methods": 1385,
+        "exact_focal_mapped_methods": 513,
+        "mapped_pairs": 2409,
+        "exact_mapped_pairs": 542
+      }
+    },
+    "mutx-dev/mutx-dev": {
+      "llm": {
+        "methods": 15,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3981,
+        "focal_mapped_methods": 115,
+        "exact_focal_mapped_methods": 14,
+        "mapped_pairs": 162,
+        "exact_mapped_pairs": 16
+      }
+    },
+    "muyouzhi6/astrbot_plugin_gitee_aiimg": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 773,
+        "focal_mapped_methods": 7,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 12,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "muyouzhi6/astrbot_plugin_life_scheduler": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 67,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "mxgoai/mxgo-core": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 458,
+        "focal_mapped_methods": 36,
+        "exact_focal_mapped_methods": 4,
+        "mapped_pairs": 97,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "mycustomai/ACES": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 348,
+        "focal_mapped_methods": 38,
+        "exact_focal_mapped_methods": 10,
+        "mapped_pairs": 86,
+        "exact_mapped_pairs": 10
+      }
+    },
+    "najeed/ai-agent-eval-harness": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1066,
+        "focal_mapped_methods": 205,
+        "exact_focal_mapped_methods": 77,
+        "mapped_pairs": 445,
+        "exact_mapped_pairs": 82
+      }
+    },
+    "nalamap/nalamap": {
+      "llm": {
+        "methods": 16,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 7,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 607,
+        "focal_mapped_methods": 75,
+        "exact_focal_mapped_methods": 14,
+        "mapped_pairs": 161,
+        "exact_mapped_pairs": 14
+      }
+    },
+    "nasa-jpl/rosa": {
+      "llm": {
+        "methods": 15,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 126,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 12,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "nativ3ai/hermes-agent-camel": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 9179,
+        "focal_mapped_methods": 847,
+        "exact_focal_mapped_methods": 133,
+        "mapped_pairs": 1643,
+        "exact_mapped_pairs": 150
+      }
+    },
+    "neatlogs/neatlogs": {
+      "llm": {
+        "methods": 51,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1309,
+        "focal_mapped_methods": 6,
+        "exact_focal_mapped_methods": 2,
+        "mapped_pairs": 11,
+        "exact_mapped_pairs": 2
+      }
+    },
+    "neo4j-labs/agent-memory": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1972,
+        "focal_mapped_methods": 148,
+        "exact_focal_mapped_methods": 87,
+        "mapped_pairs": 271,
+        "exact_mapped_pairs": 99
+      }
+    },
+    "neul-labs/fast-langgraph": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 262,
+        "focal_mapped_methods": 11,
+        "exact_focal_mapped_methods": 4,
+        "mapped_pairs": 18,
+        "exact_mapped_pairs": 5
+      }
+    },
+    "nolabs-ai/AgentUp": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1528,
+        "focal_mapped_methods": 57,
+        "exact_focal_mapped_methods": 25,
+        "mapped_pairs": 114,
+        "exact_mapped_pairs": 27
+      }
+    },
+    "notadev-iamaura/OneRAG": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2709,
+        "focal_mapped_methods": 306,
+        "exact_focal_mapped_methods": 100,
+        "mapped_pairs": 552,
+        "exact_mapped_pairs": 101
+      }
+    },
+    "ob-labs/agentseek-api": {
+      "llm": {
+        "methods": 12,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 740,
+        "focal_mapped_methods": 59,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 105,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "oleksiijko/pmb": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1615,
+        "focal_mapped_methods": 43,
+        "exact_focal_mapped_methods": 4,
+        "mapped_pairs": 66,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "open-edge-platform/edge-ai-libraries": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 5014,
+        "focal_mapped_methods": 135,
+        "exact_focal_mapped_methods": 84,
+        "mapped_pairs": 178,
+        "exact_mapped_pairs": 93
+      }
+    },
+    "openagents-org/openagents": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3450,
+        "focal_mapped_methods": 105,
+        "exact_focal_mapped_methods": 33,
+        "mapped_pairs": 213,
+        "exact_mapped_pairs": 49
+      }
+    },
+    "opinionated-systems/markspace": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 468,
+        "focal_mapped_methods": 19,
+        "exact_focal_mapped_methods": 7,
+        "mapped_pairs": 25,
+        "exact_mapped_pairs": 7
+      }
+    },
+    "oracle/accelerated-data-science": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 5317,
+        "focal_mapped_methods": 434,
+        "exact_focal_mapped_methods": 357,
+        "mapped_pairs": 633,
+        "exact_mapped_pairs": 445
+      }
+    },
+    "oracle/agent-spec": {
+      "llm": {
+        "methods": 22,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1322,
+        "focal_mapped_methods": 8,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 13,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "pipecat-ai/pipecat": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 7535,
+        "focal_mapped_methods": 91,
+        "exact_focal_mapped_methods": 26,
+        "mapped_pairs": 215,
+        "exact_mapped_pairs": 31
+      }
+    },
+    "pipeshub-ai/pipeshub-ai": {
+      "llm": {
+        "methods": 17,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 26983,
+        "focal_mapped_methods": 303,
+        "exact_focal_mapped_methods": 56,
+        "mapped_pairs": 574,
+        "exact_mapped_pairs": 106
+      }
+    },
+    "pixell-global/sayou": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 595,
+        "focal_mapped_methods": 15,
+        "exact_focal_mapped_methods": 5,
+        "mapped_pairs": 36,
+        "exact_mapped_pairs": 6
+      }
+    },
+    "posit-dev/py-shiny": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2937,
+        "focal_mapped_methods": 44,
+        "exact_focal_mapped_methods": 14,
+        "mapped_pairs": 101,
+        "exact_mapped_pairs": 23
+      }
+    },
+    "potpie-ai/potpie": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 4423,
+        "focal_mapped_methods": 191,
+        "exact_focal_mapped_methods": 13,
+        "mapped_pairs": 391,
+        "exact_mapped_pairs": 15
+      }
+    },
+    "pratikxpanda/agentskills-sdk": {
+      "llm": {
+        "methods": 12,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 251,
+        "focal_mapped_methods": 8,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 9,
+        "exact_mapped_pairs": 6
+      }
+    },
+    "prebid/salesagent": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3079,
+        "focal_mapped_methods": 79,
+        "exact_focal_mapped_methods": 22,
+        "mapped_pairs": 189,
+        "exact_mapped_pairs": 22
+      }
+    },
+    "prospectio-ai/prospectio-api-mcp": {
+      "llm": {
+        "methods": 11,
+        "focal_mapped_methods": 8,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 20,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 281,
+        "focal_mapped_methods": 37,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 106,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "qbtrix/soul-protocol": {
+      "llm": {
+        "methods": 8,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1425,
+        "focal_mapped_methods": 113,
+        "exact_focal_mapped_methods": 45,
+        "mapped_pairs": 196,
+        "exact_mapped_pairs": 55
+      }
+    },
+    "raxe-ai/raxe-ce": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2741,
+        "focal_mapped_methods": 423,
+        "exact_focal_mapped_methods": 156,
+        "mapped_pairs": 878,
+        "exact_mapped_pairs": 166
+      }
+    },
+    "red-hat-data-services/agentic-starter-kits": {
+      "llm": {
+        "methods": 36,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 649,
+        "focal_mapped_methods": 26,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 90,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "redis-applied-ai/redis-sre-agent": {
+      "llm": {
+        "methods": 11,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 4741,
+        "focal_mapped_methods": 434,
+        "exact_focal_mapped_methods": 65,
+        "mapped_pairs": 886,
+        "exact_mapped_pairs": 66
+      }
+    },
+    "redis-developer/langgraph-redis": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 321,
+        "focal_mapped_methods": 29,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 50,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "respanai/respan": {
+      "llm": {
+        "methods": 24,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3375,
+        "focal_mapped_methods": 31,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 49,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "responsibleai/ASSERT": {
+      "llm": {
+        "methods": 26,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1619,
+        "focal_mapped_methods": 39,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 55,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "rhesis-ai/rhesis": {
+      "llm": {
+        "methods": 41,
+        "focal_mapped_methods": 3,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 12,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 5584,
+        "focal_mapped_methods": 360,
+        "exact_focal_mapped_methods": 117,
+        "mapped_pairs": 724,
+        "exact_mapped_pairs": 125
+      }
+    },
+    "robertwhiffin/ai-slide-generator": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 996,
+        "focal_mapped_methods": 61,
+        "exact_focal_mapped_methods": 13,
+        "mapped_pairs": 108,
+        "exact_mapped_pairs": 13
+      }
+    },
+    "rocketride-org/rocketride-server": {
+      "llm": {
+        "methods": 9,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 7207,
+        "focal_mapped_methods": 146,
+        "exact_focal_mapped_methods": 26,
+        "mapped_pairs": 279,
+        "exact_mapped_pairs": 30
+      }
+    },
+    "rte-france/BERTrend": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 4,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 653,
+        "focal_mapped_methods": 173,
+        "exact_focal_mapped_methods": 130,
+        "mapped_pairs": 287,
+        "exact_mapped_pairs": 140
+      }
+    },
+    "run-llama/llama_index": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 11360,
+        "focal_mapped_methods": 63,
+        "exact_focal_mapped_methods": 36,
+        "mapped_pairs": 111,
+        "exact_mapped_pairs": 39
+      }
+    },
+    "saxenauts/persona": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 292,
+        "focal_mapped_methods": 7,
+        "exact_focal_mapped_methods": 5,
+        "mapped_pairs": 7,
+        "exact_mapped_pairs": 5
+      }
+    },
+    "sentient-agi/ROMA": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1856,
+        "focal_mapped_methods": 104,
+        "exact_focal_mapped_methods": 33,
+        "mapped_pairs": 202,
+        "exact_mapped_pairs": 39
+      }
+    },
+    "shihongDev/evalyn": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2366,
+        "focal_mapped_methods": 137,
+        "exact_focal_mapped_methods": 36,
+        "mapped_pairs": 264,
+        "exact_mapped_pairs": 44
+      }
+    },
+    "shotgun-sh/shotgun": {
+      "llm": {
+        "methods": 16,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 3,
+        "exact_mapped_pairs": 1
+      },
+      "other": {
+        "methods": 1685,
+        "focal_mapped_methods": 223,
+        "exact_focal_mapped_methods": 73,
+        "mapped_pairs": 630,
+        "exact_mapped_pairs": 73
+      }
+    },
+    "shyftlabs/continuum": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2067,
+        "focal_mapped_methods": 56,
+        "exact_focal_mapped_methods": 23,
+        "mapped_pairs": 99,
+        "exact_mapped_pairs": 25
+      }
+    },
+    "siddsachar/row-bot": {
+      "llm": {
+        "methods": 36,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 9340,
+        "focal_mapped_methods": 87,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 103,
+        "exact_mapped_pairs": 7
+      }
+    },
+    "skynetcmd/m3-memory": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3153,
+        "focal_mapped_methods": 111,
+        "exact_focal_mapped_methods": 19,
+        "mapped_pairs": 180,
+        "exact_mapped_pairs": 19
+      }
+    },
+    "slimeslab/ComProScanner": {
+      "llm": {
+        "methods": 15,
+        "focal_mapped_methods": 6,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 16,
+        "exact_mapped_pairs": 1
+      },
+      "other": {
+        "methods": 553,
+        "focal_mapped_methods": 113,
+        "exact_focal_mapped_methods": 57,
+        "mapped_pairs": 246,
+        "exact_mapped_pairs": 65
+      }
+    },
+    "soliplex/soliplex": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1210,
+        "focal_mapped_methods": 3,
+        "exact_focal_mapped_methods": 2,
+        "mapped_pairs": 6,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "sondera-ai/sondera-harness-python": {
+      "llm": {
+        "methods": 17,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 1
+      },
+      "other": {
+        "methods": 994,
+        "focal_mapped_methods": 20,
+        "exact_focal_mapped_methods": 10,
+        "mapped_pairs": 28,
+        "exact_mapped_pairs": 10
+      }
+    },
+    "splunk/splunk-sdk-python": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 793,
+        "focal_mapped_methods": 20,
+        "exact_focal_mapped_methods": 14,
+        "mapped_pairs": 27,
+        "exact_mapped_pairs": 14
+      }
+    },
+    "spyrae/kronos-agent-os": {
+      "llm": {
+        "methods": 52,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 3,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2361,
+        "focal_mapped_methods": 71,
+        "exact_focal_mapped_methods": 11,
+        "mapped_pairs": 84,
+        "exact_mapped_pairs": 12
+      }
+    },
+    "srtab/daiv": {
+      "llm": {
+        "methods": 11,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1491,
+        "focal_mapped_methods": 159,
+        "exact_focal_mapped_methods": 31,
+        "mapped_pairs": 359,
+        "exact_mapped_pairs": 35
+      }
+    },
+    "stackitcloud/rag-template": {
+      "llm": {
+        "methods": 17,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 840,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "stair-lab/kg-gen": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 149,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "strands-agents/tools": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 596,
+        "focal_mapped_methods": 148,
+        "exact_focal_mapped_methods": 70,
+        "mapped_pairs": 276,
+        "exact_mapped_pairs": 71
+      }
+    },
+    "suitenumerique/conversations": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 519,
+        "focal_mapped_methods": 31,
+        "exact_focal_mapped_methods": 9,
+        "mapped_pairs": 93,
+        "exact_mapped_pairs": 9
+      }
+    },
+    "sunbeam-labs/sunbeam": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 94,
+        "focal_mapped_methods": 11,
+        "exact_focal_mapped_methods": 11,
+        "mapped_pairs": 12,
+        "exact_mapped_pairs": 11
+      }
+    },
+    "superlinked/sie": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 3845,
+        "focal_mapped_methods": 260,
+        "exact_focal_mapped_methods": 77,
+        "mapped_pairs": 432,
+        "exact_mapped_pairs": 88
+      }
+    },
+    "swarm-ai-research/swarm": {
+      "llm": {
+        "methods": 82,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 1
+      },
+      "other": {
+        "methods": 7315,
+        "focal_mapped_methods": 524,
+        "exact_focal_mapped_methods": 204,
+        "mapped_pairs": 819,
+        "exact_mapped_pairs": 225
+      }
+    },
+    "synaptent/aragora": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 72837,
+        "focal_mapped_methods": 17637,
+        "exact_focal_mapped_methods": 7380,
+        "mapped_pairs": 44149,
+        "exact_mapped_pairs": 9378
+      }
+    },
+    "tandemai-inc/rdkit-mcp-server": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 108,
+        "focal_mapped_methods": 4,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 16,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "temporalio/samples-python": {
+      "llm": {
+        "methods": 61,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1010,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "the-omics-os/lobster": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 4981,
+        "focal_mapped_methods": 341,
+        "exact_focal_mapped_methods": 103,
+        "mapped_pairs": 708,
+        "exact_mapped_pairs": 103
+      }
+    },
+    "theexperiencecompany/gaia": {
+      "llm": {
+        "methods": 18,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 5443,
+        "focal_mapped_methods": 172,
+        "exact_focal_mapped_methods": 32,
+        "mapped_pairs": 267,
+        "exact_mapped_pairs": 32
+      }
+    },
+    "tigergraph/graphrag": {
+      "llm": {
+        "methods": 13,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 922,
+        "focal_mapped_methods": 15,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 33,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "timbal-ai/timbal": {
+      "llm": {
+        "methods": 43,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 6301,
+        "focal_mapped_methods": 102,
+        "exact_focal_mapped_methods": 25,
+        "mapped_pairs": 170,
+        "exact_mapped_pairs": 27
+      }
+    },
+    "timothy-odofin/agenthub-be": {
+      "llm": {
+        "methods": 17,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1184,
+        "focal_mapped_methods": 177,
+        "exact_focal_mapped_methods": 56,
+        "mapped_pairs": 397,
+        "exact_mapped_pairs": 60
+      }
+    },
+    "tinyfish-io/tinyfish-web-agent-integrations": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 2
+      },
+      "other": {
+        "methods": 53,
+        "focal_mapped_methods": 9,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 10,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "tisu19021997/langclaw": {
+      "llm": {
+        "methods": 14,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 750,
+        "focal_mapped_methods": 22,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 38,
+        "exact_mapped_pairs": 6
+      }
+    },
+    "traceloop/openllmetry": {
+      "llm": {
+        "methods": 11,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2373,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "trpc-group/trpc-agent-python": {
+      "llm": {
+        "methods": 16,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 5324,
+        "focal_mapped_methods": 681,
+        "exact_focal_mapped_methods": 135,
+        "mapped_pairs": 1289,
+        "exact_mapped_pairs": 144
+      }
+    },
+    "truera/trulens": {
+      "llm": {
+        "methods": 13,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2526,
+        "focal_mapped_methods": 31,
+        "exact_focal_mapped_methods": 10,
+        "mapped_pairs": 47,
+        "exact_mapped_pairs": 10
+      }
+    },
+    "ui-insight/vandalizer": {
+      "llm": {
+        "methods": 25,
+        "focal_mapped_methods": 4,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 8,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2379,
+        "focal_mapped_methods": 210,
+        "exact_focal_mapped_methods": 24,
+        "mapped_pairs": 380,
+        "exact_mapped_pairs": 24
+      }
+    },
+    "unoplat/unoplat-code-confluence": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1200,
+        "focal_mapped_methods": 11,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 12,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "urstory/urstory-rag": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 2
+      },
+      "other": {
+        "methods": 353,
+        "focal_mapped_methods": 41,
+        "exact_focal_mapped_methods": 16,
+        "mapped_pairs": 68,
+        "exact_mapped_pairs": 16
+      }
+    },
+    "usemoss/moss": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 720,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "vcoderun/acpkit": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1708,
+        "focal_mapped_methods": 26,
+        "exact_focal_mapped_methods": 2,
+        "mapped_pairs": 43,
+        "exact_mapped_pairs": 2
+      }
+    },
+    "vectorize-io/hindsight": {
+      "llm": {
+        "methods": 3,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 6206,
+        "focal_mapped_methods": 181,
+        "exact_focal_mapped_methods": 31,
+        "mapped_pairs": 417,
+        "exact_mapped_pairs": 43
+      }
+    },
+    "virattt/ai-hedge-fund": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 302,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 2,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 2
+      }
+    },
+    "vndee/local-talking-llm": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 13,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "vstorm-co/memv": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 413,
+        "focal_mapped_methods": 9,
+        "exact_focal_mapped_methods": 6,
+        "mapped_pairs": 22,
+        "exact_mapped_pairs": 6
+      }
+    },
+    "vstorm-co/pydantic-ai-backend": {
+      "llm": {
+        "methods": 8,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 557,
+        "focal_mapped_methods": 39,
+        "exact_focal_mapped_methods": 23,
+        "mapped_pairs": 68,
+        "exact_mapped_pairs": 25
+      }
+    },
+    "vstorm-co/pydantic-ai-shields": {
+      "llm": {
+        "methods": 6,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 29,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 3,
+        "exact_mapped_pairs": 0
+      }
+    },
+    "vstorm-co/pydantic-deepagents": {
+      "llm": {
+        "methods": 21,
+        "focal_mapped_methods": 3,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 7,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 1744,
+        "focal_mapped_methods": 56,
+        "exact_focal_mapped_methods": 12,
+        "mapped_pairs": 108,
+        "exact_mapped_pairs": 13
+      }
+    },
+    "weaviate/elysia": {
+      "llm": {
+        "methods": 16,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 507,
+        "focal_mapped_methods": 16,
+        "exact_focal_mapped_methods": 8,
+        "mapped_pairs": 21,
+        "exact_mapped_pairs": 8
+      }
+    },
+    "wshobson/maverick-mcp": {
+      "llm": {
+        "methods": 4,
+        "focal_mapped_methods": 2,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 2,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 756,
+        "focal_mapped_methods": 91,
+        "exact_focal_mapped_methods": 4,
+        "mapped_pairs": 134,
+        "exact_mapped_pairs": 4
+      }
+    },
+    "xt765/mermaid-trace": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 141,
+        "focal_mapped_methods": 16,
+        "exact_focal_mapped_methods": 5,
+        "mapped_pairs": 22,
+        "exact_mapped_pairs": 5
+      }
+    },
+    "yaalalabs/agent-kernel": {
+      "llm": {
+        "methods": 19,
+        "focal_mapped_methods": 1,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 1,
+        "exact_mapped_pairs": 1
+      },
+      "other": {
+        "methods": 1592,
+        "focal_mapped_methods": 37,
+        "exact_focal_mapped_methods": 19,
+        "mapped_pairs": 67,
+        "exact_mapped_pairs": 24
+      }
+    },
+    "yifanfeng97/Hyper-Extract": {
+      "llm": {
+        "methods": 23,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 383,
+        "focal_mapped_methods": 6,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 15,
+        "exact_mapped_pairs": 3
+      }
+    },
+    "youware-labs/pai-agent-sdk": {
+      "llm": {
+        "methods": 9,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 899,
+        "focal_mapped_methods": 52,
+        "exact_focal_mapped_methods": 16,
+        "mapped_pairs": 166,
+        "exact_mapped_pairs": 17
+      }
+    },
+    "yueguobin/gns3-copilot": {
+      "llm": {
+        "methods": 10,
+        "focal_mapped_methods": 3,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 11,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 298,
+        "focal_mapped_methods": 87,
+        "exact_focal_mapped_methods": 38,
+        "mapped_pairs": 215,
+        "exact_mapped_pairs": 47
+      }
+    },
+    "yusufkaraaslan/Skill_Seekers": {
+      "llm": {
+        "methods": 1,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2506,
+        "focal_mapped_methods": 278,
+        "exact_focal_mapped_methods": 75,
+        "mapped_pairs": 599,
+        "exact_mapped_pairs": 75
+      }
+    },
+    "zach-blumenfeld/graph-nd": {
+      "llm": {
+        "methods": 2,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 122,
+        "focal_mapped_methods": 4,
+        "exact_focal_mapped_methods": 1,
+        "mapped_pairs": 5,
+        "exact_mapped_pairs": 1
+      }
+    },
+    "zbambergerNLP/state-of-thoughts": {
+      "llm": {
+        "methods": 5,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 635,
+        "focal_mapped_methods": 62,
+        "exact_focal_mapped_methods": 50,
+        "mapped_pairs": 88,
+        "exact_mapped_pairs": 50
+      }
+    },
+    "zenml-io/kitaru": {
+      "llm": {
+        "methods": 17,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 2854,
+        "focal_mapped_methods": 233,
+        "exact_focal_mapped_methods": 150,
+        "mapped_pairs": 457,
+        "exact_mapped_pairs": 151
+      }
+    },
+    "zhongyu09/openchatbi": {
+      "llm": {
+        "methods": 19,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 523,
+        "focal_mapped_methods": 63,
+        "exact_focal_mapped_methods": 26,
+        "mapped_pairs": 137,
+        "exact_mapped_pairs": 27
+      }
+    },
+    "zyhuang-gif/agent_project": {
+      "llm": {
+        "methods": 7,
+        "focal_mapped_methods": 0,
+        "exact_focal_mapped_methods": 0,
+        "mapped_pairs": 0,
+        "exact_mapped_pairs": 0
+      },
+      "other": {
+        "methods": 425,
+        "focal_mapped_methods": 7,
+        "exact_focal_mapped_methods": 3,
+        "mapped_pairs": 11,
+        "exact_mapped_pairs": 3
+      }
+    }
+  },
+  "limitation": "Focal correspondence is a static mapping measure. It does not establish execution or response-specific checking."
+}
