@@ -1,0 +1,90 @@
+{
+  "scope": {
+    "observed_repos": 644,
+    "retained_repos": 396,
+    "excluded_repos": 248
+  },
+  "method": "Join frozen rows by exact repository name to repository decisions. The original call labels and complete-case method labels are carried forward.",
+  "inputs": [
+    {
+      "path": "pipeline/artifacts/test_code_ratio/2026-12-12-observed-decisions-v1/report.json",
+      "sha256": "caca264faef660d9bec9799aed77c57400c004fdfefae7a5520f58332752096b"
+    },
+    {
+      "path": "pipeline/artifacts/response_guardrail_slices/2026-11-04-v1/calls.csv",
+      "sha256": "403a11c2b0fa6ec357b8d86e49db7dfc01624c25481946db0e0394986216f929"
+    },
+    {
+      "path": "pipeline/artifacts/response_guardrail_slices/2026-11-12-method-prevalence-v1/methods.csv",
+      "sha256": "3ecdfd67ddec5f24e9fc5daec94ed149414a1f9963358baa3179b88b4a69f6af"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "pipeline/artifacts/test_code_ratio/2026-12-12-retained-statistics-v1/production_calls.csv",
+      "sha256": "cff3064deb69f5ba61688fe0e02c65fac9a2713eeca127a6a18639f5959b1482"
+    },
+    {
+      "path": "pipeline/artifacts/test_code_ratio/2026-12-12-retained-statistics-v1/methods.csv",
+      "sha256": "f388d8d99128b09ef0ba1835928951c07e1ea1a9d28ad80935afc608462480e8"
+    }
+  ],
+  "production_calls": {
+    "baseline": 10922,
+    "retained": 5837,
+    "removed": 5085,
+    "retained_repos_with_production_calls": 376
+  },
+  "complete_case_methods": {
+    "baseline": {
+      "methods": 7642,
+      "repos": 571,
+      "mapped_methods": 220,
+      "saved_mapped_test_edges": 461,
+      "correspondence_pct": 2.8788275320596703,
+      "runtime": {
+        "categories": {
+          "no_verified_evidence": 7556,
+          "both_detected": 2,
+          "simple_detected_only": 74,
+          "complex_detected_only": 10
+        },
+        "identified_automated_methods": 86,
+        "identified_automated_method_pct": 1.1253598534415075
+      },
+      "test_suite": {
+        "categories": {
+          "no_verified_evidence": 7521,
+          "simple_detected_only": 121
+        },
+        "identified_automated_methods": 121,
+        "identified_automated_method_pct": 1.5833551426328187
+      }
+    },
+    "retained": {
+      "methods": 4517,
+      "repos": 353,
+      "mapped_methods": 189,
+      "saved_mapped_test_edges": 415,
+      "correspondence_pct": 4.184193048483507,
+      "runtime": {
+        "categories": {
+          "no_verified_evidence": 4477,
+          "both_detected": 1,
+          "simple_detected_only": 34,
+          "complex_detected_only": 5
+        },
+        "identified_automated_methods": 40,
+        "identified_automated_method_pct": 0.8855435023245517
+      },
+      "test_suite": {
+        "categories": {
+          "no_verified_evidence": 4412,
+          "simple_detected_only": 105
+        },
+        "identified_automated_methods": 105,
+        "identified_automated_method_pct": 2.3245516936019484
+      }
+    }
+  }
+}

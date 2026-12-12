@@ -685,4 +685,26 @@ not estimates of true population coverage or simple/complex composition.
 
 ---
 
-*Last updated: 2026-11-12. Add new exclusions as rows above, dated, with the enforcing code location.*
+## 20. Test-code volume screen (2026-12-12)
+
+| Proposed exclusion | Reason | Screening code |
+|---|---|---|
+| Observed application with test Python LOC at or below 25% of production Python LOC | Apply the code-volume criterion described in [Sun et al., §2.1.1](https://yanmeng.github.io/papers/TOSEM231.pdf#page=7), using the production-only denominator defined by [Marsavina et al., §V-B](https://azaidman.github.io/publications/marsavinaSCAM2014.pdf#page=3). Sun et al.'s Table 1 labels the denominator as total LOC. | `py -3.14 -B -m pipeline.repo_test_ratio` |
+
+The screen reads tracked regular `.py` files at each local clone's Git HEAD and
+records that commit. It uses the existing slice-index file classifier and includes
+test-support LOC with test LOC. It counts physical lines with Python tokens,
+including nonblank lines of string literals, and excludes blank and comment-only
+lines outside strings. Missing or unreadable source and zero production LOC are
+unresolved. The screen emits JSON for review. It applies no population cuts.
+
+The reviewed decision report in
+`pipeline/artifacts/test_code_ratio/2026-12-12-observed-decisions-v1/report.json`
+records 396 passes and 248 failures across the 644 observed applications. The
+LOC bounds resolved 19 cases (10 passes and 9 failures). Seth directed a pass
+for `skillrepos/ai-aip`. Its LOC bounds span the cutoff, so the report records
+the pass as a user decision. The audit sheet was not updated.
+
+---
+
+*Last updated: 2026-12-12. Add new exclusions as rows above, dated, with the enforcing code location.*

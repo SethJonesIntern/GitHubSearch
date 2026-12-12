@@ -1,0 +1,962 @@
+{
+  "original_report": "pipeline/artifacts/test_code_ratio/2026-12-12-observed-v1/report.json",
+  "criterion": "test_loc / production_loc > 0.25",
+  "bound": "Each unreadable Python file contributes zero to its total physical lines on its original classification side.",
+  "summary": {
+    "always_fail": 9,
+    "always_pass": 10,
+    "cutoff_sensitive": 1
+  },
+  "repositories": [
+    {
+      "repo": "Arindam200/awesome-ai-apps",
+      "revision": "f567ece111b572d29846c10bc4259dcfee90f5ee",
+      "outcome": "always_fail",
+      "test_loc_min": 3177,
+      "test_loc_max": 3177,
+      "production_loc_min": 61759,
+      "production_loc_max": 62358,
+      "test_to_production_min": 0.05094775329548735,
+      "test_to_production_max": 0.05144189510840525,
+      "unreadable_files": [
+        {
+          "path": "advance_ai_agents/conference_agnositc_cfp_generator/src/scrapers/platform_adapters.py",
+          "side": "production",
+          "physical_lines": 599,
+          "error": "unindent does not match any outer indentation level (<string>, line 236)"
+        }
+      ]
+    },
+    {
+      "repo": "BSTester/TradingAgentsWeb",
+      "revision": "d072c030996c15b93c3451b04be0aba0cc5ced3a",
+      "outcome": "always_fail",
+      "test_loc_min": 2749,
+      "test_loc_max": 2877,
+      "production_loc_min": 22147,
+      "production_loc_max": 22147,
+      "test_to_production_min": 0.1241251636790536,
+      "test_to_production_max": 0.1299047275025963,
+      "unreadable_files": [
+        {
+          "path": "scripts/test_cache_thread_safety.py",
+          "side": "test",
+          "physical_lines": 128,
+          "error": "unindent does not match any outer indentation level (<string>, line 4)"
+        }
+      ]
+    },
+    {
+      "repo": "FanDongzhe123/RAGSearch",
+      "revision": "f8f10fadbe15e36c331946b954e27a236633e83c",
+      "outcome": "always_fail",
+      "test_loc_min": 5147,
+      "test_loc_max": 5147,
+      "production_loc_min": 101729,
+      "production_loc_max": 102534,
+      "test_to_production_min": 0.05019798310804221,
+      "test_to_production_max": 0.050595208839170736,
+      "unreadable_files": [
+        {
+          "path": "Search-o1/scripts/run_search_o1_hyper.py",
+          "side": "production",
+          "physical_lines": 805,
+          "error": "unindent does not match any outer indentation level (<string>, line 87)"
+        }
+      ]
+    },
+    {
+      "repo": "IBM/oic-i-agentic-ai-tutorials",
+      "revision": "751fa5276bf555d52674191facd2d786532c16c4",
+      "outcome": "always_pass",
+      "test_loc_min": 6501,
+      "test_loc_max": 6501,
+      "production_loc_min": 21159,
+      "production_loc_max": 21255,
+      "test_to_production_min": 0.3058574453069866,
+      "test_to_production_max": 0.30724514391039276,
+      "unreadable_files": [
+        {
+          "path": "i-oic-wxo-planning-analytics-agent/tools/pa_get_variance_analysis.py",
+          "side": "production",
+          "physical_lines": 96,
+          "error": "unindent does not match any outer indentation level (<string>, line 91)"
+        }
+      ]
+    },
+    {
+      "repo": "Renyus/astrbot_plugin_self_evolution",
+      "revision": "3e611be2e451bbd4286ccf69668d2021f527de6d",
+      "outcome": "always_pass",
+      "test_loc_min": 6979,
+      "test_loc_max": 6982,
+      "production_loc_min": 19857,
+      "production_loc_max": 19857,
+      "test_to_production_min": 0.351462960165181,
+      "test_to_production_max": 0.3516140403887798,
+      "unreadable_files": [
+        {
+          "path": "tests/_patch_helpers.py",
+          "side": "test",
+          "physical_lines": 3,
+          "error": "source code cannot contain null bytes"
+        }
+      ]
+    },
+    {
+      "repo": "Scottcjn/rustchain-bounties",
+      "revision": "96def474dd3fdb10673754a8a52fc182740c5be9",
+      "outcome": "always_pass",
+      "test_loc_min": 8473,
+      "test_loc_max": 8611,
+      "production_loc_min": 21890,
+      "production_loc_max": 22023,
+      "test_to_production_min": 0.38473414157925806,
+      "test_to_production_max": 0.3933759707629054,
+      "unreadable_files": [
+        {
+          "path": "submissions/bounty-2861-ai-agent/core/submitter.py",
+          "side": "production",
+          "physical_lines": 133,
+          "error": "('unterminated f-string literal (detected at line 111)', (111, 17))"
+        },
+        {
+          "path": "tools/comment-moderation-bot/tests/test_webhook.py",
+          "side": "test",
+          "physical_lines": 138,
+          "error": "('unterminated string literal (detected at line 65)', (65, 22))"
+        }
+      ]
+    },
+    {
+      "repo": "The-School-of-AI/Arcturus",
+      "revision": "961100bcc8fd7f32e8cbadaaca8d45152bb721c1",
+      "outcome": "always_pass",
+      "test_loc_min": 25225,
+      "test_loc_max": 25225,
+      "production_loc_min": 67416,
+      "production_loc_max": 68430,
+      "test_to_production_min": 0.3686248721321058,
+      "test_to_production_max": 0.37416933665598673,
+      "unreadable_files": [
+        {
+          "path": "data/deekseek_moe_moh_v2_continue_with_hicra.py",
+          "side": "production",
+          "physical_lines": 1014,
+          "error": "('unterminated string literal (detected at line 132)', (132, 25))"
+        }
+      ]
+    },
+    {
+      "repo": "agentguard-ai/tealtiger",
+      "revision": "8e32c0b66ba68cba9c051399fb99e4d0d84a203b",
+      "outcome": "always_pass",
+      "test_loc_min": 16283,
+      "test_loc_max": 16318,
+      "production_loc_min": 16347,
+      "production_loc_max": 16347,
+      "test_to_production_min": 0.9960849085459106,
+      "test_to_production_max": 0.9982259741848657,
+      "unreadable_files": [
+        {
+          "path": "docs/community/crewai-pr-6030-v3/test_intent_ref_fix.py",
+          "side": "test",
+          "physical_lines": 35,
+          "error": "('unexpected EOF in multi-line statement', (35, 0))"
+        }
+      ]
+    },
+    {
+      "repo": "ai-christianson/RA.Aid",
+      "revision": "e71bb83dcfdf8796d41c746ad99bf4838d1d5914",
+      "outcome": "always_pass",
+      "test_loc_min": 13550,
+      "test_loc_max": 13557,
+      "production_loc_min": 22516,
+      "production_loc_max": 22516,
+      "test_to_production_min": 0.601794279623379,
+      "test_to_production_max": 0.6021051696571327,
+      "unreadable_files": [
+        {
+          "path": "tests/data/code_cleaning/examples/complex_nested_triple_quotes.py",
+          "side": "test",
+          "physical_lines": 7,
+          "error": "('EOF in multi-line string', (7, 1))"
+        }
+      ]
+    },
+    {
+      "repo": "endomorphosis/ipfs_kit_py",
+      "revision": "80bbdc3443e560b9bf40339c864a32689ccad8ef",
+      "outcome": "always_pass",
+      "test_loc_min": 323531,
+      "test_loc_max": 326500,
+      "production_loc_min": 1214784,
+      "production_loc_max": 1289363,
+      "test_to_production_min": 0.2509231302588953,
+      "test_to_production_max": 0.26877206153521943,
+      "unreadable_files": [
+        {
+          "path": "archive/applied_patches/fix_mcp_server_combined.py",
+          "side": "production",
+          "physical_lines": 529,
+          "error": "unindent does not match any outer indentation level (<string>, line 442)"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/controllers/webrtc_controller.py",
+          "side": "production",
+          "physical_lines": 1498,
+          "error": "('unexpected EOF in multi-line statement', (1498, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/controllers/webrtc_controller_anyio.py",
+          "side": "production",
+          "physical_lines": 733,
+          "error": "unindent does not match any outer indentation level (<string>, line 241)"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/extensions/extended_features.py",
+          "side": "production",
+          "physical_lines": 8201,
+          "error": "unindent does not match any outer indentation level (<string>, line 298)"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/ipfs_model.py",
+          "side": "production",
+          "physical_lines": 5224,
+          "error": "('unterminated string literal (detected at line 28)', (28, 40))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/libp2p_model.py",
+          "side": "production",
+          "physical_lines": 2896,
+          "error": "unindent does not match any outer indentation level (<string>, line 117)"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/mcp_discovery_model.py",
+          "side": "production",
+          "physical_lines": 1310,
+          "error": "('unexpected EOF in multi-line statement', (1310, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/migration.py",
+          "side": "production",
+          "physical_lines": 111,
+          "error": "('unexpected EOF in multi-line statement', (111, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/storage/__init__.py",
+          "side": "production",
+          "physical_lines": 131,
+          "error": "('unexpected EOF in multi-line statement', (131, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/storage/filecoin_model.py",
+          "side": "production",
+          "physical_lines": 2482,
+          "error": "('unexpected EOF in multi-line statement', (2482, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/storage/filecoin_model_anyio.py",
+          "side": "production",
+          "physical_lines": 1103,
+          "error": "('unexpected EOF in multi-line statement', (1103, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/storage/huggingface_model.py",
+          "side": "production",
+          "physical_lines": 613,
+          "error": "('unexpected EOF in multi-line statement', (613, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/storage/huggingface_model_anyio.py",
+          "side": "production",
+          "physical_lines": 1380,
+          "error": "('unexpected EOF in multi-line statement', (1380, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/storage/s3_model.py",
+          "side": "production",
+          "physical_lines": 525,
+          "error": "('unexpected EOF in multi-line statement', (525, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/storage/s3_model_anyio.py",
+          "side": "production",
+          "physical_lines": 1090,
+          "error": "('unexpected EOF in multi-line statement', (1090, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/storage/storacha_model.py",
+          "side": "production",
+          "physical_lines": 621,
+          "error": "('unexpected EOF in multi-line statement', (621, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/storage/storacha_model_anyio.py",
+          "side": "production",
+          "physical_lines": 1388,
+          "error": "('unexpected EOF in multi-line statement', (1388, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/storage_bridge.py",
+          "side": "production",
+          "physical_lines": 2040,
+          "error": "('unexpected EOF in multi-line statement', (2040, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/storage_manager.py",
+          "side": "production",
+          "physical_lines": 242,
+          "error": "('unexpected EOF in multi-line statement', (242, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/models/storage_manager_anyio.py",
+          "side": "production",
+          "physical_lines": 333,
+          "error": "('unexpected EOF in multi-line statement', (333, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/storage_manager/migration.py",
+          "side": "production",
+          "physical_lines": 1108,
+          "error": "('unexpected EOF in multi-line statement', (1108, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/storage_manager/performance.py",
+          "side": "production",
+          "physical_lines": 1061,
+          "error": "('unexpected EOF in multi-line statement', (1061, 0))"
+        },
+        {
+          "path": "archive/mcp_final_20250414_082801/utils/file_watcher.py",
+          "side": "production",
+          "physical_lines": 1145,
+          "error": "unindent does not match any outer indentation level (<string>, line 681)"
+        },
+        {
+          "path": "archive/reorganization_backup/tools/development_tools/create_direct_ipfs_registration.py",
+          "side": "production",
+          "physical_lines": 194,
+          "error": "unindent does not match any outer indentation level (<string>, line 166)"
+        },
+        {
+          "path": "archive/reorganization_backup/tools/development_tools/enhance_comprehensive_mcp_tools.py",
+          "side": "production",
+          "physical_lines": 561,
+          "error": "('unterminated string literal (detected at line 561)', (561, 26))"
+        },
+        {
+          "path": "archive/reorganization_backup/tools/development_tools/enhance_ipfs_fs_integration.py",
+          "side": "production",
+          "physical_lines": 881,
+          "error": "('EOF in multi-line string', (867, 40))"
+        },
+        {
+          "path": "archive/reorganization_backup/tools/run_scripts/load_mcp_tools.py",
+          "side": "production",
+          "physical_lines": 309,
+          "error": "('EOF in multi-line string', (278, 21))"
+        },
+        {
+          "path": "archive/reorganization_backup/tools/test_scripts/test_parameter_handling.py",
+          "side": "test",
+          "physical_lines": 443,
+          "error": "(\"f-string: single '}' is not allowed\", (345, 82))"
+        },
+        {
+          "path": "archive/reorganization_backup_final/scripts/setup/setup_filecoin_gateway.py",
+          "side": "production",
+          "physical_lines": 561,
+          "error": "('unexpected character after line continuation character', (219, 3035))"
+        },
+        {
+          "path": "archive/reorganization_backup_final/scripts/setup/setup_local_filecoin.py",
+          "side": "production",
+          "physical_lines": 577,
+          "error": "('unexpected character after line continuation character', (317, 1216))"
+        },
+        {
+          "path": "archive/reorganization_backup_final/scripts/setup/setup_storage_backends.py",
+          "side": "production",
+          "physical_lines": 660,
+          "error": "('EOF in multi-line string', (565, 39))"
+        },
+        {
+          "path": "archive/reorganization_backup_final/tools/development_tools/create_direct_ipfs_registration.py",
+          "side": "production",
+          "physical_lines": 194,
+          "error": "unindent does not match any outer indentation level (<string>, line 166)"
+        },
+        {
+          "path": "archive/reorganization_backup_final/tools/development_tools/enhance_comprehensive_mcp_tools.py",
+          "side": "production",
+          "physical_lines": 561,
+          "error": "('unterminated string literal (detected at line 561)', (561, 26))"
+        },
+        {
+          "path": "archive/reorganization_backup_final/tools/development_tools/enhance_ipfs_fs_integration.py",
+          "side": "production",
+          "physical_lines": 881,
+          "error": "('EOF in multi-line string', (867, 40))"
+        },
+        {
+          "path": "archive/reorganization_backup_final/tools/run_scripts/load_mcp_tools.py",
+          "side": "production",
+          "physical_lines": 309,
+          "error": "('EOF in multi-line string', (278, 21))"
+        },
+        {
+          "path": "archive/reorganization_backup_final/tools/test_scripts/test_parameter_handling.py",
+          "side": "test",
+          "physical_lines": 443,
+          "error": "(\"f-string: single '}' is not allowed\", (345, 82))"
+        },
+        {
+          "path": "archive/reorganization_backup_root/migrate_grpc_to_http.py",
+          "side": "production",
+          "physical_lines": 133,
+          "error": "('unterminated string literal (detected at line 26)', (26, 9))"
+        },
+        {
+          "path": "backup/applied_patches/fix_mcp_server_combined.py",
+          "side": "production",
+          "physical_lines": 524,
+          "error": "unindent does not match any outer indentation level (<string>, line 437)"
+        },
+        {
+          "path": "backup/archive_clutter/fix_scripts/direct_mcp_server.py",
+          "side": "production",
+          "physical_lines": 1842,
+          "error": "unindent does not match any outer indentation level (<string>, line 1778)"
+        },
+        {
+          "path": "backup/archive_clutter/fix_scripts/fix_vscode_mcp_integration.py",
+          "side": "production",
+          "physical_lines": 387,
+          "error": "unindent does not match any outer indentation level (<string>, line 234)"
+        },
+        {
+          "path": "backup/archive_clutter/fix_scripts/fixed_mcp_test_runner.py",
+          "side": "production",
+          "physical_lines": 813,
+          "error": "('unterminated string literal (detected at line 705)', (705, 13))"
+        },
+        {
+          "path": "backup/mcp_final_20250414_082801/models/libp2p_model.py",
+          "side": "production",
+          "physical_lines": 2896,
+          "error": "unindent does not match any outer indentation level (<string>, line 117)"
+        },
+        {
+          "path": "backup/mcp_final_20250414_082801/utils/file_watcher.py",
+          "side": "production",
+          "physical_lines": 1145,
+          "error": "unindent does not match any outer indentation level (<string>, line 681)"
+        },
+        {
+          "path": "backup/patches/enhancements/enhance_ipfs_fs_integration.py",
+          "side": "production",
+          "physical_lines": 881,
+          "error": "('EOF in multi-line string', (867, 40))"
+        },
+        {
+          "path": "backup/patches/fixes/fix_vscode_mcp_integration.py",
+          "side": "production",
+          "physical_lines": 387,
+          "error": "unindent does not match any outer indentation level (<string>, line 234)"
+        },
+        {
+          "path": "backup/patches/mcp/direct_mcp_server.py",
+          "side": "production",
+          "physical_lines": 1842,
+          "error": "unindent does not match any outer indentation level (<string>, line 1778)"
+        },
+        {
+          "path": "backup/patches/mcp/enhance_comprehensive_mcp_tools.py",
+          "side": "production",
+          "physical_lines": 561,
+          "error": "('unterminated string literal (detected at line 561)', (561, 26))"
+        },
+        {
+          "path": "backup/patches/mcp/ipfs_mcp_fs_integration.py",
+          "side": "production",
+          "physical_lines": 388,
+          "error": "('unexpected EOF in multi-line statement', (388, 0))"
+        },
+        {
+          "path": "backup/patches/mcp/load_mcp_tools.py",
+          "side": "production",
+          "physical_lines": 309,
+          "error": "('EOF in multi-line string', (278, 21))"
+        },
+        {
+          "path": "backup/server_variants/complete_mcp_server.py",
+          "side": "production",
+          "physical_lines": 528,
+          "error": "unindent does not match any outer indentation level (<string>, line 185)"
+        },
+        {
+          "path": "ipfs_kit_py/ipfs.py",
+          "side": "production",
+          "physical_lines": 1986,
+          "error": "('unexpected EOF in multi-line statement', (1986, 0))"
+        },
+        {
+          "path": "ipfs_kit_py/mcp/auth/security_enhancements.py",
+          "side": "production",
+          "physical_lines": 841,
+          "error": "('EOF in multi-line string', (841, 1))"
+        },
+        {
+          "path": "ipfs_kit_py/mcp/extensions/extended_features.py",
+          "side": "production",
+          "physical_lines": 8201,
+          "error": "unindent does not match any outer indentation level (<string>, line 298)"
+        },
+        {
+          "path": "ipfs_kit_py/mcp/ipfs_kit/api/vfs_ipfs_kit_integration.py",
+          "side": "production",
+          "physical_lines": 441,
+          "error": "unindent does not match any outer indentation level (<string>, line 123)"
+        },
+        {
+          "path": "ipfs_kit_py/mcp/models/storage/huggingface_model_anyio.py",
+          "side": "production",
+          "physical_lines": 1380,
+          "error": "('unexpected EOF in multi-line statement', (1380, 0))"
+        },
+        {
+          "path": "ipfs_kit_py/mcp/models/storage/lassie_model_anyio.py",
+          "side": "production",
+          "physical_lines": 981,
+          "error": "('unexpected EOF in multi-line statement', (981, 0))"
+        },
+        {
+          "path": "ipfs_kit_py/mcp/models/storage/s3_model_anyio.py",
+          "side": "production",
+          "physical_lines": 1090,
+          "error": "('unexpected EOF in multi-line statement', (1090, 0))"
+        },
+        {
+          "path": "ipfs_kit_py/mcp/models/storage/storacha_model_anyio.py",
+          "side": "production",
+          "physical_lines": 1388,
+          "error": "('unexpected EOF in multi-line statement', (1388, 0))"
+        },
+        {
+          "path": "ipfs_kit_py/mcp/servers/unified_mcp_server_with_full_observability.py",
+          "side": "production",
+          "physical_lines": 1044,
+          "error": "(\"f-string: single '}' is not allowed\", (949, 132))"
+        },
+        {
+          "path": "ipfs_kit_py/mcp/storage_manager/performance.py",
+          "side": "production",
+          "physical_lines": 1061,
+          "error": "('unexpected EOF in multi-line statement', (1061, 0))"
+        },
+        {
+          "path": "tests/archived_stale_tests/problematic_exit_calls/integration/test_websocket_functionality.py",
+          "side": "test",
+          "physical_lines": 601,
+          "error": "unindent does not match any outer indentation level (<string>, line 421)"
+        },
+        {
+          "path": "tests/archived_stale_tests/problematic_exit_calls/performance/test_multi_processing_suite.py",
+          "side": "test",
+          "physical_lines": 618,
+          "error": "unindent does not match any outer indentation level (<string>, line 227)"
+        },
+        {
+          "path": "tests/integration/test_libp2p_pubsub.py",
+          "side": "test",
+          "physical_lines": 421,
+          "error": "('unexpected EOF in multi-line statement', (421, 0))"
+        },
+        {
+          "path": "tools/development_tools/create_direct_ipfs_registration.py",
+          "side": "production",
+          "physical_lines": 194,
+          "error": "unindent does not match any outer indentation level (<string>, line 166)"
+        },
+        {
+          "path": "tools/development_tools/enhance_comprehensive_mcp_tools.py",
+          "side": "production",
+          "physical_lines": 561,
+          "error": "('unterminated string literal (detected at line 561)', (561, 26))"
+        },
+        {
+          "path": "tools/development_tools/enhance_ipfs_fs_integration.py",
+          "side": "production",
+          "physical_lines": 881,
+          "error": "('EOF in multi-line string', (867, 40))"
+        },
+        {
+          "path": "tools/maintenance/migrate_grpc_to_http.py",
+          "side": "production",
+          "physical_lines": 133,
+          "error": "('unterminated string literal (detected at line 26)', (26, 9))"
+        },
+        {
+          "path": "tools/run_scripts/load_mcp_tools.py",
+          "side": "production",
+          "physical_lines": 309,
+          "error": "('EOF in multi-line string', (278, 21))"
+        },
+        {
+          "path": "tools/test_scripts/test_parameter_handling.py",
+          "side": "test",
+          "physical_lines": 443,
+          "error": "(\"f-string: single '}' is not allowed\", (345, 82))"
+        }
+      ]
+    },
+    {
+      "repo": "fathom-lab/styxx",
+      "revision": "cbd28649108235613e980fcfee30f2de4c95d6f9",
+      "outcome": "always_fail",
+      "test_loc_min": 25057,
+      "test_loc_max": 25057,
+      "production_loc_min": 211402,
+      "production_loc_max": 211607,
+      "test_to_production_min": 0.1184129069454224,
+      "test_to_production_max": 0.11852773389088088,
+      "unreadable_files": [
+        {
+          "path": "benchmarks/cogvm_demo/demo_cross_vendor_transplant.py",
+          "side": "production",
+          "physical_lines": 187,
+          "error": "(\"f-string: expecting '}'\", (136, 76))"
+        },
+        {
+          "path": "papers/disjoint-worlds/replicate_legibility.py",
+          "side": "production",
+          "physical_lines": 18,
+          "error": "('EOF in multi-line string', (1, 1))"
+        }
+      ]
+    },
+    {
+      "repo": "jiangxxxue/KOCO-bench",
+      "revision": "786c801ee9938ba7e0bebac04219622f7a4b9739",
+      "outcome": "always_fail",
+      "test_loc_min": 730883,
+      "test_loc_max": 730883,
+      "production_loc_min": 4548774,
+      "production_loc_max": 4550792,
+      "test_to_production_min": 0.16060567039759233,
+      "test_to_production_max": 0.16067692085823565,
+      "unreadable_files": [
+        {
+          "path": "KOCO-bench-en/domain_code_generation/scripts/agent/dataset/dataset_remove_implementation_remove_test_ch/open-r1/test_examples/VLM-R1/code/src/open-r1-multimodal/src/open_r1/grpo_jsonl.py",
+          "side": "production",
+          "physical_lines": 830,
+          "error": "unindent does not match any outer indentation level (<string>, line 465)"
+        },
+        {
+          "path": "KOCO-bench-en/domain_code_generation/scripts/agent/dataset/dataset_remove_implementation_remove_test_ch/raganything/test_examples/BookWorm/code/raganything_example.py",
+          "side": "production",
+          "physical_lines": 179,
+          "error": "unindent does not match any outer indentation level (<string>, line 112)"
+        },
+        {
+          "path": "KOCO-bench-en/domain_code_generation/scripts/agent/dataset/dataset_remove_implementation_remove_test_en/open-r1/test_examples/VLM-R1/code/src/open-r1-multimodal/src/open_r1/grpo_jsonl.py",
+          "side": "production",
+          "physical_lines": 830,
+          "error": "unindent does not match any outer indentation level (<string>, line 465)"
+        },
+        {
+          "path": "KOCO-bench-en/domain_code_generation/scripts/agent/dataset/dataset_remove_implementation_remove_test_en/raganything/test_examples/BookWorm/code/raganything_example.py",
+          "side": "production",
+          "physical_lines": 179,
+          "error": "unindent does not match any outer indentation level (<string>, line 112)"
+        }
+      ]
+    },
+    {
+      "repo": "lvgalvao/data-engineering-roadmap",
+      "revision": "a8a8c5277c681b27cd6cfd59abca674388ee8ddc",
+      "outcome": "always_fail",
+      "test_loc_min": 165,
+      "test_loc_max": 165,
+      "production_loc_min": 12751,
+      "production_loc_max": 12820,
+      "test_to_production_min": 0.012870514820592824,
+      "test_to_production_max": 0.012940161555956396,
+      "unreadable_files": [
+        {
+          "path": "05-engenharia-de-dados-e-ia/09-streamlit-dashboard-realtime/parte-01/exemplo_erros_ruff/erros_ruff.py",
+          "side": "production",
+          "physical_lines": 69,
+          "error": "inconsistent use of tabs and spaces in indentation (<string>, line 46)"
+        }
+      ]
+    },
+    {
+      "repo": "marieai/marie-ai",
+      "revision": "a2fb5a8b29d3c7c7d2f5daad5e7086442cd2e1d1",
+      "outcome": "always_pass",
+      "test_loc_min": 84213,
+      "test_loc_max": 84213,
+      "production_loc_min": 317352,
+      "production_loc_max": 317712,
+      "test_to_production_min": 0.26506080978999846,
+      "test_to_production_max": 0.2653614913408455,
+      "unreadable_files": [
+        {
+          "path": "marie/models/textfusenet/detectron2/evaluation/lvis_evaluation.py",
+          "side": "production",
+          "physical_lines": 360,
+          "error": "('unexpected EOF in multi-line statement', (360, 0))"
+        }
+      ]
+    },
+    {
+      "repo": "modbender/skill-library-mcp",
+      "revision": "5934c483768f9f8c792b8b7c0bb6f45a77df3edf",
+      "outcome": "always_fail",
+      "test_loc_min": 115359,
+      "test_loc_max": 115359,
+      "production_loc_min": 2123707,
+      "production_loc_max": 2130410,
+      "test_to_production_min": 0.054148731934228624,
+      "test_to_production_max": 0.054319640138682034,
+      "unreadable_files": [
+        {
+          "path": "data/academic-citation-manager/academic_citation_skill.py",
+          "side": "production",
+          "physical_lines": 1500,
+          "error": "('unexpected character after line continuation character', (1354, 127))"
+        },
+        {
+          "path": "data/chinese-toolkit/chinese_tools.py",
+          "side": "production",
+          "physical_lines": 18,
+          "error": "unindent does not match any outer indentation level (<string>, line 3)"
+        },
+        {
+          "path": "data/echo-sales-ai/echo-skill/email_type_classifier.py",
+          "side": "production",
+          "physical_lines": 271,
+          "error": "('unexpected character after line continuation character', (34, 68))"
+        },
+        {
+          "path": "data/ecommerce-scraper/scripts/api_discovery.py",
+          "side": "production",
+          "physical_lines": 147,
+          "error": "('unexpected EOF in multi-line statement', (147, 0))"
+        },
+        {
+          "path": "data/novel-writer/run.py",
+          "side": "production",
+          "physical_lines": 48,
+          "error": "('unterminated string literal (detected at line 29)', (29, 21))"
+        },
+        {
+          "path": "data/pharmaclaw-literature-agent/scripts/biorxiv_search.py",
+          "side": "production",
+          "physical_lines": 91,
+          "error": "('unexpected EOF in multi-line statement', (91, 0))"
+        },
+        {
+          "path": "data/pharmaclaw-literature-agent/scripts/chain_entry_v2.py",
+          "side": "production",
+          "physical_lines": 153,
+          "error": "('unexpected character after line continuation character', (45, 154))"
+        },
+        {
+          "path": "data/pharmaclaw-literature-agent/scripts/clinicaltrials_search.py",
+          "side": "production",
+          "physical_lines": 95,
+          "error": "('unexpected character after line continuation character', (2, 49))"
+        },
+        {
+          "path": "data/postgres-db/scripts/query.py",
+          "side": "production",
+          "physical_lines": 105,
+          "error": "(\"f-string: expecting '}'\", (76, 79))"
+        },
+        {
+          "path": "data/proactive-claw/scripts/config_wizard.py",
+          "side": "production",
+          "physical_lines": 301,
+          "error": "('unterminated f-string literal (detected at line 295)', (295, 15))"
+        },
+        {
+          "path": "data/prompt-guard/scripts/detect.py",
+          "side": "production",
+          "physical_lines": 2452,
+          "error": "('invalid hexadecimal literal', (66, 22))"
+        },
+        {
+          "path": "data/skill-health/scripts/run_cross_alerts.py",
+          "side": "production",
+          "physical_lines": 40,
+          "error": "('unexpected character after line continuation character', (2, 84))"
+        },
+        {
+          "path": "data/skill-health/scripts/run_daily.py",
+          "side": "production",
+          "physical_lines": 54,
+          "error": "('unexpected character after line continuation character', (2, 77))"
+        },
+        {
+          "path": "data/skill-health/scripts/run_hourly.py",
+          "side": "production",
+          "physical_lines": 50,
+          "error": "('unexpected character after line continuation character', (2, 78))"
+        },
+        {
+          "path": "data/skill-health/scripts/run_monthly.py",
+          "side": "production",
+          "physical_lines": 54,
+          "error": "('unexpected character after line continuation character', (2, 79))"
+        },
+        {
+          "path": "data/skill-health/scripts/run_sleep.py",
+          "side": "production",
+          "physical_lines": 51,
+          "error": "('unexpected character after line continuation character', (2, 77))"
+        },
+        {
+          "path": "data/skill-health/scripts/run_weekly.py",
+          "side": "production",
+          "physical_lines": 54,
+          "error": "('unexpected character after line continuation character', (2, 78))"
+        },
+        {
+          "path": "data/vibetrading/scripts/code_validator.py",
+          "side": "production",
+          "physical_lines": 418,
+          "error": "('unterminated string literal (detected at line 202)', (202, 12))"
+        },
+        {
+          "path": "data/video-pipeline-bundle/scripts/pipeline.py",
+          "side": "production",
+          "physical_lines": 472,
+          "error": "('unterminated string literal (detected at line 44)', (44, 26))"
+        },
+        {
+          "path": "data/zotero-cli/scripts/export_citations.py",
+          "side": "production",
+          "physical_lines": 157,
+          "error": "(\"f-string: single '}' is not allowed\", (90, 37))"
+        },
+        {
+          "path": "data/zotero-cli/scripts/quick_search.py",
+          "side": "production",
+          "physical_lines": 172,
+          "error": "('unterminated string literal (detected at line 134)', (134, 83))"
+        }
+      ]
+    },
+    {
+      "repo": "promptdriven/pdd",
+      "revision": "e6c9a01707805efd4fb7a32dfe0eff94a06e8803",
+      "outcome": "always_pass",
+      "test_loc_min": 378520,
+      "test_loc_max": 378525,
+      "production_loc_min": 257453,
+      "production_loc_max": 257549,
+      "test_to_production_min": 1.4697009112829016,
+      "test_to_production_max": 1.4702683596617636,
+      "unreadable_files": [
+        {
+          "path": "examples/pi_calc/examples/pi_calc_example_iteration_2.py",
+          "side": "production",
+          "physical_lines": 96,
+          "error": "('unterminated f-string literal (detected at line 55)', (55, 11))"
+        },
+        {
+          "path": "tests/fixtures/coverage_contracts/fake_tests/test_receipt_failed.py",
+          "side": "test",
+          "physical_lines": 5,
+          "error": "('unexpected EOF in multi-line statement', (5, 0))"
+        }
+      ]
+    },
+    {
+      "repo": "rand/cc-polymath",
+      "revision": "baa2df114416570f5e0e2961143d20e3716a2fc8",
+      "outcome": "always_fail",
+      "test_loc_min": 21495,
+      "test_loc_max": 21495,
+      "production_loc_min": 131702,
+      "production_loc_max": 132363,
+      "test_to_production_min": 0.16239432469798962,
+      "test_to_production_max": 0.16320936660035534,
+      "unreadable_files": [
+        {
+          "path": "skills/rust/pyo3-classes-modules/resources/scripts/class_inspector.py",
+          "side": "production",
+          "physical_lines": 661,
+          "error": "('unterminated f-string literal (detected at line 310)', (310, 34))"
+        }
+      ]
+    },
+    {
+      "repo": "seanchatmangpt/dspygen",
+      "revision": "ecfba27a572efc278ded4d809901653c256813fe",
+      "outcome": "always_fail",
+      "test_loc_min": 8415,
+      "test_loc_max": 8415,
+      "production_loc_min": 45924,
+      "production_loc_max": 46089,
+      "test_to_production_min": 0.18258152704549893,
+      "test_to_production_max": 0.18323752286386202,
+      "unreadable_files": [
+        {
+          "path": "src/dspygen/experiments/cliapi/cli_app.py",
+          "side": "production",
+          "physical_lines": 165,
+          "error": "('unterminated string literal (detected at line 152)', (152, 242))"
+        }
+      ]
+    },
+    {
+      "repo": "skillrepos/ai-aip",
+      "revision": "d33589997af4df97b01dd26ffd86fd958c0cb4f9",
+      "outcome": "cutoff_sensitive",
+      "test_loc_min": 403,
+      "test_loc_max": 403,
+      "production_loc_min": 1482,
+      "production_loc_max": 1718,
+      "test_to_production_min": 0.23457508731082655,
+      "test_to_production_max": 0.2719298245614035,
+      "unreadable_files": [
+        {
+          "path": "agents/mcp_server_v2.py",
+          "side": "production",
+          "physical_lines": 236,
+          "error": "('unterminated string literal (detected at line 156)', (156, 79))"
+        }
+      ]
+    },
+    {
+      "repo": "snowsky/yourfinanceworks",
+      "revision": "787705f0119fb68dd709008a2a5cc7a42abd38ad",
+      "outcome": "always_pass",
+      "test_loc_min": 67452,
+      "test_loc_max": 67742,
+      "production_loc_min": 184487,
+      "production_loc_max": 184561,
+      "test_to_production_min": 0.36547266215505986,
+      "test_to_production_max": 0.36719118420268093,
+      "unreadable_files": [
+        {
+          "path": "api/scripts/fix_audit_logs_schema.py",
+          "side": "production",
+          "physical_lines": 74,
+          "error": "('unterminated string literal (detected at line 18)', (18, 53))"
+        },
+        {
+          "path": "api/tests/run_inventory_tests.py",
+          "side": "test",
+          "physical_lines": 290,
+          "error": "('unexpected EOF in multi-line statement', (290, 0))"
+        }
+      ]
+    }
+  ]
+}

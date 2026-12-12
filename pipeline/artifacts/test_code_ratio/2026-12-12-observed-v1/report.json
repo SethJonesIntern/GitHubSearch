@@ -1,0 +1,5184 @@
+{
+  "population": "Applications.make_figures.POP",
+  "criterion": "test_loc / production_loc > 0.25",
+  "scope": "tracked regular .py files at local Git HEAD",
+  "summary": {
+    "pass": 385,
+    "fail": 239,
+    "unresolved": 20
+  },
+  "repositories": [
+    {
+      "repo": "0ca/BoxPwnr",
+      "revision": "6e2778ce6741b2f1755b4cfbc5ea37b663b1399c",
+      "status": "pass",
+      "test_loc": 10768,
+      "production_loc": 29725,
+      "test_to_production": 0.36225399495374266
+    },
+    {
+      "repo": "10xHub/Agentflow",
+      "revision": "d56da205636ab2c0e749832451b30eb1dacd86f2",
+      "status": "pass",
+      "test_loc": 43590,
+      "production_loc": 44788,
+      "test_to_production": 0.9732517638653211
+    },
+    {
+      "repo": "1KevinFigueroa/vector4cyber",
+      "revision": "e2cce80e98ce84d2b0a0d061927056b54cd0e39c",
+      "status": "fail",
+      "test_loc": 242,
+      "production_loc": 10057,
+      "test_to_production": 0.02406284180173014
+    },
+    {
+      "repo": "5zjk5/prompt-engineering",
+      "revision": "fa24646161bb3c41d0fb0d36160ad604876612bc",
+      "status": "fail",
+      "test_loc": 303,
+      "production_loc": 64277,
+      "test_to_production": 0.004713972338472549
+    },
+    {
+      "repo": "AI-NAtive-I/agent-ros-bridge",
+      "revision": "fd51d985725806188b1812c969098f5c6fed29f1",
+      "status": "pass",
+      "test_loc": 37021,
+      "production_loc": 48355,
+      "test_to_production": 0.7656085203184779
+    },
+    {
+      "repo": "Acacian/aegis",
+      "revision": "8743c1c25801856c7d148e20694b944959399fc0",
+      "status": "pass",
+      "test_loc": 62271,
+      "production_loc": 63737,
+      "test_to_production": 0.9769992312157774
+    },
+    {
+      "repo": "AgentToolkit/agent-mentor",
+      "revision": "4d01d6cfb843142a53bb1395aae88ff18b868c54",
+      "status": "fail",
+      "test_loc": 2854,
+      "production_loc": 40251,
+      "test_to_production": 0.07090507068147375
+    },
+    {
+      "repo": "Agentic-AI-Coach/AgenticAICoach",
+      "revision": "0e9c04cc51caf37ca8ed3fea479ff6f8a31cd353",
+      "status": "pass",
+      "test_loc": 1904,
+      "production_loc": 5469,
+      "test_to_production": 0.3481440848418358
+    },
+    {
+      "repo": "Aggregate-Intellect/sherpa",
+      "revision": "9d05bdecdb1b5064c9e54124e8b99495edb0ad1a",
+      "status": "pass",
+      "test_loc": 6286,
+      "production_loc": 18131,
+      "test_to_production": 0.3466990237714412
+    },
+    {
+      "repo": "AleksNeStu/ai-real-estate-assistant",
+      "revision": "6e0cabf1b273fda1371a5cb13ff33acdbc327f22",
+      "status": "pass",
+      "test_loc": 91218,
+      "production_loc": 85833,
+      "test_to_production": 1.0627381077208067
+    },
+    {
+      "repo": "Alex8791-cyber/cognithor",
+      "revision": "78212af5396fd42cb7103b9edfe9b2e57909aac5",
+      "status": "pass",
+      "test_loc": 186955,
+      "production_loc": 227623,
+      "test_to_production": 0.8213361567152704
+    },
+    {
+      "repo": "Alpha-Labs-Inc/Alpha-Signal",
+      "revision": "edd4452373fb37b74104774f7bbabbe0cd5f85d3",
+      "status": "fail",
+      "test_loc": 147,
+      "production_loc": 2781,
+      "test_to_production": 0.05285868392664509
+    },
+    {
+      "repo": "Arcadia-1/AMS-IO-Agent",
+      "revision": "046a2e3edccd76322ab3e47c4dd9a5a1eded1e8a",
+      "status": "fail",
+      "test_loc": 2936,
+      "production_loc": 13789,
+      "test_to_production": 0.21292334469504678
+    },
+    {
+      "repo": "ArchAI-Labs/code_explainer",
+      "revision": "eb3ce92eb6001b2b39f8138d2a3f3fa1625e1644",
+      "status": "pass",
+      "test_loc": 308,
+      "production_loc": 1066,
+      "test_to_production": 0.28893058161350843
+    },
+    {
+      "repo": "Arindam200/awesome-ai-apps",
+      "revision": "f567ece111b572d29846c10bc4259dcfee90f5ee",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "advance_ai_agents/conference_agnositc_cfp_generator/src/scrapers/platform_adapters.py: unindent does not match any outer indentation level (<string>, line 236)"
+    },
+    {
+      "repo": "Arize-ai/openinference",
+      "revision": "237ce2b413e89782ad93431d39581a1ee44cad95",
+      "status": "pass",
+      "test_loc": 58204,
+      "production_loc": 65162,
+      "test_to_production": 0.8932199748319573
+    },
+    {
+      "repo": "Arvo-AI/aurora",
+      "revision": "e9577e31461c7047dd7663790411bcb9e1b7f264",
+      "status": "fail",
+      "test_loc": 9245,
+      "production_loc": 134576,
+      "test_to_production": 0.06869724170728808
+    },
+    {
+      "repo": "AstraSolis/astrbot_proactive_reply",
+      "revision": "f4f718df06cd9953faf06626d3ec56e20f22dbcf",
+      "status": "pass",
+      "test_loc": 2721,
+      "production_loc": 9721,
+      "test_to_production": 0.2799094743339163
+    },
+    {
+      "repo": "Ayleovelle/astrbot_plugin_sylanne",
+      "revision": "467eb92f654f355208b15dc7904e823d2e626f61",
+      "status": "pass",
+      "test_loc": 46154,
+      "production_loc": 75617,
+      "test_to_production": 0.6103653940251531
+    },
+    {
+      "repo": "AzulClaw/AzulClaw-Core",
+      "revision": "5530c6d012f7e154a127c7009ac6b61403d60a86",
+      "status": "pass",
+      "test_loc": 9039,
+      "production_loc": 21863,
+      "test_to_production": 0.41343822897132143
+    },
+    {
+      "repo": "Azure-Samples/Azure-Language-OpenAI-Conversational-Agent-Accelerator",
+      "revision": "187b75d7bc40ae16dc5d3837642ee51fd0af3ad9",
+      "status": "fail",
+      "test_loc": 455,
+      "production_loc": 2664,
+      "test_to_production": 0.1707957957957958
+    },
+    {
+      "repo": "Azure-Samples/Prism-Transform-Data-into-Queryable-Knowledge",
+      "revision": "f25ef5d87ecd2e87c8196d744b54c704488fff24",
+      "status": "fail",
+      "test_loc": 1144,
+      "production_loc": 6575,
+      "test_to_production": 0.17399239543726236
+    },
+    {
+      "repo": "Azure-Samples/holiday-peak-hub",
+      "revision": "8538a0e21317a623e67c261085e48fcedb3fd4a3",
+      "status": "pass",
+      "test_loc": 35388,
+      "production_loc": 48570,
+      "test_to_production": 0.7285978999382334
+    },
+    {
+      "repo": "Azure-Samples/llm-agent-ops-toolkit-sk",
+      "revision": "193f65e7417c933acd5692748785e7e10340caeb",
+      "status": "fail",
+      "test_loc": 392,
+      "production_loc": 1609,
+      "test_to_production": 0.24362958359229334
+    },
+    {
+      "repo": "Azure/agentops",
+      "revision": "425cfdd9cc64ad0d813233ca88ae16e02649dcc1",
+      "status": "pass",
+      "test_loc": 19674,
+      "production_loc": 38999,
+      "test_to_production": 0.504474473704454
+    },
+    {
+      "repo": "Azure/azure-sdk-for-python",
+      "revision": "a51503528cdafda5f87216798c3786d0f02d3e85",
+      "status": "fail",
+      "test_loc": 1543054,
+      "production_loc": 9049299,
+      "test_to_production": 0.17051641237625145
+    },
+    {
+      "repo": "Azure/contentflow",
+      "revision": "7ec7df2af77fad699467ae4e85bfdfcc469dfd09",
+      "status": "fail",
+      "test_loc": 392,
+      "production_loc": 34588,
+      "test_to_production": 0.011333410431363478
+    },
+    {
+      "repo": "Azure/gpt-rag-orchestrator",
+      "revision": "c653b3ec0a553f55244e197f3be993ad33ffe02f",
+      "status": "pass",
+      "test_loc": 12393,
+      "production_loc": 17291,
+      "test_to_production": 0.716731247469782
+    },
+    {
+      "repo": "AzureCosmosDB/CosmosAIGraph",
+      "revision": "7bce339a616f024db64b77e5a5f0e2a7684bdd2c",
+      "status": "fail",
+      "test_loc": 1302,
+      "production_loc": 7367,
+      "test_to_production": 0.17673408443056876
+    },
+    {
+      "repo": "BG8CFB/TradingAgents-CN",
+      "revision": "7d3febcf6a544cc952710417d34ef994d0945994",
+      "status": "pass",
+      "test_loc": 18546,
+      "production_loc": 70838,
+      "test_to_production": 0.26180863378412716
+    },
+    {
+      "repo": "BSTester/TradingAgentsWeb",
+      "revision": "d072c030996c15b93c3451b04be0aba0cc5ced3a",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "scripts/test_cache_thread_safety.py: unindent does not match any outer indentation level (<string>, line 4)"
+    },
+    {
+      "repo": "BeautyyuYanli/Kapybara",
+      "revision": "cec5ffe2477171216194538668394bb644d35584",
+      "status": "pass",
+      "test_loc": 9459,
+      "production_loc": 13938,
+      "test_to_production": 0.67864829961257
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "revision": "efc4e6f28c0951dc20fc61e8cb9be53834fdb7b7",
+      "status": "pass",
+      "test_loc": 940091,
+      "production_loc": 588364,
+      "test_to_production": 1.5978051002440665
+    },
+    {
+      "repo": "BioGeMT/agentomics-ml",
+      "revision": "ae523800e8847215024b3f7f94ba0abae4398bc6",
+      "status": "pass",
+      "test_loc": 3345,
+      "production_loc": 9219,
+      "test_to_production": 0.3628376179629027
+    },
+    {
+      "repo": "BjornMelin/docmind-ai-llm",
+      "revision": "d32fb3cb654fcd49813ed570f26e3774363c54e9",
+      "status": "pass",
+      "test_loc": 39867,
+      "production_loc": 35107,
+      "test_to_production": 1.1355854957700744
+    },
+    {
+      "repo": "CAI-testbooks/LLM-Course",
+      "revision": "34347655d59303933667b4408f4c66b554aa9d0e",
+      "status": "fail",
+      "test_loc": 1213,
+      "production_loc": 36010,
+      "test_to_production": 0.033685087475701196
+    },
+    {
+      "repo": "CJohnDesign/FEN_Sliders",
+      "revision": "dd2b5bf628dfc1d44c8a6f2b033aa76fd19ad7f3",
+      "status": "fail",
+      "test_loc": 135307,
+      "production_loc": 1136575,
+      "test_to_production": 0.1190480170688252
+    },
+    {
+      "repo": "Capsize-Games/airunner",
+      "revision": "6110922bfdc7ef10b5fe4b2d6ffb36f931f0ea79",
+      "status": "fail",
+      "test_loc": 7954,
+      "production_loc": 306849,
+      "test_to_production": 0.025921544473014414
+    },
+    {
+      "repo": "Certora/AIComposer",
+      "revision": "c5f0d6199cdee23c5a5ee05dd3ce2765784b7e93",
+      "status": "fail",
+      "test_loc": 3352,
+      "production_loc": 27253,
+      "test_to_production": 0.12299563350823763
+    },
+    {
+      "repo": "CharlesQ9/HistAgent",
+      "revision": "47bbe21dc81618489f5d5929358032883a3fe448",
+      "status": "fail",
+      "test_loc": 208,
+      "production_loc": 17094,
+      "test_to_production": 0.012168012168012167
+    },
+    {
+      "repo": "Chrisolande/Medical-Research-Assistant",
+      "revision": "6c23c5ab3d35f7ee9f0881e566cd309711683b3c",
+      "status": "pass",
+      "test_loc": 1763,
+      "production_loc": 3164,
+      "test_to_production": 0.5572060682680152
+    },
+    {
+      "repo": "Cisco-Talos/PEAK-Assistant",
+      "revision": "dfabbb0fbcc27292ecbb8e32beeccda372bc0783",
+      "status": "pass",
+      "test_loc": 5038,
+      "production_loc": 10739,
+      "test_to_production": 0.4691312040227209
+    },
+    {
+      "repo": "Citrus-bit/Anaxa",
+      "revision": "3ed8e031e21e98243f65ccc6b6ef5e54e4f9968b",
+      "status": "pass",
+      "test_loc": 16836,
+      "production_loc": 40038,
+      "test_to_production": 0.42050052450172337
+    },
+    {
+      "repo": "CoDS-GCS/Chatty-KG",
+      "revision": "29d3c04f6d8045eea32d399c684699baa186e432",
+      "status": "fail",
+      "test_loc": 379,
+      "production_loc": 8893,
+      "test_to_production": 0.04261778927246149
+    },
+    {
+      "repo": "Corpus-OS/corpusos",
+      "revision": "cac7f6f5b97191c1cab9143b60d26772d8e1c444",
+      "status": "pass",
+      "test_loc": 60022,
+      "production_loc": 59520,
+      "test_to_production": 1.0084341397849463
+    },
+    {
+      "repo": "DataDog/dd-trace-py",
+      "revision": "434cf3919e0d713ab04ab2f14f287b1191a6cc86",
+      "status": "pass",
+      "test_loc": 295582,
+      "production_loc": 156052,
+      "test_to_production": 1.8941250352446621
+    },
+    {
+      "repo": "Devsoul2026/Hermes-One-Click",
+      "revision": "39bac76c4b43d8d594f7f67e00285ef3afb3a700",
+      "status": "pass",
+      "test_loc": 424704,
+      "production_loc": 389835,
+      "test_to_production": 1.0894455346492746
+    },
+    {
+      "repo": "DjTaNg-404/ChatTutor",
+      "revision": "3abd7b554879b27ecbd4b0dc4518e119973464eb",
+      "status": "fail",
+      "test_loc": 124,
+      "production_loc": 10370,
+      "test_to_production": 0.011957569913211187
+    },
+    {
+      "repo": "EDEAI/NexusAI",
+      "revision": "760d6555af3a4625ef440a5d072229c96ea93e43",
+      "status": "fail",
+      "test_loc": 12,
+      "production_loc": 122813,
+      "test_to_production": 9.770952586452575e-05
+    },
+    {
+      "repo": "ENDEVSOLS/Long-Trainer",
+      "revision": "836826836ff95699dffd01b9893039d282e3cd20",
+      "status": "pass",
+      "test_loc": 1256,
+      "production_loc": 4946,
+      "test_to_production": 0.25394257986251517
+    },
+    {
+      "repo": "EPFLiGHT/mmore",
+      "revision": "c2a171fb46630883bc3919799df91cd7bee8486b",
+      "status": "pass",
+      "test_loc": 5828,
+      "production_loc": 18600,
+      "test_to_production": 0.31333333333333335
+    },
+    {
+      "repo": "EfficientAI-tech/efficientAI",
+      "revision": "20f56fe969bfa7ee1a2294f11048117fde037ec7",
+      "status": "fail",
+      "test_loc": 37085,
+      "production_loc": 165801,
+      "test_to_production": 0.223671751075084
+    },
+    {
+      "repo": "EfficientContext/ContextPilot",
+      "revision": "1fa0a143fdeda344585666648ab2b30cb7fea77f",
+      "status": "pass",
+      "test_loc": 9041,
+      "production_loc": 19140,
+      "test_to_production": 0.47236154649947754
+    },
+    {
+      "repo": "EpicStaff/EpicStaff",
+      "revision": "5e5a16fcffcada4e6ff96bf4bb7b07e6af88e8ed",
+      "status": "pass",
+      "test_loc": 75421,
+      "production_loc": 164620,
+      "test_to_production": 0.45815210788482563
+    },
+    {
+      "repo": "EvoAgentX/EvoAgentX",
+      "revision": "aad19b912f640161ea07e8904d9237cd34fde5f1",
+      "status": "fail",
+      "test_loc": 5806,
+      "production_loc": 68706,
+      "test_to_production": 0.08450499228597211
+    },
+    {
+      "repo": "EvoScientist/EvoScientist",
+      "revision": "1f3e8f57a31f0a848b289f08654de179ad4cee76",
+      "status": "pass",
+      "test_loc": 51071,
+      "production_loc": 64554,
+      "test_to_production": 0.791136103107476
+    },
+    {
+      "repo": "ExtensionShield/ExtensionShield",
+      "revision": "94667fd78402bc6ef4ac5a3a6a5266ed6ece092d",
+      "status": "pass",
+      "test_loc": 12048,
+      "production_loc": 29867,
+      "test_to_production": 0.4033883550406803
+    },
+    {
+      "repo": "FanDongzhe123/RAGSearch",
+      "revision": "f8f10fadbe15e36c331946b954e27a236633e83c",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "Search-o1/scripts/run_search_o1_hyper.py: unindent does not match any outer indentation level (<string>, line 87)"
+    },
+    {
+      "repo": "FaustoS88/Pydantic-AI-Pinescript-Expert",
+      "revision": "03cbd93c486435df08d70185fbab9aa61fff5fbb",
+      "status": "pass",
+      "test_loc": 1203,
+      "production_loc": 2304,
+      "test_to_production": 0.5221354166666666
+    },
+    {
+      "repo": "FinAgent-Lab/market-analysis-team",
+      "revision": "c76a2e58c348cc3ed0d0238e1232cedcece67fcd",
+      "status": "fail",
+      "test_loc": 645,
+      "production_loc": 8731,
+      "test_to_production": 0.07387469934715382
+    },
+    {
+      "repo": "FlanChanXwO/astrbot_plugin_rsshub",
+      "revision": "a047f46e47cb2a0f7a795f30b9f82ae027005846",
+      "status": "pass",
+      "test_loc": 21421,
+      "production_loc": 31572,
+      "test_to_production": 0.6784809324718105
+    },
+    {
+      "repo": "FlanChanXwO/astrbot_plugin_status",
+      "revision": "92775f70a1d1f532692dea2ffd52b95d1976de8d",
+      "status": "pass",
+      "test_loc": 1122,
+      "production_loc": 1738,
+      "test_to_production": 0.6455696202531646
+    },
+    {
+      "repo": "FromCSUZhou/Econometrics-Agent",
+      "revision": "f554cd5d445fe30f5d4c4147370dacb92c563485",
+      "status": "fail",
+      "test_loc": 7422,
+      "production_loc": 32683,
+      "test_to_production": 0.22709053636447082
+    },
+    {
+      "repo": "FudanSELab/TripSphere",
+      "revision": "5a8905a19ae6cb10a6bd090d2d67f1fd860aef5c",
+      "status": "fail",
+      "test_loc": 1096,
+      "production_loc": 13821,
+      "test_to_production": 0.07929961652557702
+    },
+    {
+      "repo": "FusionBrainLab/gigaevo-core",
+      "revision": "2fccecc62481b4b9c5d4be9b2f1a6d2cf84769e4",
+      "status": "pass",
+      "test_loc": 109601,
+      "production_loc": 138234,
+      "test_to_production": 0.7928657204450424
+    },
+    {
+      "repo": "GenseeAI/open_deep_research",
+      "revision": "07a5183cc450612e2c1bc19522ff1cddc6360b58",
+      "status": "fail",
+      "test_loc": 973,
+      "production_loc": 4463,
+      "test_to_production": 0.2180147882590186
+    },
+    {
+      "repo": "Genshin-bots/gsuid_core",
+      "revision": "e0cd80c78c2f05d1599fbffbb09c6706ef99812b",
+      "status": "fail",
+      "test_loc": 12086,
+      "production_loc": 121718,
+      "test_to_production": 0.09929509193381422
+    },
+    {
+      "repo": "GetBindu/Bindu",
+      "revision": "7b1ff75ac93f3b3eb94b975f727bdee9436cc7ce",
+      "status": "pass",
+      "test_loc": 15573,
+      "production_loc": 27289,
+      "test_to_production": 0.5706695005313497
+    },
+    {
+      "repo": "GetSherlog/Canvas",
+      "revision": "c430e8ba2f93a8edfa0ce2670e52df6a6eb83bc2",
+      "status": "fail",
+      "test_loc": 1888,
+      "production_loc": 15494,
+      "test_to_production": 0.12185362075642184
+    },
+    {
+      "repo": "GhostInShells/MOSShell",
+      "revision": "ca96640087a887f0dd81a5bf03d808eca39df4e3",
+      "status": "pass",
+      "test_loc": 26919,
+      "production_loc": 89133,
+      "test_to_production": 0.30200935680387736
+    },
+    {
+      "repo": "Gianthard-cyh/ValiRef",
+      "revision": "e04e7b45a0c0a55a59320b31994a80f5b87cde18",
+      "status": "pass",
+      "test_loc": 4390,
+      "production_loc": 7856,
+      "test_to_production": 0.5588085539714868
+    },
+    {
+      "repo": "GoogleCloudPlatform/cloud-learning-platform",
+      "revision": "5da5e36798114b103480f494157cfaaf44530409",
+      "status": "pass",
+      "test_loc": 38666,
+      "production_loc": 121161,
+      "test_to_production": 0.3191290926948441
+    },
+    {
+      "repo": "GoogleCloudPlatform/core-solution-services",
+      "revision": "cba27f0aed54e32011e53d999c242e8021a9012f",
+      "status": "pass",
+      "test_loc": 8666,
+      "production_loc": 26775,
+      "test_to_production": 0.3236601307189543
+    },
+    {
+      "repo": "GoogleCloudPlatform/terraform-genai-rag",
+      "revision": "2e54a44880bcb19ab23ecd9d234c09d96456fef2",
+      "status": "pass",
+      "test_loc": 4380,
+      "production_loc": 4637,
+      "test_to_production": 0.9445762346344619
+    },
+    {
+      "repo": "GrafeoDB/grafeo-memory",
+      "revision": "e7ed22e71071613d61dbe69d17755bee523c2396",
+      "status": "pass",
+      "test_loc": 6883,
+      "production_loc": 6100,
+      "test_to_production": 1.1283606557377048
+    },
+    {
+      "repo": "Grigorij-Dudnik/Clean-Coder-AI",
+      "revision": "77143dfe50617f8282a2361d1031f561e7043e9e",
+      "status": "pass",
+      "test_loc": 901,
+      "production_loc": 3346,
+      "test_to_production": 0.26927674835624626
+    },
+    {
+      "repo": "HKUDS/MGP",
+      "revision": "54ce6c00e3d0aa731ecbe17e74407cbbb5a96f10",
+      "status": "pass",
+      "test_loc": 2797,
+      "production_loc": 10423,
+      "test_to_production": 0.26834884390290703
+    },
+    {
+      "repo": "HKUDS/ViMax",
+      "revision": "05a48943878312d88fe5a016c12a9654940ecc43",
+      "status": "pass",
+      "test_loc": 2704,
+      "production_loc": 8398,
+      "test_to_production": 0.3219814241486068
+    },
+    {
+      "repo": "HKUDS/Vibe-Trading",
+      "revision": "4ad3b6b077b7ecf33744d1582064c109ca8234c0",
+      "status": "pass",
+      "test_loc": 97437,
+      "production_loc": 167135,
+      "test_to_production": 0.5829838154785054
+    },
+    {
+      "repo": "HKUSTDial/DeepEye",
+      "revision": "54709e664c8ce64eea0d6603a575ab302cb06a61",
+      "status": "fail",
+      "test_loc": 6927,
+      "production_loc": 42378,
+      "test_to_production": 0.16345745433951578
+    },
+    {
+      "repo": "HUST-AI-HYZ/MemoryAgentBench",
+      "revision": "455306dcabc3842526eb83cd4e225e5d486c5c5d",
+      "status": "fail",
+      "test_loc": 5107,
+      "production_loc": 75434,
+      "test_to_production": 0.06770156693268288
+    },
+    {
+      "repo": "Haohao-end/openagent",
+      "revision": "4013ab216b543372c214855e6fe1ce4aeb6db5cc",
+      "status": "pass",
+      "test_loc": 42151,
+      "production_loc": 46437,
+      "test_to_production": 0.9077029093180007
+    },
+    {
+      "repo": "HeKun-NVIDIA/hackathon_aiqtoolkit",
+      "revision": "7fad1908a6c4093d0022a94b7ab0830d1c678431",
+      "status": "fail",
+      "test_loc": 2189,
+      "production_loc": 34119,
+      "test_to_production": 0.06415780063894018
+    },
+    {
+      "repo": "Health-Informatics-UoN/lettuce",
+      "revision": "293a537a6b4ef74ffee4360d09b9d502d27fe479",
+      "status": "pass",
+      "test_loc": 1630,
+      "production_loc": 4164,
+      "test_to_production": 0.3914505283381364
+    },
+    {
+      "repo": "Heximiao/astrbot_plugin_atrifeed",
+      "revision": "cd69cb49d46799ba78e8d6b3569657addcde2cfc",
+      "status": "fail",
+      "test_loc": 1042,
+      "production_loc": 6214,
+      "test_to_production": 0.1676858706147409
+    },
+    {
+      "repo": "HimanshuMohanty-Git24/RakshaQuant",
+      "revision": "c6b843f37ea2cd356541c2a2d240571bfdb89946",
+      "status": "pass",
+      "test_loc": 3931,
+      "production_loc": 14850,
+      "test_to_production": 0.26471380471380473
+    },
+    {
+      "repo": "Hmbown/rlmagents",
+      "revision": "d98f0f710d343654c4828b2acfa48d909736266f",
+      "status": "pass",
+      "test_loc": 32601,
+      "production_loc": 55715,
+      "test_to_production": 0.5851386520685632
+    },
+    {
+      "repo": "IABTechLab/buyer-agent",
+      "revision": "0bcbbd025f2e9923dc50011be812ecf775fce1fc",
+      "status": "pass",
+      "test_loc": 49861,
+      "production_loc": 39002,
+      "test_to_production": 1.2784216194041331
+    },
+    {
+      "repo": "IABTechLab/seller-agent",
+      "revision": "89d0eda3830a85a2250470133a0823af43346384",
+      "status": "pass",
+      "test_loc": 21492,
+      "production_loc": 31531,
+      "test_to_production": 0.6816149186514858
+    },
+    {
+      "repo": "IBM/ibm-watsonx-orchestrate-adk",
+      "revision": "009007557cb981332cdbed5369ecb2bc235ebd1a",
+      "status": "pass",
+      "test_loc": 31469,
+      "production_loc": 71547,
+      "test_to_production": 0.4398367506673935
+    },
+    {
+      "repo": "IBM/oic-i-agentic-ai-tutorials",
+      "revision": "751fa5276bf555d52674191facd2d786532c16c4",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "i-oic-wxo-planning-analytics-agent/tools/pa_get_variance_analysis.py: unindent does not match any outer indentation level (<string>, line 91)"
+    },
+    {
+      "repo": "IBM/watsonx-developer-hub",
+      "revision": "3ab35f41f5a742b570249f5e044a71b065f4453e",
+      "status": "fail",
+      "test_loc": 915,
+      "production_loc": 8136,
+      "test_to_production": 0.11246312684365782
+    },
+    {
+      "repo": "IPADS-SAI/MobiAgent",
+      "revision": "4ee794021bb34a8de4d00c52ca8fa6f0065a45ff",
+      "status": "fail",
+      "test_loc": 339,
+      "production_loc": 27290,
+      "test_to_production": 0.012422132649322097
+    },
+    {
+      "repo": "Insight-Services-APAC/ingenious",
+      "revision": "37ba37df7dd5fd9cf7cee0254aae6f19a3033909",
+      "status": "pass",
+      "test_loc": 24810,
+      "production_loc": 28339,
+      "test_to_production": 0.8754719644306432
+    },
+    {
+      "repo": "InternScience/InternAgent",
+      "revision": "fa8c3eedfa9751d3752ea6eb49220b303ac2397d",
+      "status": "fail",
+      "test_loc": 18744,
+      "production_loc": 198356,
+      "test_to_production": 0.09449676339510779
+    },
+    {
+      "repo": "JetXu-LLM/llama-github",
+      "revision": "5b940e9c827a0453a4d6b521f3b27b9c343987fc",
+      "status": "pass",
+      "test_loc": 2226,
+      "production_loc": 4782,
+      "test_to_production": 0.465495608531995
+    },
+    {
+      "repo": "JohnnyFiv3r/Core-Memory",
+      "revision": "b3857ff5c771d8c2b17ed2d19326de1fac19dbfd",
+      "status": "pass",
+      "test_loc": 45624,
+      "production_loc": 83420,
+      "test_to_production": 0.546919204027811
+    },
+    {
+      "repo": "JulianNeuberger/llm-process-generation",
+      "revision": "ab009846a4f8976dd9c39c8da14fa251380b2209",
+      "status": "fail",
+      "test_loc": 432,
+      "production_loc": 5513,
+      "test_to_production": 0.07836023943406493
+    },
+    {
+      "repo": "Just-Curieous/Curie",
+      "revision": "db1b1f56159b591515f77e03c55bf473d5c1c201",
+      "status": "fail",
+      "test_loc": 557,
+      "production_loc": 10428,
+      "test_to_production": 0.05341388569236671
+    },
+    {
+      "repo": "KasarLabs/cairo-coder",
+      "revision": "ff505216b083d9381f8f6c9a43151632c9156f3b",
+      "status": "pass",
+      "test_loc": 4286,
+      "production_loc": 6741,
+      "test_to_production": 0.6358107105770657
+    },
+    {
+      "repo": "Kasma-Inc/Sagi",
+      "revision": "73ebf56be2da130aa09876009c42c66d21e264c7",
+      "status": "fail",
+      "test_loc": 1286,
+      "production_loc": 14393,
+      "test_to_production": 0.08934898909191968
+    },
+    {
+      "repo": "KruxAI/ragbuilder",
+      "revision": "5b084512d65042d9207ba19331176963fe005dd8",
+      "status": "fail",
+      "test_loc": 1007,
+      "production_loc": 11075,
+      "test_to_production": 0.0909255079006772
+    },
+    {
+      "repo": "KylinMountain/TradingAgents-AShare",
+      "revision": "fef942f94081885a7e6956c71645dbaf3b93b811",
+      "status": "fail",
+      "test_loc": 3111,
+      "production_loc": 15761,
+      "test_to_production": 0.19738595266797793
+    },
+    {
+      "repo": "LINs-lab/MASArena",
+      "revision": "ed0062804608336eaff9fe4bb59c09df610ed9d9",
+      "status": "fail",
+      "test_loc": 1526,
+      "production_loc": 20950,
+      "test_to_production": 0.0728400954653938
+    },
+    {
+      "repo": "LangConfig/langconfig",
+      "revision": "701c8f259e7d572093ffaea3b447e681a734abf0",
+      "status": "fail",
+      "test_loc": 4855,
+      "production_loc": 78715,
+      "test_to_production": 0.06167820618687671
+    },
+    {
+      "repo": "Larens94/codedna",
+      "revision": "0c31095ed4d4936403b147b5e890cfd2962ebad1",
+      "status": "fail",
+      "test_loc": 4322,
+      "production_loc": 53006,
+      "test_to_production": 0.08153793910123382
+    },
+    {
+      "repo": "LeapLabTHU/cooragent",
+      "revision": "d3b7b550465b1f2b8e5cbe371789a2507edc5ff0",
+      "status": "fail",
+      "test_loc": 274,
+      "production_loc": 7878,
+      "test_to_production": 0.03478040111703478
+    },
+    {
+      "repo": "LearningCircuit/local-deep-research",
+      "revision": "ba001b008315c09f03fe5bac3732314b90a7ddcc",
+      "status": "pass",
+      "test_loc": 541373,
+      "production_loc": 163143,
+      "test_to_production": 3.3183955180424536
+    },
+    {
+      "repo": "Leeroo-AI/kapso",
+      "revision": "de5d3edb914b1cbb1f267203eeefd428884a1ac5",
+      "status": "pass",
+      "test_loc": 18017,
+      "production_loc": 42771,
+      "test_to_production": 0.42124336583198896
+    },
+    {
+      "repo": "Lyra-stellAI/BYO-LLM-WIKI",
+      "revision": "0316fb7d01c0c5be590580ebedc02688a6f27d73",
+      "status": "fail",
+      "test_loc": 1336,
+      "production_loc": 10277,
+      "test_to_production": 0.12999902695339108
+    },
+    {
+      "repo": "MGdaasLab/WHartTest",
+      "revision": "ca145941ab5ab0b31a243e3223744fab70947a49",
+      "status": "fail",
+      "test_loc": 4959,
+      "production_loc": 75611,
+      "test_to_production": 0.06558569520307891
+    },
+    {
+      "repo": "MODSetter/SurfSense",
+      "revision": "031a7dc01903e71e9ff3f2d331dcb11cd5187f8c",
+      "status": "pass",
+      "test_loc": 74241,
+      "production_loc": 201240,
+      "test_to_production": 0.36891771019678
+    },
+    {
+      "repo": "MSDLLCpapers/teal-agents",
+      "revision": "fa38d726cafd54c40e02038d13a0cdfc1c58a912",
+      "status": "pass",
+      "test_loc": 16239,
+      "production_loc": 17651,
+      "test_to_production": 0.9200045323211149
+    },
+    {
+      "repo": "MantisAI/sieves",
+      "revision": "6a19679d8e74cdb8669b5f5a4fd4eadbac2de500",
+      "status": "pass",
+      "test_loc": 5517,
+      "production_loc": 9123,
+      "test_to_production": 0.604735284445906
+    },
+    {
+      "repo": "MarksStuff/github-agent",
+      "revision": "e95fc06f96c58776fdcbbac6f1553bc46afa3503",
+      "status": "pass",
+      "test_loc": 16471,
+      "production_loc": 21671,
+      "test_to_production": 0.7600479904019196
+    },
+    {
+      "repo": "MatsMoll/aligned",
+      "revision": "3896a3e4e5139e0fb384271d5057b50f94ebecf4",
+      "status": "fail",
+      "test_loc": 4532,
+      "production_loc": 28489,
+      "test_to_production": 0.15907894274983328
+    },
+    {
+      "repo": "MemMachine/MemMachine",
+      "revision": "2d28c1c1e57d1026335c4a829b1a9b0a918c114f",
+      "status": "pass",
+      "test_loc": 42631,
+      "production_loc": 65341,
+      "test_to_production": 0.6524387444330513
+    },
+    {
+      "repo": "MemoriLabs/Memori",
+      "revision": "538b61f245295aa1a43df8033879f8293627f74d",
+      "status": "pass",
+      "test_loc": 20663,
+      "production_loc": 16826,
+      "test_to_production": 1.228039938190895
+    },
+    {
+      "repo": "MervinPraison/PraisonAI-Tools",
+      "revision": "8e1fe1d86028555fb5e6e34983b690a6326beedd",
+      "status": "fail",
+      "test_loc": 7384,
+      "production_loc": 46456,
+      "test_to_production": 0.1589460995350439
+    },
+    {
+      "repo": "MigoXLab/dingo",
+      "revision": "a6deb579a731346b0bd1d2a3eadff74a331bc70a",
+      "status": "pass",
+      "test_loc": 12226,
+      "production_loc": 39384,
+      "test_to_production": 0.3104306317286208
+    },
+    {
+      "repo": "MinBZK/poc-machine-law",
+      "revision": "ddfe1fdbb2930cb5e6bebf36af0966081e2a3c21",
+      "status": "fail",
+      "test_loc": 684,
+      "production_loc": 34375,
+      "test_to_production": 0.01989818181818182
+    },
+    {
+      "repo": "MotleyAI/motleycrew",
+      "revision": "527bbb8ccbd8764488b7ffd3311e0f1c9d28bee8",
+      "status": "fail",
+      "test_loc": 1575,
+      "production_loc": 8252,
+      "test_to_production": 0.19086282113427047
+    },
+    {
+      "repo": "Multi-Agent-LLMs/mallm",
+      "revision": "a57c4a77d37fbefc280002e7763cdfcff35e7239",
+      "status": "fail",
+      "test_loc": 427,
+      "production_loc": 9959,
+      "test_to_production": 0.042875790742042376
+    },
+    {
+      "repo": "NForce-ai/SDRbot",
+      "revision": "404eccac0184bce2f0d71ebe11cd6bcd4547f970",
+      "status": "fail",
+      "test_loc": 7683,
+      "production_loc": 33767,
+      "test_to_production": 0.22752983682293362
+    },
+    {
+      "repo": "NJUxlj/Travel-Agent-based-on-Qwen2-RLHF",
+      "revision": "74eb1e22df5b7b05779f392c4702de589f794e32",
+      "status": "fail",
+      "test_loc": 256,
+      "production_loc": 13611,
+      "test_to_production": 0.018808316802586142
+    },
+    {
+      "repo": "NVIDIA-AI-Blueprints/aiq",
+      "revision": "f714bf942ec11373e174ff9e1c3fef16a9be650e",
+      "status": "pass",
+      "test_loc": 46235,
+      "production_loc": 44781,
+      "test_to_production": 1.0324691275317657
+    },
+    {
+      "repo": "NVIDIA-AI-Blueprints/biomedical-aiq-research-agent",
+      "revision": "b5cd7b4c7ae544c1e21ac79ef9fa67641eeff5a4",
+      "status": "pass",
+      "test_loc": 571,
+      "production_loc": 2283,
+      "test_to_production": 0.2501095050372317
+    },
+    {
+      "repo": "NVIDIA/NeMo-Agent-Toolkit",
+      "revision": "261870578a9e5165e835df289350e5b0d678acb4",
+      "status": "pass",
+      "test_loc": 103379,
+      "production_loc": 117666,
+      "test_to_production": 0.8785800486121734
+    },
+    {
+      "repo": "NVIDIA/SkillSpector",
+      "revision": "f883df60efbcad78ad3bf132a1a8b993dd96a992",
+      "status": "pass",
+      "test_loc": 24251,
+      "production_loc": 20342,
+      "test_to_production": 1.1921639956739751
+    },
+    {
+      "repo": "Nantero1/ai-first-devops-toolkit",
+      "revision": "f60092b6cd7162af6775a47ae3fabba720693870",
+      "status": "pass",
+      "test_loc": 6941,
+      "production_loc": 2770,
+      "test_to_production": 2.5057761732851986
+    },
+    {
+      "repo": "NickCharlie/astrbot_plugin_self_learning",
+      "revision": "3dc5c57604cb27f59beabe32b78dcab6ff9814b8",
+      "status": "fail",
+      "test_loc": 14953,
+      "production_loc": 69403,
+      "test_to_production": 0.21545178162327278
+    },
+    {
+      "repo": "NorthlandPositronics/Cogtrix",
+      "revision": "120bcb7fb7731aaf702604ff50a9c3a5a0681503",
+      "status": "pass",
+      "test_loc": 151808,
+      "production_loc": 92078,
+      "test_to_production": 1.6486891548469775
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "revision": "4c1f53be10d0fce1d25aee1975e5149b6c54f25a",
+      "status": "pass",
+      "test_loc": 648646,
+      "production_loc": 752018,
+      "test_to_production": 0.862540524295961
+    },
+    {
+      "repo": "Noveum/noveum-trace",
+      "revision": "6737b9dbac80f7b48077f759d797907b943ddb43",
+      "status": "pass",
+      "test_loc": 41487,
+      "production_loc": 43935,
+      "test_to_production": 0.9442813246841926
+    },
+    {
+      "repo": "NuGuardAI/nuguard",
+      "revision": "72fdb3e767632cf323682d1575d56b49bea05c21",
+      "status": "pass",
+      "test_loc": 83742,
+      "production_loc": 98793,
+      "test_to_production": 0.8476511493729313
+    },
+    {
+      "repo": "OPPO-PersonalAI/Agent-KB",
+      "revision": "588d6694e743a981179f2e11b47ca3a668e2f1ac",
+      "status": "pass",
+      "test_loc": 67860,
+      "production_loc": 71204,
+      "test_to_production": 0.9530363462726813
+    },
+    {
+      "repo": "OnePunchMonk/AgentQuant",
+      "revision": "8275a8e5331bd63b5a7bcb26e9704ecca85c2bc2",
+      "status": "fail",
+      "test_loc": 667,
+      "production_loc": 6651,
+      "test_to_production": 0.10028567132761991
+    },
+    {
+      "repo": "Open-Source-Legal/OpenContracts",
+      "revision": "5ca0a1f57856fd74b87b303f5e335ff235139fda",
+      "status": "pass",
+      "test_loc": 231908,
+      "production_loc": 202434,
+      "test_to_production": 1.1455980714702076
+    },
+    {
+      "repo": "OpenDCAI/Dataflow-LoopAI",
+      "revision": "29a733dd25b7262fb99cc7f780fb01158422d94f",
+      "status": "fail",
+      "test_loc": 1310,
+      "production_loc": 46963,
+      "test_to_production": 0.027894299767902392
+    },
+    {
+      "repo": "OpenDCAI/Mycel",
+      "revision": "4ec5a4d5f8b569e94696b3478bbd25f8ace6bc44",
+      "status": "pass",
+      "test_loc": 52313,
+      "production_loc": 50340,
+      "test_to_production": 1.0391934843067143
+    },
+    {
+      "repo": "OpenDCAI/OpenResearchFlow",
+      "revision": "eeec77b456711f6218456c9d5828112f7bd44a0b",
+      "status": "pass",
+      "test_loc": 24323,
+      "production_loc": 92658,
+      "test_to_production": 0.262502967903473
+    },
+    {
+      "repo": "OpenDataBox/Workspace-Bench",
+      "revision": "0634a1d15b608932a473cd5b81458d909cf916b3",
+      "status": "pass",
+      "test_loc": 63772,
+      "production_loc": 56514,
+      "test_to_production": 1.128428354036168
+    },
+    {
+      "repo": "OpenGradient/tee-gateway",
+      "revision": "08288155fbe67388438e4222bb66209a25e064cd",
+      "status": "pass",
+      "test_loc": 7920,
+      "production_loc": 6675,
+      "test_to_production": 1.1865168539325843
+    },
+    {
+      "repo": "OpenNorve/CogniFold",
+      "revision": "ac874dc6486e30506ecd174a0bcc4c03633f422c",
+      "status": "fail",
+      "test_loc": 979,
+      "production_loc": 48072,
+      "test_to_production": 0.020365285405225496
+    },
+    {
+      "repo": "OpenSourceAGI/ai-broker-investing-agent",
+      "revision": "ee7b4d5b188ab87b3e34dfc22cd1b0a6d5748586",
+      "status": "fail",
+      "test_loc": 12957,
+      "production_loc": 150595,
+      "test_to_production": 0.08603871310468475
+    },
+    {
+      "repo": "Osilly/Vision-DeepResearch",
+      "revision": "1f13ea7261de0ec8e9961d3ef2c9c33fcd6d27b1",
+      "status": "fail",
+      "test_loc": 53991,
+      "production_loc": 428247,
+      "test_to_production": 0.12607443834983081
+    },
+    {
+      "repo": "PUITAR/DeepSlide",
+      "revision": "d08de089f80305a7696d8baa0d4ca48f1fb0aac6",
+      "status": "fail",
+      "test_loc": 1146,
+      "production_loc": 33809,
+      "test_to_production": 0.033896299801827914
+    },
+    {
+      "repo": "PacificAI/langtest",
+      "revision": "771ca46a8465780152e510a8e8ce1b40b6975aac",
+      "status": "fail",
+      "test_loc": 4191,
+      "production_loc": 175764,
+      "test_to_production": 0.023844473270976992
+    },
+    {
+      "repo": "PangHu1020/scholar-rag",
+      "revision": "3dfc5dc2dc9e3fa2f2246b78cbb587b87f3fc6cc",
+      "status": "fail",
+      "test_loc": 465,
+      "production_loc": 2685,
+      "test_to_production": 0.17318435754189945
+    },
+    {
+      "repo": "PlagueHO/microsoft-foundry-jumpstart",
+      "revision": "34b2f2ce436dd2d712ddb920971c996a01513f54",
+      "status": "pass",
+      "test_loc": 5655,
+      "production_loc": 10025,
+      "test_to_production": 0.5640897755610973
+    },
+    {
+      "repo": "PostHog/posthog",
+      "revision": "792412aa3e13b090aed50dabe30e8b401242bccd",
+      "status": "pass",
+      "test_loc": 1520121,
+      "production_loc": 1904185,
+      "test_to_production": 0.7983053117212876
+    },
+    {
+      "repo": "PostHog/posthog-python",
+      "revision": "95c7f6e02fbe678b349d831068d6a84c134b0ea8",
+      "status": "pass",
+      "test_loc": 38969,
+      "production_loc": 28439,
+      "test_to_production": 1.3702661837617356
+    },
+    {
+      "repo": "PrefectHQ/marvin",
+      "revision": "40102c7b64261964cf2a42e263fd43ac2009474b",
+      "status": "pass",
+      "test_loc": 4688,
+      "production_loc": 14135,
+      "test_to_production": 0.3316590024761231
+    },
+    {
+      "repo": "Privatris/AgentLeak",
+      "revision": "8f0631b9c9558ef337f86b71073b176d18badd1a",
+      "status": "pass",
+      "test_loc": 5536,
+      "production_loc": 20087,
+      "test_to_production": 0.27560113506247824
+    },
+    {
+      "repo": "PurCL/ASTRA",
+      "revision": "4ca9d35784f3912fa144d97680f2fa8301be5f67",
+      "status": "fail",
+      "test_loc": 22,
+      "production_loc": 9036,
+      "test_to_production": 0.002434705621956618
+    },
+    {
+      "repo": "PurpleAILAB/Decepticon",
+      "revision": "e3cefd8a2249a85540429052c866a926181bab5b",
+      "status": "pass",
+      "test_loc": 49330,
+      "production_loc": 70717,
+      "test_to_production": 0.6975691842131312
+    },
+    {
+      "repo": "PyPilot-ai/PyPilot-ai",
+      "revision": "b47aaed603f96477688ac7a98b8fe0940c9e0eda",
+      "status": "pass",
+      "test_loc": 2587,
+      "production_loc": 8047,
+      "test_to_production": 0.32148626817447495
+    },
+    {
+      "repo": "Qredence/agentic-fleet",
+      "revision": "46a254b197833cb47c98042050f34365a8043d4e",
+      "status": "fail",
+      "test_loc": 8332,
+      "production_loc": 33508,
+      "test_to_production": 0.24865703712546258
+    },
+    {
+      "repo": "Qredence/agentic-kernel",
+      "revision": "67c92af63c6c1c979984b73da85cee6c292dfa4e",
+      "status": "pass",
+      "test_loc": 10939,
+      "production_loc": 30223,
+      "test_to_production": 0.36194289117559475
+    },
+    {
+      "repo": "Qredence/fleet-rlm",
+      "revision": "fa74b45fda65a3b832e1aaf24df1e9973300fff7",
+      "status": "pass",
+      "test_loc": 42727,
+      "production_loc": 44619,
+      "test_to_production": 0.9575965395907573
+    },
+    {
+      "repo": "RHEcosystemAppEng/sast-ai-workflow",
+      "revision": "47368b1891ade2631a29987cad39cadd6c49c682",
+      "status": "pass",
+      "test_loc": 13866,
+      "production_loc": 16530,
+      "test_to_production": 0.8388384754990925
+    },
+    {
+      "repo": "RedHatInsights/tangerine-backend",
+      "revision": "ebfbf2f9f25dee808adc2755c575f10102b4495b",
+      "status": "fail",
+      "test_loc": 600,
+      "production_loc": 4001,
+      "test_to_production": 0.14996250937265684
+    },
+    {
+      "repo": "RenqiChen/Virtual-Scientists-v2",
+      "revision": "b68b2a70c17a0bfdabfb4299b330300bb50996ef",
+      "status": "fail",
+      "test_loc": 199,
+      "production_loc": 27190,
+      "test_to_production": 0.007318867230599485
+    },
+    {
+      "repo": "Renyus/astrbot_plugin_self_evolution",
+      "revision": "3e611be2e451bbd4286ccf69668d2021f527de6d",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "tests/_patch_helpers.py: source code cannot contain null bytes"
+    },
+    {
+      "repo": "RevoltSecurities/RAI",
+      "revision": "6e8ae8a584e7172e9d8d51b83df515ac7e915cba",
+      "status": "fail",
+      "test_loc": 376,
+      "production_loc": 50027,
+      "test_to_production": 0.00751594139164851
+    },
+    {
+      "repo": "Rishabh-Bajpai/Chanakya-Local-Friend",
+      "revision": "7dc87a18cafffbf2464b4179f1c2b7f92abd3b7f",
+      "status": "pass",
+      "test_loc": 13697,
+      "production_loc": 28378,
+      "test_to_production": 0.4826626259778702
+    },
+    {
+      "repo": "Root-IO-Labs/open-agent-teams",
+      "revision": "8e4fd72eb7d9fddb90cb3c9e3b1a6ec72f8adead",
+      "status": "pass",
+      "test_loc": 39824,
+      "production_loc": 30233,
+      "test_to_production": 1.3172361327026758
+    },
+    {
+      "repo": "Rootly-AI-Labs/on-call-health",
+      "revision": "a98db13ba09a07988efd6c21ed39656b89134340",
+      "status": "fail",
+      "test_loc": 8877,
+      "production_loc": 51006,
+      "test_to_production": 0.1740383484295965
+    },
+    {
+      "repo": "Rvosy/Sakura",
+      "revision": "db16d52754779fcd0774f02c58941c59ca32b15d",
+      "status": "pass",
+      "test_loc": 28940,
+      "production_loc": 90177,
+      "test_to_production": 0.320924404227242
+    },
+    {
+      "repo": "SALT-NLP/autometrics",
+      "revision": "aa24fa84dade29f62e45fe795bec5fdecd3229d9",
+      "status": "pass",
+      "test_loc": 8546,
+      "production_loc": 33163,
+      "test_to_production": 0.25769683080541567
+    },
+    {
+      "repo": "SAP/project-kb",
+      "revision": "3f7ce8ceb90e0f57d900edf5213b1bad5fc7f465",
+      "status": "fail",
+      "test_loc": 1168,
+      "production_loc": 7899,
+      "test_to_production": 0.14786681858463097
+    },
+    {
+      "repo": "SHAdd0WTAka/Zen-Ai-Pentest",
+      "revision": "a32344d8e4c094113c630beeaff131fe06171e12",
+      "status": "pass",
+      "test_loc": 257555,
+      "production_loc": 229510,
+      "test_to_production": 1.1221951113241253
+    },
+    {
+      "repo": "SREGym/SREGym",
+      "revision": "ba07faf1a322f9b6d4a279643bb796aa2f36f64b",
+      "status": "pass",
+      "test_loc": 13620,
+      "production_loc": 51935,
+      "test_to_production": 0.2622508905362472
+    },
+    {
+      "repo": "SarthakJariwala/sqlsaber",
+      "revision": "c7b29a87f5d1520552930965f56b87568f9477db",
+      "status": "pass",
+      "test_loc": 15910,
+      "production_loc": 26709,
+      "test_to_production": 0.5956793590175596
+    },
+    {
+      "repo": "Scale3-Labs/langtrace-python-sdk",
+      "revision": "462a04b361f62314fb6d2d873cd866959152aa35",
+      "status": "fail",
+      "test_loc": 1293,
+      "production_loc": 19921,
+      "test_to_production": 0.06490638020179709
+    },
+    {
+      "repo": "Scottcjn/rustchain-bounties",
+      "revision": "96def474dd3fdb10673754a8a52fc182740c5be9",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "submissions/bounty-2861-ai-agent/core/submitter.py: ('unterminated f-string literal (detected at line 111)', (111, 17))"
+    },
+    {
+      "repo": "ScrapeGraphAI/Scrapegraph-ai",
+      "revision": "27d9d289f964844a28006f6d7d1518e293fd49ff",
+      "status": "pass",
+      "test_loc": 6893,
+      "production_loc": 15284,
+      "test_to_production": 0.4509945040565297
+    },
+    {
+      "repo": "SearchSavior/OpenArc",
+      "revision": "1e986a9fd29911bf54b9d6996a30f56772072d4d",
+      "status": "fail",
+      "test_loc": 2509,
+      "production_loc": 10054,
+      "test_to_production": 0.2495524169484782
+    },
+    {
+      "repo": "Serverless-Devs/agentrun-sdk-python",
+      "revision": "1ba7b75eb16931eb22f6e9b5fcf44f0d86d29275",
+      "status": "pass",
+      "test_loc": 69520,
+      "production_loc": 61418,
+      "test_to_production": 1.1319157250317498
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "revision": "779e9f9bcf87fa8cd95870a438b70b84e47d3173",
+      "status": "fail",
+      "test_loc": 2037,
+      "production_loc": 62970,
+      "test_to_production": 0.03234873749404479
+    },
+    {
+      "repo": "Shy2593666979/AgentChat",
+      "revision": "21c38ba30da57eb60bde33b4c0d93d6153828d6c",
+      "status": "fail",
+      "test_loc": 2207,
+      "production_loc": 23631,
+      "test_to_production": 0.09339427023824637
+    },
+    {
+      "repo": "Significant-Gravitas/AutoGPT",
+      "revision": "be0c7f6d894a187c7dd72509d369a16fb681e0d1",
+      "status": "pass",
+      "test_loc": 219841,
+      "production_loc": 271549,
+      "test_to_production": 0.8095813278634795
+    },
+    {
+      "repo": "Simpleyyt/ai-manus",
+      "revision": "b71d0185c681436eb0737c3830304ffb4b664a25",
+      "status": "fail",
+      "test_loc": 3304,
+      "production_loc": 16637,
+      "test_to_production": 0.19859349642363408
+    },
+    {
+      "repo": "SmartFlowAI/EmoLLM",
+      "revision": "955155bb536eb1c28ff4500c6dc6a093a24e8209",
+      "status": "fail",
+      "test_loc": 57,
+      "production_loc": 20214,
+      "test_to_production": 0.0028198278420896407
+    },
+    {
+      "repo": "SocialAI-tianji/Tianji",
+      "revision": "4c72bd440a1f8287f47e9f2e9abbaefa66558374",
+      "status": "pass",
+      "test_loc": 1919,
+      "production_loc": 6688,
+      "test_to_production": 0.2869318181818182
+    },
+    {
+      "repo": "SponsioLabs/Sponsio",
+      "revision": "5b69e178f46f31ab6a73697e1e6ef503ccde9534",
+      "status": "pass",
+      "test_loc": 26565,
+      "production_loc": 44396,
+      "test_to_production": 0.598364717542121
+    },
+    {
+      "repo": "StonyBrookNLP/appworld",
+      "revision": "a072b7a86e7c1d5b1d7175659d750ebb9b79f10a",
+      "status": "fail",
+      "test_loc": 7769,
+      "production_loc": 40074,
+      "test_to_production": 0.19386634725757348
+    },
+    {
+      "repo": "SuperagenticAI/superqode",
+      "revision": "0dc4d2ba859492f5b35ddf1b0d0f4906e0fd078b",
+      "status": "pass",
+      "test_loc": 58081,
+      "production_loc": 214167,
+      "test_to_production": 0.2711949086460566
+    },
+    {
+      "repo": "THUIR/MemoryBench",
+      "revision": "5eafebca4e9ffbb2f0087ade13c498cf95fbc09a",
+      "status": "fail",
+      "test_loc": 20393,
+      "production_loc": 127120,
+      "test_to_production": 0.16042322215229704
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "revision": "a33fd4c0f134485a43553a2c23a63cb14adbd88f",
+      "status": "pass",
+      "test_loc": 4801,
+      "production_loc": 7907,
+      "test_to_production": 0.6071835082837992
+    },
+    {
+      "repo": "TeleAI-UAGI/telemem",
+      "revision": "81b4bf434a94587b0dfe95f70792abc3dcdf413a",
+      "status": "fail",
+      "test_loc": 3739,
+      "production_loc": 20951,
+      "test_to_production": 0.17846403512958808
+    },
+    {
+      "repo": "TencentBlueKing/bk-aidev-agent",
+      "revision": "10896696f7d18834e25dc50b78cb90b53624514c",
+      "status": "pass",
+      "test_loc": 36129,
+      "production_loc": 43151,
+      "test_to_production": 0.8372691247016292
+    },
+    {
+      "repo": "Text2SqlAgent/text2sql-framework",
+      "revision": "2d3beedd9d791f48f307d9265532d0f342741722",
+      "status": "pass",
+      "test_loc": 829,
+      "production_loc": 2516,
+      "test_to_production": 0.3294912559618442
+    },
+    {
+      "repo": "The-School-of-AI/Arcturus",
+      "revision": "961100bcc8fd7f32e8cbadaaca8d45152bb721c1",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "data/deekseek_moe_moh_v2_continue_with_hicra.py: ('unterminated string literal (detected at line 132)', (132, 25))"
+    },
+    {
+      "repo": "The-Swarm-Corporation/ClawSwarm",
+      "revision": "96792d253da945681492255718dd68aec66f1b08",
+      "status": "fail",
+      "test_loc": 1192,
+      "production_loc": 5013,
+      "test_to_production": 0.23778176740474766
+    },
+    {
+      "repo": "The-Swarm-Corporation/swarms-memory",
+      "revision": "748ff51919742459618da2e965b4143a84019d01",
+      "status": "pass",
+      "test_loc": 1249,
+      "production_loc": 3392,
+      "test_to_production": 0.36821933962264153
+    },
+    {
+      "repo": "ThreeMoonsLab/agents-shipgate",
+      "revision": "a7aa1b8a0e7cdb59e58edf4f24ee7f3f11a311d2",
+      "status": "pass",
+      "test_loc": 90048,
+      "production_loc": 118155,
+      "test_to_production": 0.7621175574457281
+    },
+    {
+      "repo": "Tianyi-Billy-Ma/AutoData",
+      "revision": "11d5a6c89a5de268fe7b996938d996e209c20de8",
+      "status": "fail",
+      "test_loc": 165,
+      "production_loc": 12271,
+      "test_to_production": 0.013446336891858854
+    },
+    {
+      "repo": "TracecatHQ/tracecat",
+      "revision": "1eb34dd80373411a763223dfdef466ab5982b10f",
+      "status": "pass",
+      "test_loc": 233367,
+      "production_loc": 241995,
+      "test_to_production": 0.964346370792785
+    },
+    {
+      "repo": "Trampoline-AI/predict-rlm",
+      "revision": "610febfd2d4cfde49b641992b79d2c9f6d2baaed",
+      "status": "pass",
+      "test_loc": 36165,
+      "production_loc": 41685,
+      "test_to_production": 0.8675782655631522
+    },
+    {
+      "repo": "TsinghuaDatabaseGroup/DB-GPT",
+      "revision": "73cb3297fae0823c4bf8c3451513f7dbd3961f4b",
+      "status": "fail",
+      "test_loc": 932,
+      "production_loc": 36441,
+      "test_to_production": 0.025575587936664746
+    },
+    {
+      "repo": "Tswoen/Paper-Agent",
+      "revision": "d00fe2e104aa0e05a063bf2a79447abd39e8225a",
+      "status": "fail",
+      "test_loc": 916,
+      "production_loc": 15578,
+      "test_to_production": 0.0588008730260624
+    },
+    {
+      "repo": "UiPath/uipath-integrations-python",
+      "revision": "0bfdcc7298987f889fead8b7cd0e77a88cb4c6ae",
+      "status": "pass",
+      "test_loc": 16071,
+      "production_loc": 21523,
+      "test_to_production": 0.7466895878827301
+    },
+    {
+      "repo": "Upsonic/Upsonic",
+      "revision": "101f0313b0ddb96cd4078354879b2ff57005db29",
+      "status": "pass",
+      "test_loc": 108295,
+      "production_loc": 155673,
+      "test_to_production": 0.6956569218811226
+    },
+    {
+      "repo": "ValueCell-ai/valuecell",
+      "revision": "9793e9c0563fbf56fc096757d8bb80e209ac7aab",
+      "status": "fail",
+      "test_loc": 8032,
+      "production_loc": 33378,
+      "test_to_production": 0.24063754568877704
+    },
+    {
+      "repo": "VincenzoManto/Doxa",
+      "revision": "c14198bca3e5a07955fc5fec168c53c1700f720e",
+      "status": "fail",
+      "test_loc": 822,
+      "production_loc": 4791,
+      "test_to_production": 0.17157169693174704
+    },
+    {
+      "repo": "VirtualPatientEngine/AIAgents4Pharma",
+      "revision": "ef8d146a5922cbad4f0685163d41b4090bc363cd",
+      "status": "pass",
+      "test_loc": 15586,
+      "production_loc": 17300,
+      "test_to_production": 0.9009248554913295
+    },
+    {
+      "repo": "Wh1isper/ya-mono",
+      "revision": "fc66c8d27c94becc5b14c3be6c74791bd2cfa523",
+      "status": "pass",
+      "test_loc": 62898,
+      "production_loc": 80708,
+      "test_to_production": 0.7793279476631808
+    },
+    {
+      "repo": "WhissleAI/PromptingNemo",
+      "revision": "74765d1b5d47737087840160268eff4fcd98853d",
+      "status": "fail",
+      "test_loc": 953,
+      "production_loc": 63354,
+      "test_to_production": 0.01504245982889794
+    },
+    {
+      "repo": "WhitzardAgent/snowl",
+      "revision": "638b28a4ac3815bd3b7743053862325534396954",
+      "status": "pass",
+      "test_loc": 19699,
+      "production_loc": 42164,
+      "test_to_production": 0.46719950668817
+    },
+    {
+      "repo": "XAIHT/Tlamatini",
+      "revision": "29e59c0abdaa2ffbc42da3a9bb8dce7b2ac47126",
+      "status": "fail",
+      "test_loc": 32129,
+      "production_loc": 134896,
+      "test_to_production": 0.23817607638477048
+    },
+    {
+      "repo": "XDEI-Group/AerialClaw",
+      "revision": "e01adaa73c38fb10ec4bc5e8c0f71915cc7490a8",
+      "status": "fail",
+      "test_loc": 321,
+      "production_loc": 15779,
+      "test_to_production": 0.020343494518030292
+    },
+    {
+      "repo": "YILING0013/AI_NovelGenerator",
+      "revision": "f9aefef90b1493c579d7f72547efb4a3d8a0da25",
+      "status": "fail",
+      "test_loc": 178,
+      "production_loc": 7439,
+      "test_to_production": 0.023927947304745262
+    },
+    {
+      "repo": "Yagami360/ai-product-dev-tips",
+      "revision": "e3bb35b8c2a1ac0da5003edbaa9e5ea4204394d0",
+      "status": "fail",
+      "test_loc": 615,
+      "production_loc": 32491,
+      "test_to_production": 0.018928318611307747
+    },
+    {
+      "repo": "Yanyutin753/LambChat",
+      "revision": "ffb9ee4ab59f7f8ecbde715c91f340dc4d922308",
+      "status": "pass",
+      "test_loc": 70064,
+      "production_loc": 87818,
+      "test_to_production": 0.7978318795691088
+    },
+    {
+      "repo": "Yuliang-Liu/AlphaOracle",
+      "revision": "6592a51f2db5382fff473c3fce61b92f65336256",
+      "status": "fail",
+      "test_loc": 42253,
+      "production_loc": 359396,
+      "test_to_production": 0.11756669523311333
+    },
+    {
+      "repo": "Yuyang-Song/QUITE",
+      "revision": "0cffd7ce412dcd5c46bf272cd6464a00120db91c",
+      "status": "fail",
+      "test_loc": 274,
+      "production_loc": 4055,
+      "test_to_production": 0.06757090012330456
+    },
+    {
+      "repo": "Zhenhaooo/PCASim",
+      "revision": "d3e67d9945db396073729fe4cf7753bed84d3c9e",
+      "status": "pass",
+      "test_loc": 8039,
+      "production_loc": 20307,
+      "test_to_production": 0.395873344167036
+    },
+    {
+      "repo": "aaronjmars/MiroShark",
+      "revision": "6115fe8ed2f967e18ab5188fb4ccb7a4c8f4068b",
+      "status": "pass",
+      "test_loc": 20205,
+      "production_loc": 60527,
+      "test_to_production": 0.33381796553604176
+    },
+    {
+      "repo": "ababdotai/awesome-agent-quickstart",
+      "revision": "d9b22a38b00eb1e7760099de515f0751961d9b8f",
+      "status": "fail",
+      "test_loc": 202,
+      "production_loc": 8381,
+      "test_to_production": 0.024102135783319413
+    },
+    {
+      "repo": "aegra/aegra",
+      "revision": "e72c0f5459bc6deb2df6bdfc08077cdf5ce02281",
+      "status": "pass",
+      "test_loc": 35599,
+      "production_loc": 16167,
+      "test_to_production": 2.20195459887425
+    },
+    {
+      "repo": "af-74413592/DeepWerewolf",
+      "revision": "d028852aa10d6b39b14197bb8d645343420758f3",
+      "status": "fail",
+      "test_loc": 1715,
+      "production_loc": 8548,
+      "test_to_production": 0.2006317267197005
+    },
+    {
+      "repo": "agencyenterprise/draft-detective",
+      "revision": "8af0df125e51fd340844b1156dfb534e5d053987",
+      "status": "pass",
+      "test_loc": 13497,
+      "production_loc": 30061,
+      "test_to_production": 0.4489870596453877
+    },
+    {
+      "repo": "agentbay-ai/wuying-agentbay-sdk",
+      "revision": "8e2fa8f20981c826eb5d247bc6701d52570e104a",
+      "status": "pass",
+      "test_loc": 54258,
+      "production_loc": 105588,
+      "test_to_production": 0.5138652119559041
+    },
+    {
+      "repo": "agentguard-ai/tealtiger",
+      "revision": "8e32c0b66ba68cba9c051399fb99e4d0d84a203b",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "docs/community/crewai-pr-6030-v3/test_intent_ref_fix.py: ('unexpected EOF in multi-line statement', (35, 0))"
+    },
+    {
+      "repo": "agentiqs/mcp-kit-python",
+      "revision": "d818d59effa97b6f1b89ff1cb26df4a18673b16b",
+      "status": "pass",
+      "test_loc": 4480,
+      "production_loc": 2568,
+      "test_to_production": 1.7445482866043613
+    },
+    {
+      "repo": "agentscope-ai/agentscope",
+      "revision": "662ebaab3d9afac00e8603c3eeabae4067bf5271",
+      "status": "pass",
+      "test_loc": 63739,
+      "production_loc": 81054,
+      "test_to_production": 0.7863769832457375
+    },
+    {
+      "repo": "agentscope-ai/agentscope-runtime",
+      "revision": "22072fd7075ce0c6f43cb39509d6a14b0e60ddb5",
+      "status": "pass",
+      "test_loc": 16010,
+      "production_loc": 62365,
+      "test_to_production": 0.2567145033271867
+    },
+    {
+      "repo": "agentstack-ai/AgentStack",
+      "revision": "8f79b9decb3bc5e19cdf4e8934befa996e7ac689",
+      "status": "pass",
+      "test_loc": 3167,
+      "production_loc": 7911,
+      "test_to_production": 0.40032865630135256
+    },
+    {
+      "repo": "agiresearch/AIOS",
+      "revision": "292d98f78c835499df18cdb6de6325bba1895862",
+      "status": "pass",
+      "test_loc": 14129,
+      "production_loc": 21034,
+      "test_to_production": 0.671721973946943
+    },
+    {
+      "repo": "agiresearch/Cerebrum",
+      "revision": "ab7e434aa9cf3109ffd819779c06c08569218c71",
+      "status": "pass",
+      "test_loc": 17028,
+      "production_loc": 20541,
+      "test_to_production": 0.8289761939535563
+    },
+    {
+      "repo": "agntcy/agentic-apps",
+      "revision": "efefbbacfc81b5768a638132cc64b36ca4e2c4bf",
+      "status": "fail",
+      "test_loc": 1385,
+      "production_loc": 7413,
+      "test_to_production": 0.18683394037501685
+    },
+    {
+      "repo": "ai-bot-pro/achatbot",
+      "revision": "c2b101be73f902083eae8b2363885f40d2f7b31f",
+      "status": "fail",
+      "test_loc": 9818,
+      "production_loc": 131663,
+      "test_to_production": 0.07456916521725922
+    },
+    {
+      "repo": "ai-christianson/RA.Aid",
+      "revision": "e71bb83dcfdf8796d41c746ad99bf4838d1d5914",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "tests/data/code_cleaning/examples/complex_nested_triple_quotes.py: ('EOF in multi-line string', (7, 1))"
+    },
+    {
+      "repo": "ai-forever/giga_agent",
+      "revision": "83872f08dbb54e7aa8b357216126723425432354",
+      "status": "pass",
+      "test_loc": 23655,
+      "production_loc": 67713,
+      "test_to_production": 0.34934207611536927
+    },
+    {
+      "repo": "airblackbox/airblackbox",
+      "revision": "ed66cc87320587b89cda1dcf9ad95722f36e0d75",
+      "status": "fail",
+      "test_loc": 6122,
+      "production_loc": 27629,
+      "test_to_production": 0.22157877592384814
+    },
+    {
+      "repo": "aiteachme/AITeachMe",
+      "revision": "45cb04f0701258022e9fd7d79b47e10fe85e2da3",
+      "status": "pass",
+      "test_loc": 42181,
+      "production_loc": 139280,
+      "test_to_production": 0.3028503733486502
+    },
+    {
+      "repo": "aitomatic/openssa",
+      "revision": "3652ac85c6e66cb8d03b59222101588e4d0c4217",
+      "status": "fail",
+      "test_loc": 26,
+      "production_loc": 9546,
+      "test_to_production": 0.0027236538864445843
+    },
+    {
+      "repo": "aivrar/portable-hermes-agent",
+      "revision": "2c9247b072aac5d4fe831d44e7bdd7933f7f275f",
+      "status": "pass",
+      "test_loc": 517175,
+      "production_loc": 483224,
+      "test_to_production": 1.0702593414234391
+    },
+    {
+      "repo": "alibaba/loongsuite-python",
+      "revision": "22aaa207760354cc7c91ff8632ba02b7d1650e03",
+      "status": "pass",
+      "test_loc": 140360,
+      "production_loc": 97842,
+      "test_to_production": 1.4345577563827394
+    },
+    {
+      "repo": "alibaizhanov/mengram",
+      "revision": "99bfd824c374d85f021290f6f78de357243ebf9a",
+      "status": "fail",
+      "test_loc": 1280,
+      "production_loc": 28592,
+      "test_to_production": 0.04476776720761052
+    },
+    {
+      "repo": "allenai/agent-baselines",
+      "revision": "0e32055da8f094e9e71d047d23183064b6ebc9d0",
+      "status": "pass",
+      "test_loc": 2741,
+      "production_loc": 7322,
+      "test_to_production": 0.3743512701447692
+    },
+    {
+      "repo": "amazon-science/CodeAssistBench",
+      "revision": "67925cdb3fcc96c72bc264249fbd334a53351924",
+      "status": "pass",
+      "test_loc": 19361,
+      "production_loc": 36193,
+      "test_to_production": 0.5349376951344182
+    },
+    {
+      "repo": "anchorco/anchor-sdk",
+      "revision": "0afedd474b078bb570cdbc3d284d0308553cd2c5",
+      "status": "pass",
+      "test_loc": 1692,
+      "production_loc": 2923,
+      "test_to_production": 0.5788573383510093
+    },
+    {
+      "repo": "andrewbartels1/SolidworksMCP-python",
+      "revision": "4e62f845f316315a6ec3535a3824099428835958",
+      "status": "pass",
+      "test_loc": 37762,
+      "production_loc": 43574,
+      "test_to_production": 0.8666177078074081
+    },
+    {
+      "repo": "angr/angr",
+      "revision": "4f6489858d81856cd7d0f1f6f034b59f52fabaa7",
+      "status": "fail",
+      "test_loc": 46202,
+      "production_loc": 207973,
+      "test_to_production": 0.22215383727695423
+    },
+    {
+      "repo": "apache/airflow",
+      "revision": "518fed3ac9083da0cc683c056d507c4e3b54a741",
+      "status": "pass",
+      "test_loc": 678509,
+      "production_loc": 541520,
+      "test_to_production": 1.2529712660658887
+    },
+    {
+      "repo": "apache/burr",
+      "revision": "a05875f09687b958bd83a5767be25d37821bee83",
+      "status": "pass",
+      "test_loc": 12112,
+      "production_loc": 26517,
+      "test_to_production": 0.45676358562431646
+    },
+    {
+      "repo": "archi-physics/archi",
+      "revision": "9c9e1cb0f7d8e671b92d3c0100ab3f6d3ba2403a",
+      "status": "fail",
+      "test_loc": 8724,
+      "production_loc": 37862,
+      "test_to_production": 0.23041572024721357
+    },
+    {
+      "repo": "arcprize/ARC-AGI-3-Agents",
+      "revision": "4743e7d0aaae0ded0d98a89a7e282e63564cd58b",
+      "status": "pass",
+      "test_loc": 1008,
+      "production_loc": 3710,
+      "test_to_production": 0.27169811320754716
+    },
+    {
+      "repo": "arieradle/shekel",
+      "revision": "4163b718961a30e1b0ac5f0e9595d741574fd5ac",
+      "status": "pass",
+      "test_loc": 24756,
+      "production_loc": 8317,
+      "test_to_production": 2.976554045930023
+    },
+    {
+      "repo": "arklexai/arksim",
+      "revision": "1d48d81d11537d0c501682c54c46c82deab5f9a5",
+      "status": "pass",
+      "test_loc": 13186,
+      "production_loc": 15210,
+      "test_to_production": 0.8669296515450362
+    },
+    {
+      "repo": "arm/metis",
+      "revision": "c7c27359413c940cf3f0c23a73654952f228869a",
+      "status": "pass",
+      "test_loc": 12060,
+      "production_loc": 28220,
+      "test_to_production": 0.42735648476257976
+    },
+    {
+      "repo": "arun-gupta/agentic-tictactoe",
+      "revision": "5ff1feef9528b595c9d1fa33bc9a5cb79096fee7",
+      "status": "pass",
+      "test_loc": 10255,
+      "production_loc": 6485,
+      "test_to_production": 1.5813415574402467
+    },
+    {
+      "repo": "ascending-llc/jarvis-registry",
+      "revision": "76ce119e111a8cc96a05930dd15837c043c54945",
+      "status": "pass",
+      "test_loc": 43977,
+      "production_loc": 62542,
+      "test_to_production": 0.7031594768315692
+    },
+    {
+      "repo": "assafelovic/gpt-researcher",
+      "revision": "5d84d2f5553e70a2765a8ff3a0d2672d60437ce8",
+      "status": "fail",
+      "test_loc": 3598,
+      "production_loc": 17361,
+      "test_to_production": 0.2072461263752088
+    },
+    {
+      "repo": "auth0/auth0-ai-python",
+      "revision": "825b9dee73383b795846f50d5e60b19152ef8bfa",
+      "status": "pass",
+      "test_loc": 1171,
+      "production_loc": 4568,
+      "test_to_production": 0.25634851138353765
+    },
+    {
+      "repo": "avnlp/dspy-opt",
+      "revision": "837a9cbc78219997f0d86b3c210d499ca08f32de",
+      "status": "pass",
+      "test_loc": 1669,
+      "production_loc": 5153,
+      "test_to_production": 0.3238889967009509
+    },
+    {
+      "repo": "aws-samples/amazon-elasticache-samples",
+      "revision": "eb7b0ac9f8bb5ea8c2aae52cac149fcfd5cc8dc5",
+      "status": "fail",
+      "test_loc": 1198,
+      "production_loc": 19384,
+      "test_to_production": 0.061803549319026
+    },
+    {
+      "repo": "aws-samples/generative-ai-ml-latam-samples",
+      "revision": "9b6bc4480298843d17d6957fd398c9d202c173d1",
+      "status": "fail",
+      "test_loc": 174,
+      "production_loc": 26112,
+      "test_to_production": 0.00666360294117647
+    },
+    {
+      "repo": "aws-samples/sample-apj-sup-sa",
+      "revision": "735a70fd1c88e6340ec14fa5e645739dc71805a6",
+      "status": "pass",
+      "test_loc": 20988,
+      "production_loc": 77481,
+      "test_to_production": 0.27087931234754326
+    },
+    {
+      "repo": "awslabs/distributed-multi-agent-collaboration",
+      "revision": "165eab8a56e1508f7ca0a0fdb9eb757d1f38931a",
+      "status": "fail",
+      "test_loc": 2078,
+      "production_loc": 13905,
+      "test_to_production": 0.14944264653002517
+    },
+    {
+      "repo": "awslabs/llm-evaluation-system",
+      "revision": "da12ca419be42c8ed48332a70ea4f46267e68599",
+      "status": "pass",
+      "test_loc": 9411,
+      "production_loc": 24043,
+      "test_to_production": 0.39142369920559
+    },
+    {
+      "repo": "awslabs/threat-designer",
+      "revision": "c05f6e5e0f0333db61a909fab4e688860c2eda1f",
+      "status": "pass",
+      "test_loc": 7980,
+      "production_loc": 23964,
+      "test_to_production": 0.3329994992488733
+    },
+    {
+      "repo": "axsaucedo/pydantic-ai-server",
+      "revision": "a706efe568db9c588af29d876d21385d30d20b38",
+      "status": "pass",
+      "test_loc": 6044,
+      "production_loc": 4395,
+      "test_to_production": 1.3751990898748578
+    },
+    {
+      "repo": "aymenfurter/slidefinder",
+      "revision": "a0c139096d62be0197fb999c111857564ff7e1a4",
+      "status": "fail",
+      "test_loc": 1340,
+      "production_loc": 6662,
+      "test_to_production": 0.2011407985589913
+    },
+    {
+      "repo": "baserow/baserow",
+      "revision": "7862aeb398e2cbc302f1bb1e9f6a9f77b5759a6f",
+      "status": "pass",
+      "test_loc": 320924,
+      "production_loc": 269624,
+      "test_to_production": 1.1902649615761207
+    },
+    {
+      "repo": "basicmachines-co/basic-memory",
+      "revision": "f7e18a59b37049179423db4622da628df37b523f",
+      "status": "pass",
+      "test_loc": 143604,
+      "production_loc": 94337,
+      "test_to_production": 1.5222447184031715
+    },
+    {
+      "repo": "basnijholt/agent-cli",
+      "revision": "04bb65ba8964c95cff3bdbb1e0e5f19553a05e34",
+      "status": "pass",
+      "test_loc": 25779,
+      "production_loc": 29905,
+      "test_to_production": 0.8620297609095469
+    },
+    {
+      "repo": "beatwad/LinkedIn-AI-Job-Applier-Ultimate",
+      "revision": "5ada4a50989752f0bd8c53a5afa3d66a6998b361",
+      "status": "pass",
+      "test_loc": 12144,
+      "production_loc": 16537,
+      "test_to_production": 0.7343532684283728
+    },
+    {
+      "repo": "benseverndev-oss/goldenmatch",
+      "revision": "3de88fcf115a87eb0e289ec9bdbfd1d476bceb7e",
+      "status": "pass",
+      "test_loc": 189059,
+      "production_loc": 266683,
+      "test_to_production": 0.7089278281705246
+    },
+    {
+      "repo": "bflaven/ia_usages",
+      "revision": "9d8022dc041dd5df6e9e586340f31f405887c150",
+      "status": "fail",
+      "test_loc": 1909,
+      "production_loc": 69535,
+      "test_to_production": 0.027453800244481196
+    },
+    {
+      "repo": "bibinprathap/VeritasGraph",
+      "revision": "fd16b20691cccfa5a14a3cdc4313e7731bd8f68f",
+      "status": "pass",
+      "test_loc": 53555,
+      "production_loc": 140803,
+      "test_to_production": 0.3803541117731867
+    },
+    {
+      "repo": "blaxel-ai/sdk-python",
+      "revision": "1df81f5b6f00c03bfb0b135063b63464145af8ca",
+      "status": "fail",
+      "test_loc": 12536,
+      "production_loc": 64906,
+      "test_to_production": 0.19314084984439034
+    },
+    {
+      "repo": "bmigette/BA2TradePlatform",
+      "revision": "3cccce7ed94a1214e1516047f596aaad3a0472fb",
+      "status": "pass",
+      "test_loc": 66411,
+      "production_loc": 177439,
+      "test_to_production": 0.3742751029931413
+    },
+    {
+      "repo": "bonigarcia/context-engineering",
+      "revision": "9314fa2848c8f62b3f98d60a12459a0182053872",
+      "status": "fail",
+      "test_loc": 218,
+      "production_loc": 8063,
+      "test_to_production": 0.02703708297159866
+    },
+    {
+      "repo": "borealBytes/dokploy-wizard",
+      "revision": "2299f56f2ba34831a01b0a88584eeb4d051b1bcb",
+      "status": "pass",
+      "test_loc": 48319,
+      "production_loc": 45533,
+      "test_to_production": 1.0611863922869127
+    },
+    {
+      "repo": "boringdata/boring-semantic-layer",
+      "revision": "9d391ab6391fee9d8a6e3ce06452e6afaa3bffca",
+      "status": "pass",
+      "test_loc": 33575,
+      "production_loc": 25037,
+      "test_to_production": 1.3410152973599074
+    },
+    {
+      "repo": "braintrustdata/braintrust-sdk-python",
+      "revision": "c4f6c2d2ff6d22a5630b281230d458bd239069d7",
+      "status": "pass",
+      "test_loc": 39008,
+      "production_loc": 57661,
+      "test_to_production": 0.676505783805345
+    },
+    {
+      "repo": "brevia-ai/brevia",
+      "revision": "81ae7d6efabb0b9a62451a9d723e8b6d0387aa6f",
+      "status": "pass",
+      "test_loc": 3449,
+      "production_loc": 4901,
+      "test_to_production": 0.7037339318506427
+    },
+    {
+      "repo": "brightdata/brightdata-agent-showcase",
+      "revision": "87d1b785ee08594528997e80168d9c4a34464e22",
+      "status": "fail",
+      "test_loc": 299,
+      "production_loc": 10402,
+      "test_to_production": 0.02874447221688137
+    },
+    {
+      "repo": "brucechou1983/chainlit_langgraph",
+      "revision": "7f5ab8a23e48505675d5e9836c9e689ad1a64ad8",
+      "status": "fail",
+      "test_loc": 132,
+      "production_loc": 2161,
+      "test_to_production": 0.06108283202221194
+    },
+    {
+      "repo": "bvcyber/Cyber-AutoAgent-ng",
+      "revision": "f501fdbe6b1fb8dc169f5b2ebe514c15a2ce28de",
+      "status": "pass",
+      "test_loc": 16536,
+      "production_loc": 30128,
+      "test_to_production": 0.548858204992034
+    },
+    {
+      "repo": "bytedance/deer-flow",
+      "revision": "e16ef2969b1446162e19af7bdde1446674851e66",
+      "status": "pass",
+      "test_loc": 172386,
+      "production_loc": 115638,
+      "test_to_production": 1.4907383386084159
+    },
+    {
+      "repo": "causalNLP/causal-agent",
+      "revision": "2289e9e3c11376336dec027fd17269a46443a784",
+      "status": "fail",
+      "test_loc": 3417,
+      "production_loc": 16945,
+      "test_to_production": 0.2016524048391856
+    },
+    {
+      "repo": "ccbogel/QualCoder",
+      "revision": "f3c9e3c0a0c181e4d32aa0be2771aab626e71ee7",
+      "status": "fail",
+      "test_loc": 806,
+      "production_loc": 115592,
+      "test_to_production": 0.006972800885874455
+    },
+    {
+      "repo": "cctbx/cctbx_project",
+      "revision": "76fcc6b501133dbc5cde8fc996e4e4221b5e1f0b",
+      "status": "fail",
+      "test_loc": 111704,
+      "production_loc": 1005646,
+      "test_to_production": 0.11107686004816804
+    },
+    {
+      "repo": "cel-ai/celai",
+      "revision": "1435d64da01510fb9f3036d72b48fa5f7c31dfd2",
+      "status": "fail",
+      "test_loc": 2188,
+      "production_loc": 11320,
+      "test_to_production": 0.19328621908127208
+    },
+    {
+      "repo": "chaosblade-io/chaosblade",
+      "revision": "d8c5473ccda329a3841f114f83a43881a2205ab5",
+      "status": "pass",
+      "test_loc": 41433,
+      "production_loc": 56304,
+      "test_to_production": 0.7358802216538789
+    },
+    {
+      "repo": "chatchat-space/Langchain-Chatchat",
+      "revision": "49165d6af4438aa7e8a1f71ce276db55f4405151",
+      "status": "fail",
+      "test_loc": 1532,
+      "production_loc": 20876,
+      "test_to_production": 0.07338570607396053
+    },
+    {
+      "repo": "chattermate/chattermate.chat",
+      "revision": "785d355b7bf82d7add1d6ebb8136c8d6abbcc39c",
+      "status": "pass",
+      "test_loc": 44059,
+      "production_loc": 57894,
+      "test_to_production": 0.7610287767298857
+    },
+    {
+      "repo": "chengzi0103/SoulSpeak",
+      "revision": "e00fe28a88342f27abfee5ec2e2547995b857fe7",
+      "status": "fail",
+      "test_loc": 1051,
+      "production_loc": 5945,
+      "test_to_production": 0.17678721614802356
+    },
+    {
+      "repo": "cisco-ai-defense/ai-defense-python-sdk",
+      "revision": "2c8b4cb573ebf3c46c3b2cf9f1ba97852d047e19",
+      "status": "pass",
+      "test_loc": 28167,
+      "production_loc": 39426,
+      "test_to_production": 0.7144270278496424
+    },
+    {
+      "repo": "cladius/agentic-ai",
+      "revision": "4d111cca5c3e080fe219c539d4d015920da8648c",
+      "status": "fail",
+      "test_loc": 337,
+      "production_loc": 11568,
+      "test_to_production": 0.029132088520055326
+    },
+    {
+      "repo": "cloudera/CAI_STUDIO_AGENT",
+      "revision": "774ff6e5994a303403cba530f9499e9eafc3b8f6",
+      "status": "fail",
+      "test_loc": 4567,
+      "production_loc": 19242,
+      "test_to_production": 0.23734539029206944
+    },
+    {
+      "repo": "cmjatai/cmj",
+      "revision": "61e77215041a4d2b74081698ae23a40199a488d7",
+      "status": "fail",
+      "test_loc": 5808,
+      "production_loc": 120081,
+      "test_to_production": 0.04836735203737477
+    },
+    {
+      "repo": "cmpnd-ai/dspy-cli",
+      "revision": "c3b667ef4254bda77c7cf94a0bc786a0f762c0c0",
+      "status": "pass",
+      "test_loc": 2327,
+      "production_loc": 5989,
+      "test_to_production": 0.3885456670562698
+    },
+    {
+      "repo": "codeligence/dev-agents",
+      "revision": "f0d711529391bc5bbd2fa9502bf51ed71d721444",
+      "status": "pass",
+      "test_loc": 6675,
+      "production_loc": 15878,
+      "test_to_production": 0.42039299659906787
+    },
+    {
+      "repo": "codemie-ai/codemie",
+      "revision": "6e211bcb6566166ade5077bc84036f5dc1c34583",
+      "status": "pass",
+      "test_loc": 221769,
+      "production_loc": 220790,
+      "test_to_production": 1.0044340776303275
+    },
+    {
+      "repo": "cognizant-ai-lab/neuro-san-studio",
+      "revision": "d384e23b2ca12ff9fa67aa7de4fa7fc5e358d119",
+      "status": "pass",
+      "test_loc": 8865,
+      "production_loc": 22739,
+      "test_to_production": 0.3898588328422534
+    },
+    {
+      "repo": "coleam00/ottomator-agents",
+      "revision": "2be20d5737fc49aa0f665a012f3ffde283d26d54",
+      "status": "fail",
+      "test_loc": 6075,
+      "production_loc": 39627,
+      "test_to_production": 0.15330456506927095
+    },
+    {
+      "repo": "congwa/embedease-ai",
+      "revision": "93ae32d9e263f597ae67119e427ab6c6860ab353",
+      "status": "fail",
+      "test_loc": 9257,
+      "production_loc": 37345,
+      "test_to_production": 0.24787789530057572
+    },
+    {
+      "repo": "consciousness-lab/ctm-ai",
+      "revision": "56a0e07af0c18f28cea0652371c0c219ee938685",
+      "status": "fail",
+      "test_loc": 1209,
+      "production_loc": 16454,
+      "test_to_production": 0.07347757384222682
+    },
+    {
+      "repo": "coredipper/operon",
+      "revision": "46afd2085ef7d67cc3e0cc9ef1b612908e3c12cc",
+      "status": "pass",
+      "test_loc": 26887,
+      "production_loc": 76984,
+      "test_to_production": 0.349254390522706
+    },
+    {
+      "repo": "couchbaselabs/agent-catalog",
+      "revision": "bd97dd5123816e9ee817ff1551cf6e8a3abd2df2",
+      "status": "fail",
+      "test_loc": 2531,
+      "production_loc": 10647,
+      "test_to_production": 0.2377195454118531
+    },
+    {
+      "repo": "crestalnetwork/intentkit",
+      "revision": "d4267e99cfbff5d01b1e8914fd43918bb3bcc2dd",
+      "status": "pass",
+      "test_loc": 27250,
+      "production_loc": 79939,
+      "test_to_production": 0.3408849247551258
+    },
+    {
+      "repo": "csml-rpi/Foam-Agent",
+      "revision": "9e3e253e76727036585ca6e88e6fc5a762cb62e0",
+      "status": "fail",
+      "test_loc": 551,
+      "production_loc": 6700,
+      "test_to_production": 0.08223880597014925
+    },
+    {
+      "repo": "cvs-health/langfair",
+      "revision": "afd6dc0b053515e2795e5f0dc2f039bac491e668",
+      "status": "fail",
+      "test_loc": 731,
+      "production_loc": 5626,
+      "test_to_production": 0.1299324564521863
+    },
+    {
+      "repo": "cvs-health/uqlm",
+      "revision": "5ef8ff403b9ee62d9a7ae41a864b0db6b2ec0e37",
+      "status": "pass",
+      "test_loc": 6106,
+      "production_loc": 9131,
+      "test_to_production": 0.6687109845580987
+    },
+    {
+      "repo": "datamllab/ltsm",
+      "revision": "fd875027eab23f130a531828ac8f6c4e808787dd",
+      "status": "fail",
+      "test_loc": 1633,
+      "production_loc": 9138,
+      "test_to_production": 0.17870431166557232
+    },
+    {
+      "repo": "datarobot-community/datarobot-agent-templates",
+      "revision": "9a14808b8e7e7ea1c2fd5cf4ea58d9e48350a977",
+      "status": "pass",
+      "test_loc": 5549,
+      "production_loc": 5446,
+      "test_to_production": 1.0189129636430407
+    },
+    {
+      "repo": "datarobot-oss/datarobot-genai",
+      "revision": "6ab675df7021ec5a37728f4d3f7f3eb596cb8ee7",
+      "status": "pass",
+      "test_loc": 69163,
+      "production_loc": 49324,
+      "test_to_production": 1.402217987186765
+    },
+    {
+      "repo": "datastax/ragstack-ai",
+      "revision": "d8dfb29c8165f0904e628ae94c5b81a159376dbc",
+      "status": "pass",
+      "test_loc": 16020,
+      "production_loc": 7517,
+      "test_to_production": 2.1311693494745243
+    },
+    {
+      "repo": "datawhalechina/vibe-blog",
+      "revision": "6f8005d95c206eb19926664f6b225b64e5a6fe94",
+      "status": "pass",
+      "test_loc": 27877,
+      "production_loc": 34804,
+      "test_to_production": 0.8009711527410642
+    },
+    {
+      "repo": "davidmonterocrespo24/DaveAgent",
+      "revision": "1b22174c45d0832015013f3873cbb67a11254f8a",
+      "status": "fail",
+      "test_loc": 2444,
+      "production_loc": 15416,
+      "test_to_production": 0.15853658536585366
+    },
+    {
+      "repo": "davidmonterocrespo24/DaveLovable",
+      "revision": "caaa94e75af2175d35c55b0214c435e7ab12fb1e",
+      "status": "fail",
+      "test_loc": 1768,
+      "production_loc": 7147,
+      "test_to_production": 0.24737652161746188
+    },
+    {
+      "repo": "daxa-ai/pebblo",
+      "revision": "0ecabf60c19de7cb4cefe66ee10940575860d193",
+      "status": "pass",
+      "test_loc": 2890,
+      "production_loc": 10776,
+      "test_to_production": 0.26818856718634
+    },
+    {
+      "repo": "dbt-labs/dbt-mcp",
+      "revision": "52095631b8075a3fdf8322b085df7f2a1300064d",
+      "status": "pass",
+      "test_loc": 16072,
+      "production_loc": 13670,
+      "test_to_production": 1.1757132406730066
+    },
+    {
+      "repo": "deepset-ai/hayhooks",
+      "revision": "6ea52a1eb92de47a34a6ffd8b8e9b79c6c4902fd",
+      "status": "pass",
+      "test_loc": 9285,
+      "production_loc": 9925,
+      "test_to_production": 0.9355163727959698
+    },
+    {
+      "repo": "deepset-ai/haystack-core-integrations",
+      "revision": "41e4e172fe450b6d53532d7f12cb4e6c33325e7d",
+      "status": "pass",
+      "test_loc": 108161,
+      "production_loc": 88266,
+      "test_to_production": 1.2253982280832936
+    },
+    {
+      "repo": "depalmar/ai_for_the_win",
+      "revision": "1edcf3b088d698d33fcb1a2d6b5114bd041ed282",
+      "status": "pass",
+      "test_loc": 19510,
+      "production_loc": 43565,
+      "test_to_production": 0.4478365660507288
+    },
+    {
+      "repo": "diaomin66/astrbot_plugin_omnidraw",
+      "revision": "3f054b22bf51984e31f2ad06251e8b5592741545",
+      "status": "pass",
+      "test_loc": 1895,
+      "production_loc": 5380,
+      "test_to_production": 0.35223048327137546
+    },
+    {
+      "repo": "digitalocean/gradient-adk",
+      "revision": "79336b759735ca103888cb223ec459876f103707",
+      "status": "pass",
+      "test_loc": 10253,
+      "production_loc": 10027,
+      "test_to_production": 1.022539144310362
+    },
+    {
+      "repo": "django-haystack/django-haystack",
+      "revision": "7240b309e4601fb9c0c1df350a48c494ac2c84b3",
+      "status": "pass",
+      "test_loc": 13323,
+      "production_loc": 9181,
+      "test_to_production": 1.4511491122971354
+    },
+    {
+      "repo": "docling-project/docling-mcp",
+      "revision": "7276df8894efe7f2bd08750f58e6a843e2ebaa4e",
+      "status": "fail",
+      "test_loc": 1020,
+      "production_loc": 4287,
+      "test_to_production": 0.23792862141357593
+    },
+    {
+      "repo": "dog-qiuqiu/invincat",
+      "revision": "8a026ea3579aaff800c1be989ffc79c09cba79e4",
+      "status": "pass",
+      "test_loc": 48328,
+      "production_loc": 62377,
+      "test_to_production": 0.774772752777466
+    },
+    {
+      "repo": "double16/Cyber-AutoAgent-ng",
+      "revision": "0b2c34d7d482c09c5966df45e5b13435921fec77",
+      "status": "pass",
+      "test_loc": 39572,
+      "production_loc": 48197,
+      "test_to_production": 0.8210469531298629
+    },
+    {
+      "repo": "drussell23/JARVIS",
+      "revision": "9a0957bd8506c567e5c202a606cbebb9f594a00d",
+      "status": "pass",
+      "test_loc": 903934,
+      "production_loc": 1961838,
+      "test_to_production": 0.46075873746965856
+    },
+    {
+      "repo": "dshivendra/crewai_mcp_adapter",
+      "revision": "4ced903b40fc0ff938509ae9407d2014a8884b83",
+      "status": "pass",
+      "test_loc": 279,
+      "production_loc": 883,
+      "test_to_production": 0.3159682899207248
+    },
+    {
+      "repo": "dunetrace/dunetrace",
+      "revision": "1f3343cf8c7412292e5f3123981f3e90064e14d5",
+      "status": "pass",
+      "test_loc": 40349,
+      "production_loc": 47819,
+      "test_to_production": 0.8437859428260733
+    },
+    {
+      "repo": "dustland/vibex-py",
+      "revision": "7ba0036128681974d3810f6c5c22d54e23bf8e38",
+      "status": "pass",
+      "test_loc": 9161,
+      "production_loc": 21321,
+      "test_to_production": 0.42967027812954367
+    },
+    {
+      "repo": "ebiose-ai/ebiose",
+      "revision": "3b8ec8fbd32c702c4441550490ac5d81b05f31ae",
+      "status": "fail",
+      "test_loc": 331,
+      "production_loc": 5301,
+      "test_to_production": 0.062441048858705904
+    },
+    {
+      "repo": "eidolon-ai/eidolon",
+      "revision": "9c32262ddddeb5e21cd3b48ec2004109fc0fac94",
+      "status": "fail",
+      "test_loc": 4198,
+      "production_loc": 16875,
+      "test_to_production": 0.24877037037037036
+    },
+    {
+      "repo": "eka-care/eka-mcp-sdk",
+      "revision": "1ffbda567fe86a557bd5fbe0adcab94b0e46cc42",
+      "status": "fail",
+      "test_loc": 1673,
+      "production_loc": 8963,
+      "test_to_production": 0.18665625348655585
+    },
+    {
+      "repo": "emanueleielo/ciana-parrot",
+      "revision": "d289c767a51b35cba43b003bd12ac2f1aa5b7471",
+      "status": "pass",
+      "test_loc": 6091,
+      "production_loc": 4373,
+      "test_to_production": 1.392865309855934
+    },
+    {
+      "repo": "endomorphosis/ipfs_kit_py",
+      "revision": "80bbdc3443e560b9bf40339c864a32689ccad8ef",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "archive/applied_patches/fix_mcp_server_combined.py: unindent does not match any outer indentation level (<string>, line 442)"
+    },
+    {
+      "repo": "enoch3712/ExtractThinker",
+      "revision": "66920c9af1b74bd20731ed7ac1cbe4794a0da21b",
+      "status": "pass",
+      "test_loc": 4291,
+      "production_loc": 9882,
+      "test_to_production": 0.43422384132766645
+    },
+    {
+      "repo": "epam/statgpt-backend",
+      "revision": "d27a6971af5361d869c1dd5f65a677d95dbc3fe9",
+      "status": "pass",
+      "test_loc": 11858,
+      "production_loc": 47235,
+      "test_to_production": 0.2510426590451995
+    },
+    {
+      "repo": "ericjiang18/Agent-Q-Mix",
+      "revision": "c1154769f9ab27707a35d331f3727c52a5c05ec8",
+      "status": "pass",
+      "test_loc": 182879,
+      "production_loc": 224085,
+      "test_to_production": 0.8161144208670816
+    },
+    {
+      "repo": "escottrose01/ace-llm",
+      "revision": "e88f6dc16e5404131fbefe5684c7f05f856edbdd",
+      "status": "fail",
+      "test_loc": 1298,
+      "production_loc": 6810,
+      "test_to_production": 0.19060205580029368
+    },
+    {
+      "repo": "eval-protocol/python-sdk",
+      "revision": "1a619c9071a982320d69ca1b97d6e0190f7edcf4",
+      "status": "pass",
+      "test_loc": 47098,
+      "production_loc": 65859,
+      "test_to_production": 0.7151338465509649
+    },
+    {
+      "repo": "evalops/cognitive-dissonance-dspy",
+      "revision": "187d6a2660848a9907e442cbd6cc5ee54d60980e",
+      "status": "pass",
+      "test_loc": 4554,
+      "production_loc": 14235,
+      "test_to_production": 0.31991570073761855
+    },
+    {
+      "repo": "exynos967/astrbot_plugin_memorix",
+      "revision": "61b9a292b022444da37aaf6756c4a6e16499ec8a",
+      "status": "fail",
+      "test_loc": 3406,
+      "production_loc": 48870,
+      "test_to_production": 0.069695109474115
+    },
+    {
+      "repo": "ezyang/codemcp",
+      "revision": "1ebdb61755c33a420332e6ff73f9fd1c1254d721",
+      "status": "pass",
+      "test_loc": 4596,
+      "production_loc": 5467,
+      "test_to_production": 0.8406804463142491
+    },
+    {
+      "repo": "facebookresearch/prompt-siren",
+      "revision": "1b95dca96cceb4c8dbe238245d5e7210b2c1e74d",
+      "status": "pass",
+      "test_loc": 17636,
+      "production_loc": 16279,
+      "test_to_production": 1.083358928681123
+    },
+    {
+      "repo": "fathom-lab/styxx",
+      "revision": "cbd28649108235613e980fcfee30f2de4c95d6f9",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "benchmarks/cogvm_demo/demo_cross_vendor_transplant.py: (\"f-string: expecting '}'\", (136, 76))"
+    },
+    {
+      "repo": "femto/minion-agent",
+      "revision": "58418852ffb35e49c14214fc1ae2ca252433d4a6",
+      "status": "fail",
+      "test_loc": 423,
+      "production_loc": 11252,
+      "test_to_production": 0.037593316743690014
+    },
+    {
+      "repo": "fetchai/innovation-lab-examples",
+      "revision": "699eb17406700ad9eaae58c9d68c36de0f0bc2b8",
+      "status": "fail",
+      "test_loc": 61446,
+      "production_loc": 479961,
+      "test_to_production": 0.1280229018607762
+    },
+    {
+      "repo": "fetchai/uAgent-Examples",
+      "revision": "7f6623abb2442c1c10627b371a400d25a1e0a692",
+      "status": "fail",
+      "test_loc": 11,
+      "production_loc": 28138,
+      "test_to_production": 0.00039093041438623924
+    },
+    {
+      "repo": "forge-sdlc/forge",
+      "revision": "6cedf5166433d771b3bf6ec5c179322c9063f47c",
+      "status": "pass",
+      "test_loc": 42062,
+      "production_loc": 27245,
+      "test_to_production": 1.5438429069554047
+    },
+    {
+      "repo": "future-agi/traceAI",
+      "revision": "bdfc41bef20182294d8fe7746d88ed9b736560bc",
+      "status": "pass",
+      "test_loc": 34883,
+      "production_loc": 55641,
+      "test_to_production": 0.6269297819952913
+    },
+    {
+      "repo": "ganeshnikhil/J.A.R.V.I.S.2.0",
+      "revision": "fec1d59e3f7fbf59b2bffdaa4a82e1b399a702b9",
+      "status": "fail",
+      "test_loc": 25,
+      "production_loc": 3399,
+      "test_to_production": 0.0073551044424830835
+    },
+    {
+      "repo": "gaoweijun5/arxiv-tracker-agent",
+      "revision": "dd716cc41d8361ffb3b6feb3d1927126e798a301",
+      "status": "fail",
+      "test_loc": 417,
+      "production_loc": 6736,
+      "test_to_production": 0.061906175771971494
+    },
+    {
+      "repo": "generative-computing/mellea",
+      "revision": "949d74e4006042d246d9390f003c10a8ed0b4106",
+      "status": "pass",
+      "test_loc": 54000,
+      "production_loc": 60249,
+      "test_to_production": 0.8962804361898122
+    },
+    {
+      "repo": "getsentry/sentry-python",
+      "revision": "064542dd2cbdbe0b11f1cda7f47d7d2920b0c38b",
+      "status": "pass",
+      "test_loc": 120766,
+      "production_loc": 47280,
+      "test_to_production": 2.5542724196277495
+    },
+    {
+      "repo": "getzep/zep",
+      "revision": "1c58192266ef648cc2db7fe2cbf684cc02a366f9",
+      "status": "pass",
+      "test_loc": 18376,
+      "production_loc": 33626,
+      "test_to_production": 0.546481889014453
+    },
+    {
+      "repo": "ggozad/haiku.rag",
+      "revision": "432c81149cc632887e8e98d0b9fac8edf1784035",
+      "status": "pass",
+      "test_loc": 32057,
+      "production_loc": 23030,
+      "test_to_production": 1.3919669995657837
+    },
+    {
+      "repo": "ggozad/oterm",
+      "revision": "6c097b3db1dca4b100d4e97f5e67708757942d61",
+      "status": "pass",
+      "test_loc": 6943,
+      "production_loc": 3734,
+      "test_to_production": 1.8594001071237278
+    },
+    {
+      "repo": "ginlix-ai/LangAlpha",
+      "revision": "4f56db642bb33720a0539ae1f0396986de892ce9",
+      "status": "pass",
+      "test_loc": 120330,
+      "production_loc": 142793,
+      "test_to_production": 0.8426883670768175
+    },
+    {
+      "repo": "gizmax/Sandcastle",
+      "revision": "0366063791fef4affc57ab9f6d460cba4f38bbd9",
+      "status": "pass",
+      "test_loc": 160144,
+      "production_loc": 63177,
+      "test_to_production": 2.5348465422543014
+    },
+    {
+      "repo": "googleapis/python-aiplatform",
+      "revision": "a8536aa08eb300ac2d146110e926406cf45abaa6",
+      "status": "pass",
+      "test_loc": 867637,
+      "production_loc": 1904653,
+      "test_to_production": 0.455535470240511
+    },
+    {
+      "repo": "goruck/home-generative-agent",
+      "revision": "f9a144c3d40989ea66100819b34b99879844f475",
+      "status": "pass",
+      "test_loc": 42364,
+      "production_loc": 33325,
+      "test_to_production": 1.271237809452363
+    },
+    {
+      "repo": "gravel-01/proview-desktop",
+      "revision": "9ab9184a9c45e4998a342e7a08ddc2867dd7bf90",
+      "status": "pass",
+      "test_loc": 5498,
+      "production_loc": 21906,
+      "test_to_production": 0.2509814662649502
+    },
+    {
+      "repo": "grll/mcpadapt",
+      "revision": "538cd85628b555ef4ad9392b7270b52274f444d4",
+      "status": "pass",
+      "test_loc": 1502,
+      "production_loc": 1430,
+      "test_to_production": 1.0503496503496503
+    },
+    {
+      "repo": "growgraph/ontocast",
+      "revision": "e44005d1ad8db8a600cf966f269bc204f925b896",
+      "status": "pass",
+      "test_loc": 23248,
+      "production_loc": 42444,
+      "test_to_production": 0.5477334841202526
+    },
+    {
+      "repo": "grupa-ai/agent-mcp",
+      "revision": "958fe96209debc2a02ca9d395761856c808251f4",
+      "status": "fail",
+      "test_loc": 3488,
+      "production_loc": 15292,
+      "test_to_production": 0.2280931205859273
+    },
+    {
+      "repo": "gstranded/RAGLEX",
+      "revision": "864a2e80f0de305df6fd6ef29e7c9cd162c6c822",
+      "status": "pass",
+      "test_loc": 2586,
+      "production_loc": 9009,
+      "test_to_production": 0.28704628704628704
+    },
+    {
+      "repo": "gtesei/agentic_design_patterns",
+      "revision": "03f3ffb4c2d23b9d81a92eeb83ac03b9887a3c46",
+      "status": "fail",
+      "test_loc": 75,
+      "production_loc": 15190,
+      "test_to_production": 0.004937458854509546
+    },
+    {
+      "repo": "gusye1234/nano-graphrag",
+      "revision": "acb35c065614eb5a2f5f1be9a56b235f5a2e0a7a",
+      "status": "pass",
+      "test_loc": 1501,
+      "production_loc": 5280,
+      "test_to_production": 0.28428030303030305
+    },
+    {
+      "repo": "hal9ai/hal9",
+      "revision": "0719b209b98464e38035b303a0379e584c0e8952",
+      "status": "fail",
+      "test_loc": 96,
+      "production_loc": 3248,
+      "test_to_production": 0.029556650246305417
+    },
+    {
+      "repo": "haohervchb/GooseLLM",
+      "revision": "18cd84f7e1cc79030fb6128d6b262f16310d00a5",
+      "status": "pass",
+      "test_loc": 176841,
+      "production_loc": 528648,
+      "test_to_production": 0.33451559449766194
+    },
+    {
+      "repo": "hashgraph/hedera-agent-kit-py",
+      "revision": "a754f8d05d109a1249f6724a54fae177d309b337",
+      "status": "pass",
+      "test_loc": 28445,
+      "production_loc": 13506,
+      "test_to_production": 2.1061009921516365
+    },
+    {
+      "repo": "hepai-lab/hepai",
+      "revision": "2cd79ca84e5eafaf2f99bca13d392c0caf00ae91",
+      "status": "fail",
+      "test_loc": 1326,
+      "production_loc": 68628,
+      "test_to_production": 0.01932155971323658
+    },
+    {
+      "repo": "hidai25/eval-view",
+      "revision": "afbc7f6c715d7cd1ab1ea71aefd5e26a9bbcd767",
+      "status": "pass",
+      "test_loc": 31712,
+      "production_loc": 65408,
+      "test_to_production": 0.4848336594911937
+    },
+    {
+      "repo": "hinthornw/trustcall",
+      "revision": "8c7312b591542cf9349ce00d2811e890ea6eef91",
+      "status": "pass",
+      "test_loc": 1188,
+      "production_loc": 1737,
+      "test_to_production": 0.6839378238341969
+    },
+    {
+      "repo": "hnuGraph/LLM4DBdesign",
+      "revision": "5eda099db3d9b768e5b532b5abc9f8fe117be85f",
+      "status": "fail",
+      "test_loc": 127,
+      "production_loc": 5558,
+      "test_to_production": 0.02284994602374955
+    },
+    {
+      "repo": "hongbo-miao/hongbomiao.com",
+      "revision": "3d8ef7bfb36d859af741b4854c29fee178cf07d2",
+      "status": "fail",
+      "test_loc": 1213,
+      "production_loc": 22337,
+      "test_to_production": 0.05430451716882303
+    },
+    {
+      "repo": "hpcaitech/ColossalAI",
+      "revision": "4f9953be335ef371b3848719ddafe596c01ecd37",
+      "status": "fail",
+      "test_loc": 38019,
+      "production_loc": 191850,
+      "test_to_production": 0.1981704456606724
+    },
+    {
+      "repo": "hsliuping/TradingAgents-CN",
+      "revision": "74783e8817d6cf6de29867880631cc555153f36b",
+      "status": "pass",
+      "test_loc": 53833,
+      "production_loc": 126893,
+      "test_to_production": 0.4242393197418297
+    },
+    {
+      "repo": "huggingface/optimum-habana",
+      "revision": "c63a3e54b0e279c9afec2545a4245dd20514c1ef",
+      "status": "pass",
+      "test_loc": 36661,
+      "production_loc": 109493,
+      "test_to_production": 0.3348250573095997
+    },
+    {
+      "repo": "huggingface/screensuite",
+      "revision": "aa10fe33edcbaf09a674828ae0a4d8458896ffa1",
+      "status": "fail",
+      "test_loc": 1612,
+      "production_loc": 8820,
+      "test_to_production": 0.18276643990929706
+    },
+    {
+      "repo": "huka81/decision-intelligence-runtime",
+      "revision": "33a20a589f045301b9bb59df294ebd3325d94cf5",
+      "status": "fail",
+      "test_loc": 1050,
+      "production_loc": 30941,
+      "test_to_production": 0.03393555476552148
+    },
+    {
+      "repo": "huygiatrng/AlpacaTradingAgent",
+      "revision": "8d9d770da9ecc108d70fd8a97caae032c53caad0",
+      "status": "fail",
+      "test_loc": 4362,
+      "production_loc": 28443,
+      "test_to_production": 0.15335935027950637
+    },
+    {
+      "repo": "hybroai/a2a-adapter",
+      "revision": "66a798db3524ccebc7e42a78d0b438ef94505bd2",
+      "status": "pass",
+      "test_loc": 8540,
+      "production_loc": 8506,
+      "test_to_production": 1.0039971784622619
+    },
+    {
+      "repo": "i-am-bee/agentstack",
+      "revision": "79c786049d39684841d77fef9abfd8457a58b0bf",
+      "status": "pass",
+      "test_loc": 8673,
+      "production_loc": 31515,
+      "test_to_production": 0.2752022846263684
+    },
+    {
+      "repo": "iAmGiG/AutoTrader-AgentEdge",
+      "revision": "257b7223ffb6d04e2f17460ef17bbac7cdf9a9d6",
+      "status": "fail",
+      "test_loc": 6826,
+      "production_loc": 55859,
+      "test_to_production": 0.12220054064698616
+    },
+    {
+      "repo": "ibm-granite-community/granite-playground-agents",
+      "revision": "d9d930482e6f0b69c4897d714748399963b5037f",
+      "status": "fail",
+      "test_loc": 852,
+      "production_loc": 4805,
+      "test_to_production": 0.177315296566077
+    },
+    {
+      "repo": "iii-org/akasha",
+      "revision": "4cf35a845e0e43a058b8cc49c12c3a3e3948d304",
+      "status": "fail",
+      "test_loc": 3488,
+      "production_loc": 14988,
+      "test_to_production": 0.2327195089404857
+    },
+    {
+      "repo": "ikamensh/kodo",
+      "revision": "51aebbfe5a309715543259edbe207ae151cc33ad",
+      "status": "pass",
+      "test_loc": 32188,
+      "production_loc": 24941,
+      "test_to_production": 1.2905657351349185
+    },
+    {
+      "repo": "ilanbenb/wa_llm",
+      "revision": "eaaecd16ee4c16c452cc96e712cf7fa60807a173",
+      "status": "pass",
+      "test_loc": 1041,
+      "production_loc": 3262,
+      "test_to_production": 0.31912936848559165
+    },
+    {
+      "repo": "inclusionAI/AWorld",
+      "revision": "3f2ff921005f65aab2d03ecb39e33cba39e73d0c",
+      "status": "pass",
+      "test_loc": 126738,
+      "production_loc": 304662,
+      "test_to_production": 0.4159954310022254
+    },
+    {
+      "repo": "indexedlabs/pydantic-ai-gepa",
+      "revision": "30370522b214943a561b7ae07e8a3a32d4db87c9",
+      "status": "pass",
+      "test_loc": 16144,
+      "production_loc": 25862,
+      "test_to_production": 0.6242363312968835
+    },
+    {
+      "repo": "ironcladgeek/FalconSignals",
+      "revision": "695d6ee90e5d520ace6093dc2e0a8c48cabdb3d3",
+      "status": "pass",
+      "test_loc": 12183,
+      "production_loc": 26647,
+      "test_to_production": 0.45719968476751605
+    },
+    {
+      "repo": "it-at-m/zammad-ai",
+      "revision": "1a29779134fdd74ad8ed03318da242f0afcd7d27",
+      "status": "pass",
+      "test_loc": 2776,
+      "production_loc": 9855,
+      "test_to_production": 0.2816844241501776
+    },
+    {
+      "repo": "itbench-hub/ITBench-CISO-CAA-Agent",
+      "revision": "0eab654d1768524fd0f4b13b6d62f29be9139c88",
+      "status": "fail",
+      "test_loc": 70,
+      "production_loc": 1618,
+      "test_to_production": 0.04326328800988875
+    },
+    {
+      "repo": "jagmarques/asqav-sdk",
+      "revision": "4f4b558c61c2f10bfe987bca505609f008cd248c",
+      "status": "pass",
+      "test_loc": 18115,
+      "production_loc": 17751,
+      "test_to_production": 1.020505886992282
+    },
+    {
+      "repo": "jaschadub/VectorSmuggle",
+      "revision": "8dc55320af042d1574e0247fbf981dcfe49b5456",
+      "status": "fail",
+      "test_loc": 3063,
+      "production_loc": 16720,
+      "test_to_production": 0.18319377990430621
+    },
+    {
+      "repo": "jataware/archytas",
+      "revision": "dcc23eabe44df09c0dda61ac3dc0c89c88e09df1",
+      "status": "pass",
+      "test_loc": 4318,
+      "production_loc": 5752,
+      "test_to_production": 0.7506954102920723
+    },
+    {
+      "repo": "jiangxxxue/KOCO-bench",
+      "revision": "786c801ee9938ba7e0bebac04219622f7a4b9739",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "KOCO-bench-en/domain_code_generation/scripts/agent/dataset/dataset_remove_implementation_remove_test_ch/open-r1/test_examples/VLM-R1/code/src/open-r1-multimodal/src/open_r1/grpo_jsonl.py: unindent does not match any outer indentation level (<string>, line 465)"
+    },
+    {
+      "repo": "jleechanorg/claude-commands",
+      "revision": "7219a94a9069b0abaf19092e50f9d510133167ce",
+      "status": "pass",
+      "test_loc": 34445,
+      "production_loc": 81712,
+      "test_to_production": 0.42154151165067555
+    },
+    {
+      "repo": "jmanhype/claude-code-plugin-marketplace",
+      "revision": "61bbc01787c4555d55bc888b412477e4e448a995",
+      "status": "fail",
+      "test_loc": 2351,
+      "production_loc": 11383,
+      "test_to_production": 0.20653606254941578
+    },
+    {
+      "repo": "johnson7788/MultiUserClaw",
+      "revision": "2f88dfa7515db90858d4da36e2b093bb5b8a762f",
+      "status": "pass",
+      "test_loc": 490744,
+      "production_loc": 472516,
+      "test_to_production": 1.0385764714845636
+    },
+    {
+      "repo": "joinly-ai/joinly",
+      "revision": "372ea77bddf768b3370bdb51c957fc318e0c6db1",
+      "status": "fail",
+      "test_loc": 625,
+      "production_loc": 8880,
+      "test_to_production": 0.07038288288288289
+    },
+    {
+      "repo": "julienlucas/agentic-rag-multiagent",
+      "revision": "c35208f812b66e2a59429f5d763ea5566d7c16a2",
+      "status": "fail",
+      "test_loc": 58,
+      "production_loc": 2431,
+      "test_to_production": 0.02385849444672974
+    },
+    {
+      "repo": "jupyter-naas/abi",
+      "revision": "26c60958a5558ba5ee3a1e1862d09c17bc5b2185",
+      "status": "fail",
+      "test_loc": 31374,
+      "production_loc": 161012,
+      "test_to_production": 0.19485504186023403
+    },
+    {
+      "repo": "jxxghp/MoviePilot",
+      "revision": "f80562915d5681527dd8ab3853ea54918b036af1",
+      "status": "pass",
+      "test_loc": 87010,
+      "production_loc": 202885,
+      "test_to_production": 0.42886364196465976
+    },
+    {
+      "repo": "kafein-technology/KAI-Flow",
+      "revision": "93174b3407d785945144f541eedc4ff807c8c056",
+      "status": "fail",
+      "test_loc": 97,
+      "production_loc": 47203,
+      "test_to_production": 0.0020549541342711267
+    },
+    {
+      "repo": "kaikai52125/NeoTutor",
+      "revision": "ab3e8a41f015464faa441081caf4d1502d78b47a",
+      "status": "fail",
+      "test_loc": 992,
+      "production_loc": 35670,
+      "test_to_production": 0.02781048500140174
+    },
+    {
+      "repo": "kawayiYokami/astrbot_plugin_angel_heart",
+      "revision": "8ee877717a975d4bcee66dd027024d0edfe972ac",
+      "status": "pass",
+      "test_loc": 6032,
+      "production_loc": 9105,
+      "test_to_production": 0.6624931356397584
+    },
+    {
+      "repo": "kawayiYokami/astrbot_plugin_angel_memory",
+      "revision": "1c32479b8da857336724361ff684d9899b0aa18d",
+      "status": "fail",
+      "test_loc": 2419,
+      "production_loc": 19383,
+      "test_to_production": 0.12480008254656141
+    },
+    {
+      "repo": "kayba-ai/agentic-context-engine",
+      "revision": "96f7c9cfea1d7cae74994c391ad7791e6cbf7f6a",
+      "status": "pass",
+      "test_loc": 8604,
+      "production_loc": 15505,
+      "test_to_production": 0.5549177684617865
+    },
+    {
+      "repo": "kd-research/Techies",
+      "revision": "f34faf1db9604273a2d15cd1db64cb00f98a7700",
+      "status": "pass",
+      "test_loc": 556,
+      "production_loc": 2160,
+      "test_to_production": 0.2574074074074074
+    },
+    {
+      "repo": "kenhuangus/ZeroTrustAgent",
+      "revision": "e2b8b64dc57af05c6bb3498d59035bc91840df8a",
+      "status": "pass",
+      "test_loc": 4660,
+      "production_loc": 10335,
+      "test_to_production": 0.4508950169327528
+    },
+    {
+      "repo": "kfq20/AEGIS",
+      "revision": "c685aa0be6272a711de89f7e516355c9bd515d2a",
+      "status": "fail",
+      "test_loc": 7327,
+      "production_loc": 78276,
+      "test_to_production": 0.09360468087280903
+    },
+    {
+      "repo": "kjgpta/tracesage",
+      "revision": "7dce768ec0f692188cbb1fa97cf6bb0925c9121f",
+      "status": "pass",
+      "test_loc": 4079,
+      "production_loc": 12543,
+      "test_to_production": 0.32520130750219245
+    },
+    {
+      "repo": "kmavrodis/noRAG-multiagent-doc-qna",
+      "revision": "e26d0eb3c314c9b9ae48c65fc28a368316fce26b",
+      "status": "pass",
+      "test_loc": 3299,
+      "production_loc": 3666,
+      "test_to_production": 0.8998908892525914
+    },
+    {
+      "repo": "kreneskyp/ix",
+      "revision": "d5868fc1d56d5616306e15b1a10a06256cc6e4d2",
+      "status": "pass",
+      "test_loc": 18872,
+      "production_loc": 17020,
+      "test_to_production": 1.108813160987074
+    },
+    {
+      "repo": "kvyb/opentulpa",
+      "revision": "1e1da22f69370ac8cb837614958047a0730d42ef",
+      "status": "pass",
+      "test_loc": 37292,
+      "production_loc": 72713,
+      "test_to_production": 0.5128656498837897
+    },
+    {
+      "repo": "kyaukyuai/gpt-all-star",
+      "revision": "cc9336f763bfc4d1fc2f4d5c75e640f22d7d9ebc",
+      "status": "fail",
+      "test_loc": 111,
+      "production_loc": 3429,
+      "test_to_production": 0.03237095363079615
+    },
+    {
+      "repo": "langasync/langasync",
+      "revision": "0edf49600f3e3453194624c6cbaac98048382b1e",
+      "status": "pass",
+      "test_loc": 8054,
+      "production_loc": 3170,
+      "test_to_production": 2.540694006309148
+    },
+    {
+      "repo": "langchain-ai/open-swe",
+      "revision": "92d3cd53638027671e83fc98f9c4f10bd68fc112",
+      "status": "pass",
+      "test_loc": 30110,
+      "production_loc": 38704,
+      "test_to_production": 0.777955766845804
+    },
+    {
+      "repo": "lastmile-ai/mcp-agent",
+      "revision": "f62d849350816588b1c6294e7914bbe4d8b84072",
+      "status": "pass",
+      "test_loc": 32841,
+      "production_loc": 72859,
+      "test_to_production": 0.450747333891489
+    },
+    {
+      "repo": "learntocloud/learn-to-cloud-app",
+      "revision": "ab2496a13a6d9b4bac16eac3a87b3840b9a0c17d",
+      "status": "pass",
+      "test_loc": 14230,
+      "production_loc": 20304,
+      "test_to_production": 0.7008471237194641
+    },
+    {
+      "repo": "linora-u/AgentLoom",
+      "revision": "ca27966dfab4f4e2889b4cb03472376a06566185",
+      "status": "pass",
+      "test_loc": 61816,
+      "production_loc": 73533,
+      "test_to_production": 0.8406565759590932
+    },
+    {
+      "repo": "lksnext-ai-lab/ai-core-tools",
+      "revision": "748fc8e50b4c21049c8746d9dcb0cd4620a384f4",
+      "status": "pass",
+      "test_loc": 34962,
+      "production_loc": 56457,
+      "test_to_production": 0.619267761305064
+    },
+    {
+      "repo": "llm-agent-x/llm-agent-x",
+      "revision": "2a63a77ffbe32ec840ab18685024555095d57842",
+      "status": "fail",
+      "test_loc": 172,
+      "production_loc": 8602,
+      "test_to_production": 0.019995349918623576
+    },
+    {
+      "repo": "llm-workflow-engine/llm-workflow-engine",
+      "revision": "957182923b17b7a1d30562f5d47ca922d1c0ae27",
+      "status": "pass",
+      "test_loc": 4542,
+      "production_loc": 9951,
+      "test_to_production": 0.4564365390413024
+    },
+    {
+      "repo": "lossless-group/investment-memo-orchestrator",
+      "revision": "e35d919f1210331daeac33b049e0942499109bb5",
+      "status": "fail",
+      "test_loc": 2897,
+      "production_loc": 38786,
+      "test_to_production": 0.07469189913886454
+    },
+    {
+      "repo": "ltjed/multiagent-coaching",
+      "revision": "963bfd1d2dd3ec4234f3d0cf9bdf1621a400129d",
+      "status": "fail",
+      "test_loc": 918,
+      "production_loc": 25725,
+      "test_to_production": 0.03568513119533528
+    },
+    {
+      "repo": "lucebert/langchain-doc-graph",
+      "revision": "0b9871524f7a180e34d5c84e8b2e9f3a5e9015f3",
+      "status": "fail",
+      "test_loc": 66,
+      "production_loc": 1158,
+      "test_to_production": 0.05699481865284974
+    },
+    {
+      "repo": "lvgalvao/data-engineering-roadmap",
+      "revision": "a8a8c5277c681b27cd6cfd59abca674388ee8ddc",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "05-engenharia-de-dados-e-ia/09-streamlit-dashboard-realtime/parte-01/exemplo_erros_ruff/erros_ruff.py: inconsistent use of tabs and spaces in indentation (<string>, line 46)"
+    },
+    {
+      "repo": "lxfight-s-Astrbot-Plugins/astrbot_plugin_livingmemory",
+      "revision": "970581eb997420d37ad42f02331602073a36dee0",
+      "status": "pass",
+      "test_loc": 15557,
+      "production_loc": 21811,
+      "test_to_production": 0.7132639493833387
+    },
+    {
+      "repo": "lxfight/astrbot_plugin_mnemosyne",
+      "revision": "319a7e8e481c6271c8a8b31470a14ca4c8480556",
+      "status": "fail",
+      "test_loc": 1363,
+      "production_loc": 10492,
+      "test_to_production": 0.12990850171559284
+    },
+    {
+      "repo": "malue-ai/dazee-small",
+      "revision": "7aa03f577fc5a4f0017b7d516d16903ea7934ff2",
+      "status": "fail",
+      "test_loc": 2358,
+      "production_loc": 114968,
+      "test_to_production": 0.020510054971818244
+    },
+    {
+      "repo": "mann1x/claude-hooks",
+      "revision": "438eef064718f6e4c25154beff6ccae711612359",
+      "status": "pass",
+      "test_loc": 62928,
+      "production_loc": 86028,
+      "test_to_production": 0.7314827730506347
+    },
+    {
+      "repo": "manthanguptaa/water",
+      "revision": "454a86b79980877ed77d38ad1a150246a9bf1cf2",
+      "status": "pass",
+      "test_loc": 12148,
+      "production_loc": 26424,
+      "test_to_production": 0.45973357553739025
+    },
+    {
+      "repo": "marcelo-earth/generative-manim",
+      "revision": "2e7dd448394ff2d6ff8caad120f4dbc80185cba0",
+      "status": "fail",
+      "test_loc": 1673,
+      "production_loc": 7820,
+      "test_to_production": 0.21393861892583121
+    },
+    {
+      "repo": "marcgs/lob-agent-evaluation",
+      "revision": "9b4d47718bfe1778664a12b0f8fab7f2199583b4",
+      "status": "pass",
+      "test_loc": 1207,
+      "production_loc": 1983,
+      "test_to_production": 0.6086737266767523
+    },
+    {
+      "repo": "marieai/marie-ai",
+      "revision": "a2fb5a8b29d3c7c7d2f5daad5e7086442cd2e1d1",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "marie/models/textfusenet/detectron2/evaluation/lvis_evaluation.py: ('unexpected EOF in multi-line statement', (360, 0))"
+    },
+    {
+      "repo": "martinapugliese/askademic",
+      "revision": "ab6eb1221d13dd97ec52ec63d9376da1de47a728",
+      "status": "fail",
+      "test_loc": 444,
+      "production_loc": 2513,
+      "test_to_production": 0.17668125746120175
+    },
+    {
+      "repo": "maseval/MASEval",
+      "revision": "b58f6f9ae27f7d0951aa33b3024f28dcf210a6ff",
+      "status": "pass",
+      "test_loc": 36539,
+      "production_loc": 33369,
+      "test_to_production": 1.094998351763613
+    },
+    {
+      "repo": "matthewhand/open-swarm",
+      "revision": "99083f75b7ae5a7595b69f70409caef40cbcee15",
+      "status": "pass",
+      "test_loc": 21072,
+      "production_loc": 33161,
+      "test_to_production": 0.6354452519525949
+    },
+    {
+      "repo": "mattv8/ragtime",
+      "revision": "24dfc53fc1b51fd38bd95e1fa0aa19b5f025e89b",
+      "status": "pass",
+      "test_loc": 50779,
+      "production_loc": 143509,
+      "test_to_production": 0.35383843522009073
+    },
+    {
+      "repo": "mcasalaina/QuestionnaireAgent_v3",
+      "revision": "0ab37a7a708626e5d05c1d0c069bb0398e0ddc36",
+      "status": "pass",
+      "test_loc": 5912,
+      "production_loc": 8036,
+      "test_to_production": 0.7356893977103036
+    },
+    {
+      "repo": "mceck/shy-sh",
+      "revision": "340e47a730dbe22839f20e51395dd85ff3ac2743",
+      "status": "fail",
+      "test_loc": 489,
+      "production_loc": 2181,
+      "test_to_production": 0.22420907840440166
+    },
+    {
+      "repo": "mdhaarishussain/chaos-kitten",
+      "revision": "3b17be924ef89a5efd16062c9643f3f993235525",
+      "status": "pass",
+      "test_loc": 6984,
+      "production_loc": 8146,
+      "test_to_production": 0.8573533022342253
+    },
+    {
+      "repo": "metauto-ai/GPTSwarm",
+      "revision": "c23a827f561c934ce21dd950408f7606aa4a8821",
+      "status": "fail",
+      "test_loc": 360,
+      "production_loc": 6239,
+      "test_to_production": 0.05770155473633595
+    },
+    {
+      "repo": "meth04/vn_stock_rag",
+      "revision": "9be18e354ef7ee9897ab37ea5daee651a51bf4f1",
+      "status": "fail",
+      "test_loc": 453,
+      "production_loc": 2448,
+      "test_to_production": 0.18504901960784315
+    },
+    {
+      "repo": "michaelalbada/BuildingApplicationsWithAIAgents",
+      "revision": "eeb325ab6e3af8eeba2e5e0d46f0185fc5933197",
+      "status": "fail",
+      "test_loc": 440,
+      "production_loc": 5506,
+      "test_to_production": 0.07991282237559026
+    },
+    {
+      "repo": "microsoft/Agent365-python",
+      "revision": "8f0b60160a63bc5f22e90233672224067bb82131",
+      "status": "pass",
+      "test_loc": 14689,
+      "production_loc": 11863,
+      "test_to_production": 1.2382196746185619
+    },
+    {
+      "repo": "microsoft/Conversation-Knowledge-Mining-Solution-Accelerator",
+      "revision": "f5cbc06f4514d95e54dbe24bb61dee44942184ee",
+      "status": "fail",
+      "test_loc": 436,
+      "production_loc": 16435,
+      "test_to_production": 0.026528749619714024
+    },
+    {
+      "repo": "microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator",
+      "revision": "b796df965d67f9e7705d4973df2cf16cd03f5866",
+      "status": "pass",
+      "test_loc": 15035,
+      "production_loc": 10271,
+      "test_to_production": 1.4638302015383118
+    },
+    {
+      "repo": "microsoft/OpenAIWorkshop",
+      "revision": "f6d1a231d745a169fdc4228ce09e5e1c2d49ce18",
+      "status": "fail",
+      "test_loc": 824,
+      "production_loc": 14079,
+      "test_to_production": 0.05852688401164855
+    },
+    {
+      "repo": "microsoft/Prior-Authorization-Multi-Agent-Solution-Accelerator",
+      "revision": "b139b24044565b02317821b2590602f924c43311",
+      "status": "fail",
+      "test_loc": 255,
+      "production_loc": 5330,
+      "test_to_production": 0.04784240150093809
+    },
+    {
+      "repo": "microsoft/Sico",
+      "revision": "28010470eaf948fd5f944d0857563df34d032a28",
+      "status": "pass",
+      "test_loc": 29120,
+      "production_loc": 89768,
+      "test_to_production": 0.32439176543980036
+    },
+    {
+      "repo": "microsoft/Tyche",
+      "revision": "2609c7effcf24ee63147386bb378e2f3b4ce2e9d",
+      "status": "fail",
+      "test_loc": 31,
+      "production_loc": 376,
+      "test_to_production": 0.08244680851063829
+    },
+    {
+      "repo": "microsoft/agent-governance-toolkit",
+      "revision": "7334d315550d683aaa845120aff48c6af177ee8b",
+      "status": "pass",
+      "test_loc": 148983,
+      "production_loc": 239539,
+      "test_to_production": 0.6219571760757121
+    },
+    {
+      "repo": "microsoft/agent-lightning",
+      "revision": "f0a77cfad71e6222a3edb7dfc7a0f611bd231364",
+      "status": "pass",
+      "test_loc": 23698,
+      "production_loc": 39569,
+      "test_to_production": 0.5989031817837196
+    },
+    {
+      "repo": "microsoft/content-generation-solution-accelerator",
+      "revision": "23512e632eed102bf6f79ffad3bec98309b63c33",
+      "status": "pass",
+      "test_loc": 11614,
+      "production_loc": 8213,
+      "test_to_production": 1.414099598197979
+    },
+    {
+      "repo": "microsoft/content-processing-solution-accelerator",
+      "revision": "b4f3d01abecc23befd79e741fb77e8eee5fefed3",
+      "status": "pass",
+      "test_loc": 16709,
+      "production_loc": 23475,
+      "test_to_production": 0.7117784877529286
+    },
+    {
+      "repo": "microsoft/dstoolkit-text2sql-and-imageprocessing",
+      "revision": "cabbca7e1ed02d312d8781fdee217994df3de7f0",
+      "status": "fail",
+      "test_loc": 1592,
+      "production_loc": 8114,
+      "test_to_production": 0.1962040916933695
+    },
+    {
+      "repo": "microsoft/langchain-for-beginners",
+      "revision": "978a81f8d02f837ea23d2e8f5e1b9303f16f3914",
+      "status": "fail",
+      "test_loc": 64,
+      "production_loc": 6774,
+      "test_to_production": 0.0094478889873044
+    },
+    {
+      "repo": "microsoft/promptflow",
+      "revision": "3928a727b406e66d64ff42621534bb58e0ca18ce",
+      "status": "fail",
+      "test_loc": 54226,
+      "production_loc": 219859,
+      "test_to_production": 0.24663989193073743
+    },
+    {
+      "repo": "microsoft/semanticworkbench",
+      "revision": "2c2b0df7b17d408a77fa04f2c8f902cc98c06b66",
+      "status": "fail",
+      "test_loc": 9545,
+      "production_loc": 68683,
+      "test_to_production": 0.1389717979703857
+    },
+    {
+      "repo": "microsoft/simplechat",
+      "revision": "ff8059163e09ede433003b1ed2822061c41239fe",
+      "status": "pass",
+      "test_loc": 123425,
+      "production_loc": 158894,
+      "test_to_production": 0.7767757121099601
+    },
+    {
+      "repo": "microsoft/spec-to-agents",
+      "revision": "f40268fa5573ce42a6403eb0edb48997eb24532a",
+      "status": "pass",
+      "test_loc": 1253,
+      "production_loc": 2542,
+      "test_to_production": 0.492918961447679
+    },
+    {
+      "repo": "mifunedev/orchestra",
+      "revision": "2c7ccd281e9c69a00f30f5bd51a0ec1cd533c00d",
+      "status": "pass",
+      "test_loc": 11646,
+      "production_loc": 18817,
+      "test_to_production": 0.6189084338629962
+    },
+    {
+      "repo": "milvus-io/milvus-haystack",
+      "revision": "05183f82940ff2d96e8b3be03b519a2736616523",
+      "status": "pass",
+      "test_loc": 963,
+      "production_loc": 1287,
+      "test_to_production": 0.7482517482517482
+    },
+    {
+      "repo": "mindfiredigital/Agentic-Web-Starter",
+      "revision": "6f7513e684f69d3befa311785c9174daf0c2c828",
+      "status": "fail",
+      "test_loc": 219,
+      "production_loc": 3281,
+      "test_to_production": 0.06674794270039622
+    },
+    {
+      "repo": "mindroom-ai/mindroom",
+      "revision": "f056f07300125e71a2115e8f469d057370c2fa12",
+      "status": "pass",
+      "test_loc": 408049,
+      "production_loc": 222990,
+      "test_to_production": 1.8298982017130814
+    },
+    {
+      "repo": "minitap-ai/mobile-use",
+      "revision": "cc20e3d52bf6dac1dff07f7b894520b8aeb051b7",
+      "status": "fail",
+      "test_loc": 894,
+      "production_loc": 15017,
+      "test_to_production": 0.059532529799560495
+    },
+    {
+      "repo": "mitdbg/palimpzest",
+      "revision": "807ed301c4d2457ef304647e6095184556bd1e83",
+      "status": "fail",
+      "test_loc": 4661,
+      "production_loc": 25213,
+      "test_to_production": 0.18486495062071154
+    },
+    {
+      "repo": "mixedbread-ai/mixedbread-ai-haystack",
+      "revision": "388740e77030ec86597c92e841ffadf2e6cba2e3",
+      "status": "pass",
+      "test_loc": 1087,
+      "production_loc": 1329,
+      "test_to_production": 0.81790820165538
+    },
+    {
+      "repo": "mixseek/mixseek-core",
+      "revision": "b88e2ef335aa9ca4922be7372c60c873d4cf6ffd",
+      "status": "pass",
+      "test_loc": 31370,
+      "production_loc": 21123,
+      "test_to_production": 1.4851110164275907
+    },
+    {
+      "repo": "mlflow/mlflow",
+      "revision": "96a1f9b70e5b2d4765daa0d8bc4466fd93f7753c",
+      "status": "pass",
+      "test_loc": 330467,
+      "production_loc": 296403,
+      "test_to_production": 1.1149246127738248
+    },
+    {
+      "repo": "mochow13/pydantic-ai-litellm",
+      "revision": "ad2036129911bd955b2a47791c4a8f79146a4ee1",
+      "status": "pass",
+      "test_loc": 450,
+      "production_loc": 734,
+      "test_to_production": 0.6130790190735694
+    },
+    {
+      "repo": "modbender/skill-library-mcp",
+      "revision": "5934c483768f9f8c792b8b7c0bb6f45a77df3edf",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "data/academic-citation-manager/academic_citation_skill.py: ('unexpected character after line continuation character', (1354, 127))"
+    },
+    {
+      "repo": "modelscope/evalscope",
+      "revision": "8e22e7ee8b0f3367648706e64d37acba633dbb41",
+      "status": "fail",
+      "test_loc": 20986,
+      "production_loc": 130095,
+      "test_to_production": 0.16131288673661556
+    },
+    {
+      "repo": "modelscope/ms-agent",
+      "revision": "071b43325c56b76be9b2402a395b16c3fc51af2e",
+      "status": "pass",
+      "test_loc": 24470,
+      "production_loc": 86075,
+      "test_to_production": 0.2842869590473424
+    },
+    {
+      "repo": "monarch-initiative/aurelian",
+      "revision": "d9464b58787cbe40285799208c31640b600fce7e",
+      "status": "fail",
+      "test_loc": 2019,
+      "production_loc": 17068,
+      "test_to_production": 0.1182915397234591
+    },
+    {
+      "repo": "mpfaffenberger/code_puppy",
+      "revision": "7420153cbd7595facc27def42a6f909194a831b1",
+      "status": "pass",
+      "test_loc": 82097,
+      "production_loc": 99730,
+      "test_to_production": 0.8231926200742004
+    },
+    {
+      "repo": "mpieniak01/Venom",
+      "revision": "58a6f9c60851eaaf1bb1ca5a293a43e1737a5958",
+      "status": "pass",
+      "test_loc": 112136,
+      "production_loc": 142717,
+      "test_to_production": 0.7857227940609738
+    },
+    {
+      "repo": "multimindlab/multimind-sdk",
+      "revision": "6461ec1aa251bdde103e4eff936e6cbd3fd70eff",
+      "status": "fail",
+      "test_loc": 18457,
+      "production_loc": 99814,
+      "test_to_production": 0.18491393992826657
+    },
+    {
+      "repo": "musicmonk42/The_Code_Factory_Working_V2",
+      "revision": "95dfb46935367c8cc74bee6b61c2abb4ad2d9ef1",
+      "status": "pass",
+      "test_loc": 161233,
+      "production_loc": 387350,
+      "test_to_production": 0.4162462888860204
+    },
+    {
+      "repo": "mutx-dev/mutx-dev",
+      "revision": "9612e85adee43fc2e7e038f2ea191eae82cf44a0",
+      "status": "pass",
+      "test_loc": 51420,
+      "production_loc": 83607,
+      "test_to_production": 0.6150202734220819
+    },
+    {
+      "repo": "muyouzhi6/astrbot_plugin_gitee_aiimg",
+      "revision": "edbd5d5360ca6b8f8123f9aad39c2b216361a9a9",
+      "status": "pass",
+      "test_loc": 6509,
+      "production_loc": 20230,
+      "test_to_production": 0.3217498764211567
+    },
+    {
+      "repo": "muyouzhi6/astrbot_plugin_life_scheduler",
+      "revision": "c34cebf16dfd29c1f0ded7e33da6c28024ee87f6",
+      "status": "pass",
+      "test_loc": 471,
+      "production_loc": 1040,
+      "test_to_production": 0.4528846153846154
+    },
+    {
+      "repo": "mxgoai/mxgo-core",
+      "revision": "a850d3591609858601fd1ee18ef8ba6f0575c652",
+      "status": "pass",
+      "test_loc": 7434,
+      "production_loc": 16932,
+      "test_to_production": 0.4390503189227498
+    },
+    {
+      "repo": "mycustomai/ACES",
+      "revision": "6c561d853dc7e7242cecec732bb9d92386a9ee33",
+      "status": "pass",
+      "test_loc": 6486,
+      "production_loc": 7383,
+      "test_to_production": 0.8785046728971962
+    },
+    {
+      "repo": "najeed/ai-agent-eval-harness",
+      "revision": "0626f9c38f530469cafb6bf75e31913baa5abbc7",
+      "status": "pass",
+      "test_loc": 36255,
+      "production_loc": 27966,
+      "test_to_production": 1.296395623256812
+    },
+    {
+      "repo": "nalamap/nalamap",
+      "revision": "b457c986a2ba163eea7b4f03964ebdc4f398cd17",
+      "status": "pass",
+      "test_loc": 15352,
+      "production_loc": 25547,
+      "test_to_production": 0.6009316162367401
+    },
+    {
+      "repo": "nasa-jpl/rosa",
+      "revision": "e7e53754bed673e2ce36d1fa311e04e51bfbacad",
+      "status": "pass",
+      "test_loc": 1222,
+      "production_loc": 2936,
+      "test_to_production": 0.4162125340599455
+    },
+    {
+      "repo": "nativ3ai/hermes-agent-camel",
+      "revision": "8652f98290836877d168fc1a8ce8280163ab8233",
+      "status": "pass",
+      "test_loc": 251606,
+      "production_loc": 267868,
+      "test_to_production": 0.9392909940717069
+    },
+    {
+      "repo": "neatlogs/neatlogs",
+      "revision": "a9ed08c018d45c68f3f35091e37b9c9ec65b995a",
+      "status": "pass",
+      "test_loc": 7791,
+      "production_loc": 27967,
+      "test_to_production": 0.2785783244538206
+    },
+    {
+      "repo": "neo4j-labs/agent-memory",
+      "revision": "231d60eac9401ab156ba194b519d89dd644dadb8",
+      "status": "pass",
+      "test_loc": 38668,
+      "production_loc": 62807,
+      "test_to_production": 0.615663859123983
+    },
+    {
+      "repo": "neul-labs/fast-langgraph",
+      "revision": "b8d24b4a8c9a706b2070d2577a5b64427c336ce4",
+      "status": "pass",
+      "test_loc": 3705,
+      "production_loc": 5937,
+      "test_to_production": 0.6240525517938352
+    },
+    {
+      "repo": "niceberginc/agentipy",
+      "revision": "4163ae6f311525e8737f424e1b2909b741069c7d",
+      "status": "fail",
+      "test_loc": 81,
+      "production_loc": 21073,
+      "test_to_production": 0.003843781141745361
+    },
+    {
+      "repo": "nolabs-ai/AgentUp",
+      "revision": "19b5711f10b26f965eafd1d0a99da450dbc2e053",
+      "status": "pass",
+      "test_loc": 13848,
+      "production_loc": 27182,
+      "test_to_production": 0.5094547862556104
+    },
+    {
+      "repo": "notadev-iamaura/OneRAG",
+      "revision": "d91d74a09faaebc5c4d80aa14b931d61224cf059",
+      "status": "pass",
+      "test_loc": 60453,
+      "production_loc": 81956,
+      "test_to_production": 0.7376275074430182
+    },
+    {
+      "repo": "ob-labs/agentseek-api",
+      "revision": "cd9d3c7103ed60c4908e87a0753f735d6d0c4218",
+      "status": "pass",
+      "test_loc": 21132,
+      "production_loc": 14183,
+      "test_to_production": 1.4899527603468943
+    },
+    {
+      "repo": "oceanbase/obdiag",
+      "revision": "e912c589b580353ae60d9e6ef789a67a0e666942",
+      "status": "fail",
+      "test_loc": 2400,
+      "production_loc": 78635,
+      "test_to_production": 0.030520760475615184
+    },
+    {
+      "repo": "oleksiijko/pmb",
+      "revision": "7f4a34bd343a557e82146cd667d6e2b61da248ad",
+      "status": "pass",
+      "test_loc": 18909,
+      "production_loc": 49912,
+      "test_to_production": 0.37884677031575575
+    },
+    {
+      "repo": "opea-project/GenAIComps",
+      "revision": "8130a3fb9cd8f2fcef8eff6657844e11ddf63d71",
+      "status": "fail",
+      "test_loc": 2432,
+      "production_loc": 48730,
+      "test_to_production": 0.049907654422327107
+    },
+    {
+      "repo": "open-edge-platform/edge-ai-libraries",
+      "revision": "fa43eac0cb3b27459cffd5f790afeb4485b5b276",
+      "status": "pass",
+      "test_loc": 77038,
+      "production_loc": 123388,
+      "test_to_production": 0.6243556909910202
+    },
+    {
+      "repo": "openagents-org/openagents",
+      "revision": "1f0ffdcb12c352251b5352b7f4fcae9108784b0e",
+      "status": "pass",
+      "test_loc": 40687,
+      "production_loc": 89457,
+      "test_to_production": 0.45482186972511934
+    },
+    {
+      "repo": "opinionated-systems/markspace",
+      "revision": "ba0d85f53b637dcd1654339f7f3250962240b223",
+      "status": "pass",
+      "test_loc": 6547,
+      "production_loc": 16925,
+      "test_to_production": 0.3868242245199409
+    },
+    {
+      "repo": "oracle-devrel/technology-engineering",
+      "revision": "e76b7491f07c0d993340100bb35463a9cd6e51a7",
+      "status": "fail",
+      "test_loc": 1183,
+      "production_loc": 67941,
+      "test_to_production": 0.017412166438527547
+    },
+    {
+      "repo": "oracle/accelerated-data-science",
+      "revision": "83bbf13e8056d518e124a7f715f0afe51d189d3f",
+      "status": "pass",
+      "test_loc": 65328,
+      "production_loc": 178004,
+      "test_to_production": 0.3670029886968832
+    },
+    {
+      "repo": "oracle/agent-spec",
+      "revision": "d5633facba93fe3f2c593a70fe05bb8f031a6f49",
+      "status": "pass",
+      "test_loc": 23643,
+      "production_loc": 33332,
+      "test_to_production": 0.7093183727349094
+    },
+    {
+      "repo": "pamelafox/github-repo-maintainer-agent",
+      "revision": "cfee0f7331d2d4c47d818c6cfffc4c1d0f5eb08b",
+      "status": "fail",
+      "test_loc": 187,
+      "production_loc": 1429,
+      "test_to_production": 0.13086074177746676
+    },
+    {
+      "repo": "pathwaycom/pathway",
+      "revision": "4f97e428c99921fe4f5403738f58cb08d6346c8f",
+      "status": "pass",
+      "test_loc": 77727,
+      "production_loc": 72172,
+      "test_to_production": 1.0769689076095992
+    },
+    {
+      "repo": "pettingllms-ai/PettingLLMs",
+      "revision": "a054fb18b83f4dc7c1d49aba3b71669d1f93ca71",
+      "status": "fail",
+      "test_loc": 6001,
+      "production_loc": 153454,
+      "test_to_production": 0.039106181657043805
+    },
+    {
+      "repo": "phil65/agentpool",
+      "revision": "b6ddbea9cb66173c096942ac57397b636e0a2248",
+      "status": "fail",
+      "test_loc": 13280,
+      "production_loc": 91815,
+      "test_to_production": 0.14463867559766921
+    },
+    {
+      "repo": "piexian/astrbot_plugin_gemini_image_generation",
+      "revision": "d16699b96ba4e0efd314b26f7f6d961c77968317",
+      "status": "fail",
+      "test_loc": 4053,
+      "production_loc": 19618,
+      "test_to_production": 0.20659598328066062
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "revision": "f82cd1062e266d87a12cc2936177d972a26ebc0a",
+      "status": "pass",
+      "test_loc": 56967,
+      "production_loc": 169226,
+      "test_to_production": 0.3366326687388463
+    },
+    {
+      "repo": "pipeshub-ai/pipeshub-ai",
+      "revision": "10147f4bf69010de26b16dba26ddb9ff90ee5aa5",
+      "status": "pass",
+      "test_loc": 600907,
+      "production_loc": 888500,
+      "test_to_production": 0.6763162633652223
+    },
+    {
+      "repo": "pixell-global/sayou",
+      "revision": "7fc503b638124f01f41d439313c605f0e79e1c6e",
+      "status": "pass",
+      "test_loc": 3987,
+      "production_loc": 14940,
+      "test_to_production": 0.2668674698795181
+    },
+    {
+      "repo": "plexe-ai/plexe",
+      "revision": "a1e05f6dc4c0875e0075f3b6f020fbecef57a699",
+      "status": "fail",
+      "test_loc": 3095,
+      "production_loc": 15259,
+      "test_to_production": 0.20283111606265156
+    },
+    {
+      "repo": "plurai-ai/intellagent",
+      "revision": "4125d1c18ec351655b2e37df5d396d08eaa4fa60",
+      "status": "fail",
+      "test_loc": 883,
+      "production_loc": 5387,
+      "test_to_production": 0.16391312418785967
+    },
+    {
+      "repo": "posit-dev/py-shiny",
+      "revision": "d4714940b8071d80e18114273aeb2294140aedff",
+      "status": "pass",
+      "test_loc": 38232,
+      "production_loc": 57517,
+      "test_to_production": 0.6647078255124572
+    },
+    {
+      "repo": "potpie-ai/potpie",
+      "revision": "240dc7241fde3aa671a17b7d5c2347a84efeea45",
+      "status": "pass",
+      "test_loc": 49883,
+      "production_loc": 90629,
+      "test_to_production": 0.5504088095421995
+    },
+    {
+      "repo": "pratikxpanda/agentskills-sdk",
+      "revision": "28006e43418c3e9950012ba2b69ae3451c5a7890",
+      "status": "pass",
+      "test_loc": 6858,
+      "production_loc": 7007,
+      "test_to_production": 0.9787355501641216
+    },
+    {
+      "repo": "prebid/salesagent",
+      "revision": "61611c317b9b75f6161cff79ccb903b92728a3b0",
+      "status": "pass",
+      "test_loc": 201818,
+      "production_loc": 101570,
+      "test_to_production": 1.9869843457713892
+    },
+    {
+      "repo": "project-ryoma/ryoma",
+      "revision": "90edcd95c8cd954180f910cda3a09b7ffcfc99ae",
+      "status": "fail",
+      "test_loc": 3150,
+      "production_loc": 23499,
+      "test_to_production": 0.13404825737265416
+    },
+    {
+      "repo": "promptdriven/pdd",
+      "revision": "e6c9a01707805efd4fb7a32dfe0eff94a06e8803",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "examples/pi_calc/examples/pi_calc_example_iteration_2.py: ('unterminated f-string literal (detected at line 55)', (55, 11))"
+    },
+    {
+      "repo": "prospectio-ai/prospectio-api-mcp",
+      "revision": "23d230727545c883668b0904cd5f22855b6559a6",
+      "status": "pass",
+      "test_loc": 10379,
+      "production_loc": 8382,
+      "test_to_production": 1.2382486280124076
+    },
+    {
+      "repo": "pydantic/logfire",
+      "revision": "bfc3ac810973f2345120ae916f524a26af1da69d",
+      "status": "pass",
+      "test_loc": 56436,
+      "production_loc": 27201,
+      "test_to_production": 2.0747766626226976
+    },
+    {
+      "repo": "qa296/astrbot_plugin_memora_connect",
+      "revision": "9b8bd4568445287e04cb89c3b3a425118066a5de",
+      "status": "fail",
+      "test_loc": 1970,
+      "production_loc": 11270,
+      "test_to_production": 0.17480035492457852
+    },
+    {
+      "repo": "qbtrix/soul-protocol",
+      "revision": "b6ab6ee3bb644a6e27f08af551a155b37c7925c2",
+      "status": "pass",
+      "test_loc": 27206,
+      "production_loc": 43824,
+      "test_to_production": 0.6208013873676524
+    },
+    {
+      "repo": "quantifylabs/aegis-memory",
+      "revision": "2d7d870c225a02fe254e7889bee8a5ef976ecb94",
+      "status": "pass",
+      "test_loc": 10051,
+      "production_loc": 32166,
+      "test_to_production": 0.31247279736367595
+    },
+    {
+      "repo": "rabbicse/llm",
+      "revision": "b8267b2a167b10206c9dc45093fbb720cfe6c4de",
+      "status": "fail",
+      "test_loc": 77,
+      "production_loc": 754,
+      "test_to_production": 0.10212201591511937
+    },
+    {
+      "repo": "radlab-dev-group/llm-router",
+      "revision": "0576e1e53b0c8845d9ad4b3d2c719f68f5a7fd72",
+      "status": "fail",
+      "test_loc": 1511,
+      "production_loc": 18217,
+      "test_to_production": 0.08294450238787945
+    },
+    {
+      "repo": "rand/cc-polymath",
+      "revision": "baa2df114416570f5e0e2961143d20e3716a2fc8",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "skills/rust/pyo3-classes-modules/resources/scripts/class_inspector.py: ('unterminated f-string literal (detected at line 310)', (310, 34))"
+    },
+    {
+      "repo": "raxe-ai/raxe-ce",
+      "revision": "f5b4b7054385c4f3e1c30551886b16c8b47d4687",
+      "status": "pass",
+      "test_loc": 75670,
+      "production_loc": 82267,
+      "test_to_production": 0.9198098873181227
+    },
+    {
+      "repo": "red-hat-data-services/agentic-starter-kits",
+      "revision": "1aed3e21070f659103748fe74db69ab3f1527568",
+      "status": "pass",
+      "test_loc": 16191,
+      "production_loc": 18755,
+      "test_to_production": 0.8632897893894962
+    },
+    {
+      "repo": "redis-applied-ai/redis-sre-agent",
+      "revision": "48aa67fe3424e3cb275160cfcfe908ad696e6903",
+      "status": "pass",
+      "test_loc": 78147,
+      "production_loc": 103939,
+      "test_to_production": 0.7518544530926794
+    },
+    {
+      "repo": "redis-developer/langgraph-redis",
+      "revision": "7f8f04775a74cbb9732013fdbac8b59b95c9f465",
+      "status": "pass",
+      "test_loc": 25363,
+      "production_loc": 10598,
+      "test_to_production": 2.393187393847896
+    },
+    {
+      "repo": "respanai/respan",
+      "revision": "fe1216367f20e5ee320627eab2a3ba1444b8bf1f",
+      "status": "pass",
+      "test_loc": 30251,
+      "production_loc": 68268,
+      "test_to_production": 0.4431212281010137
+    },
+    {
+      "repo": "responsibleai/ASSERT",
+      "revision": "c902994d9b1b501d5ea38f6c1e5151db997e0784",
+      "status": "pass",
+      "test_loc": 35232,
+      "production_loc": 39443,
+      "test_to_production": 0.8932383439393555
+    },
+    {
+      "repo": "rhesis-ai/rhesis",
+      "revision": "c70e40c1e2711be698b6c5b9711bd1395fb62ed9",
+      "status": "pass",
+      "test_loc": 147270,
+      "production_loc": 158347,
+      "test_to_production": 0.9300460381314455
+    },
+    {
+      "repo": "robertwhiffin/ai-slide-generator",
+      "revision": "54c9ea6ea7a55783f3d41bba962100addbb45fcc",
+      "status": "pass",
+      "test_loc": 29206,
+      "production_loc": 33146,
+      "test_to_production": 0.8811319616243287
+    },
+    {
+      "repo": "rocketride-org/rocketride-server",
+      "revision": "a16586967ac5f31b53560d793dab9b89a969ad00",
+      "status": "pass",
+      "test_loc": 75128,
+      "production_loc": 141300,
+      "test_to_production": 0.5316914366595895
+    },
+    {
+      "repo": "rte-france/BERTrend",
+      "revision": "ff4b4d865c60dfa65362c67e92e3dc9938387a17",
+      "status": "pass",
+      "test_loc": 13293,
+      "production_loc": 20948,
+      "test_to_production": 0.6345713194577048
+    },
+    {
+      "repo": "run-llama/llama_index",
+      "revision": "d8021225eb7e7b276d5ceb476b0a4650240f27f8",
+      "status": "pass",
+      "test_loc": 117013,
+      "production_loc": 252119,
+      "test_to_production": 0.46411813469036445
+    },
+    {
+      "repo": "runagent-dev/runagent",
+      "revision": "aaf9d338fd9d7737bb002fc4b0d3d6bdbeb1753b",
+      "status": "fail",
+      "test_loc": 566,
+      "production_loc": 25197,
+      "test_to_production": 0.022462991625987222
+    },
+    {
+      "repo": "rungalileo/sdk-examples",
+      "revision": "0c5e1180586ea59214891003de55db5a5c3685c1",
+      "status": "fail",
+      "test_loc": 156,
+      "production_loc": 10517,
+      "test_to_production": 0.014833127317676144
+    },
+    {
+      "repo": "ryaker/mcp-mem0-general",
+      "revision": "fbebdd94c79c6fb6b2a9a3ca9e6202ebfa76f8c8",
+      "status": "fail",
+      "test_loc": 69,
+      "production_loc": 1010,
+      "test_to_production": 0.06831683168316832
+    },
+    {
+      "repo": "sambanova/agents",
+      "revision": "872d404aa4a888d569812d5c83bf1a31e0ecd8c0",
+      "status": "fail",
+      "test_loc": 389,
+      "production_loc": 31769,
+      "test_to_production": 0.012244641002234883
+    },
+    {
+      "repo": "santosomar/AI-agents-for-cybersecurity",
+      "revision": "a6ad5f535db10c4d1ccf5ffefd35cfbf7e4a50b2",
+      "status": "fail",
+      "test_loc": 338,
+      "production_loc": 3969,
+      "test_to_production": 0.08515998992189468
+    },
+    {
+      "repo": "saxenauts/persona",
+      "revision": "230928a6a28b08ef11739731d065f249a7f53019",
+      "status": "pass",
+      "test_loc": 2488,
+      "production_loc": 6035,
+      "test_to_production": 0.4122618061309031
+    },
+    {
+      "repo": "sciosci/mamorx-review-system",
+      "revision": "a029bc9b716b168c89457b70779a8d163d792439",
+      "status": "fail",
+      "test_loc": 1137,
+      "production_loc": 5174,
+      "test_to_production": 0.21975260919984538
+    },
+    {
+      "repo": "seanchatmangpt/dslmodel",
+      "revision": "f4902ee12b1d04ee98a70bf4042624fd1c279e72",
+      "status": "fail",
+      "test_loc": 18023,
+      "production_loc": 229678,
+      "test_to_production": 0.07847072858523672
+    },
+    {
+      "repo": "seanchatmangpt/dspygen",
+      "revision": "ecfba27a572efc278ded4d809901653c256813fe",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "src/dspygen/experiments/cliapi/cli_app.py: ('unterminated string literal (detected at line 152)', (152, 242))"
+    },
+    {
+      "repo": "seawaylee/tradingagent",
+      "revision": "fdb4f0dcdd1930f8b3647fa03cde274f2c0d86e2",
+      "status": "fail",
+      "test_loc": 2115,
+      "production_loc": 15927,
+      "test_to_production": 0.132793369749482
+    },
+    {
+      "repo": "sentient-agi/ROMA",
+      "revision": "a6e3bb4f9e0694375fa627fa4b8bf8cae50592a6",
+      "status": "pass",
+      "test_loc": 24068,
+      "production_loc": 53721,
+      "test_to_production": 0.44801846577688426
+    },
+    {
+      "repo": "shellphish/artiphishell",
+      "revision": "951db005027caccb279aeb20291e7da495d43781",
+      "status": "fail",
+      "test_loc": 15241,
+      "production_loc": 195678,
+      "test_to_production": 0.07788816320690113
+    },
+    {
+      "repo": "shihongDev/evalyn",
+      "revision": "909132358c7918ecf0b109e9e8a5f62303300c6a",
+      "status": "pass",
+      "test_loc": 28724,
+      "production_loc": 59120,
+      "test_to_production": 0.4858592692828146
+    },
+    {
+      "repo": "shotgun-sh/shotgun",
+      "revision": "4d344d5a46aafc815de441ff670d4131187f33e6",
+      "status": "pass",
+      "test_loc": 40092,
+      "production_loc": 49718,
+      "test_to_production": 0.8063880284806307
+    },
+    {
+      "repo": "shyftlabs/continuum",
+      "revision": "c5b2234fd65c27cc9fc1b784b6b6efbeba2f346c",
+      "status": "pass",
+      "test_loc": 33919,
+      "production_loc": 55482,
+      "test_to_production": 0.6113514292923831
+    },
+    {
+      "repo": "siddsachar/row-bot",
+      "revision": "b4dcda4f44bda41334c1a13f91d55d325ddf3b46",
+      "status": "pass",
+      "test_loc": 79584,
+      "production_loc": 210840,
+      "test_to_production": 0.37746158224245874
+    },
+    {
+      "repo": "skillrepos/ai-aip",
+      "revision": "d33589997af4df97b01dd26ffd86fd958c0cb4f9",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "agents/mcp_server_v2.py: ('unterminated string literal (detected at line 156)', (156, 79))"
+    },
+    {
+      "repo": "skygazer42/GustoBot",
+      "revision": "e91b74d660dfd45d67267e4d2866ef6f0398e47e",
+      "status": "fail",
+      "test_loc": 1796,
+      "production_loc": 19993,
+      "test_to_production": 0.08983144100435152
+    },
+    {
+      "repo": "skygazer42/Weaver",
+      "revision": "745693afbf1e8a5b68dad5f616b2681cb2042ee9",
+      "status": "fail",
+      "test_loc": 7645,
+      "production_loc": 49748,
+      "test_to_production": 0.15367451957867653
+    },
+    {
+      "repo": "skynetcmd/m3-memory",
+      "revision": "a9d2161de0fc167f134261ca6a9a24204b80e240",
+      "status": "pass",
+      "test_loc": 49666,
+      "production_loc": 93618,
+      "test_to_production": 0.5305176354974471
+    },
+    {
+      "repo": "slimeslab/ComProScanner",
+      "revision": "4a42f68d5d83b7603b0a624a271c63214f6cc39c",
+      "status": "pass",
+      "test_loc": 11912,
+      "production_loc": 25914,
+      "test_to_production": 0.45967430732422626
+    },
+    {
+      "repo": "snowsky/yourfinanceworks",
+      "revision": "787705f0119fb68dd709008a2a5cc7a42abd38ad",
+      "status": "unresolved",
+      "test_loc": null,
+      "production_loc": null,
+      "test_to_production": null,
+      "reason": "api/scripts/fix_audit_logs_schema.py: ('unterminated string literal (detected at line 18)', (18, 53))"
+    },
+    {
+      "repo": "sola-st/RepairAgent",
+      "revision": "701dbb37ee1404eb6de36fbee6f29a5063106aa4",
+      "status": "fail",
+      "test_loc": 4363,
+      "production_loc": 24318,
+      "test_to_production": 0.17941442552841516
+    },
+    {
+      "repo": "soliplex/soliplex",
+      "revision": "4975ac76bef07653397b9674f3d9b9daa95f0a14",
+      "status": "pass",
+      "test_loc": 35256,
+      "production_loc": 21011,
+      "test_to_production": 1.677978201894246
+    },
+    {
+      "repo": "sondera-ai/sondera-harness-python",
+      "revision": "6bc6e1729889747cb0ebcb3e9d3736194677164b",
+      "status": "pass",
+      "test_loc": 7031,
+      "production_loc": 22623,
+      "test_to_production": 0.3107899040799187
+    },
+    {
+      "repo": "songhahaha66/PaperAgent",
+      "revision": "4d64bd59d7a16d1126ce0935634e9802633925c4",
+      "status": "fail",
+      "test_loc": 450,
+      "production_loc": 13292,
+      "test_to_production": 0.033854950346072825
+    },
+    {
+      "repo": "sourangshupal/Agentic-RAG-project",
+      "revision": "fdd59bea9f1f300f79763ba4136c46323ec37dd4",
+      "status": "fail",
+      "test_loc": 1887,
+      "production_loc": 8626,
+      "test_to_production": 0.21875724553674936
+    },
+    {
+      "repo": "splunk/splunk-sdk-python",
+      "revision": "92b45aa46360262b157896ca2df90aff2c628a43",
+      "status": "pass",
+      "test_loc": 13993,
+      "production_loc": 12511,
+      "test_to_production": 1.1184557589321398
+    },
+    {
+      "repo": "splx-ai/agentic-radar",
+      "revision": "65a7e4bd01e2034c7cb52e9620eeed287688cc53",
+      "status": "fail",
+      "test_loc": 1592,
+      "production_loc": 9552,
+      "test_to_production": 0.16666666666666666
+    },
+    {
+      "repo": "spyrae/kronos-agent-os",
+      "revision": "20c4fa31017cc89f49e02d422e0e303d44a22211",
+      "status": "pass",
+      "test_loc": 24707,
+      "production_loc": 52527,
+      "test_to_production": 0.4703676204618577
+    },
+    {
+      "repo": "srtab/daiv",
+      "revision": "5e4f0d09441f31cf8fc6e59b3cc316ecad1205b5",
+      "status": "pass",
+      "test_loc": 46473,
+      "production_loc": 36345,
+      "test_to_production": 1.2786628146925298
+    },
+    {
+      "repo": "stackitcloud/rag-template",
+      "revision": "23b1468d4157cc22aeac13595366b88d50a85df9",
+      "status": "pass",
+      "test_loc": 5168,
+      "production_loc": 19668,
+      "test_to_production": 0.2627618466544641
+    },
+    {
+      "repo": "stair-lab/kg-gen",
+      "revision": "6259b4c71523ceae75dafb4acec2eb833bef8f8e",
+      "status": "pass",
+      "test_loc": 1789,
+      "production_loc": 5027,
+      "test_to_production": 0.3558782574099861
+    },
+    {
+      "repo": "stevereiner/flexible-graphrag",
+      "revision": "eb2bce728390f8525409f3b076e9b6ee717dcb3b",
+      "status": "fail",
+      "test_loc": 4644,
+      "production_loc": 47734,
+      "test_to_production": 0.09728914400636862
+    },
+    {
+      "repo": "strands-agents/tools",
+      "revision": "db4cf769306aa9c76b78ce5444543f02f769d95d",
+      "status": "pass",
+      "test_loc": 22077,
+      "production_loc": 24140,
+      "test_to_production": 0.9145401822700912
+    },
+    {
+      "repo": "strnad/CrewAI-Studio",
+      "revision": "8b123b34624f06c1630465fa23e537b02ecaa6eb",
+      "status": "fail",
+      "test_loc": 127,
+      "production_loc": 4321,
+      "test_to_production": 0.029391344596158296
+    },
+    {
+      "repo": "suitenumerique/conversations",
+      "revision": "2e5aa881f5b571464bd439c6c43cbd79b2d97fbe",
+      "status": "pass",
+      "test_loc": 24834,
+      "production_loc": 15694,
+      "test_to_production": 1.5823881738243915
+    },
+    {
+      "repo": "sunbeam-labs/sunbeam",
+      "revision": "96ad68bbfc7d4a1e128f0035f9fdc0fe662faf66",
+      "status": "pass",
+      "test_loc": 807,
+      "production_loc": 2229,
+      "test_to_production": 0.3620457604306864
+    },
+    {
+      "repo": "sunholo-data/sunholo-py",
+      "revision": "1a24843a8535ac95c5e8d0b735625364e7027e3b",
+      "status": "fail",
+      "test_loc": 2132,
+      "production_loc": 28243,
+      "test_to_production": 0.07548773147328541
+    },
+    {
+      "repo": "superlinked/sie",
+      "revision": "559d66e7dc3d1de79ec18f93f215e0dbc3a8ecec",
+      "status": "pass",
+      "test_loc": 86831,
+      "production_loc": 103292,
+      "test_to_production": 0.8406362545018007
+    },
+    {
+      "repo": "swarm-ai-research/swarm",
+      "revision": "06b00e4565676ee5f635e5c7a6b3e447f5d25ac2",
+      "status": "pass",
+      "test_loc": 89836,
+      "production_loc": 195336,
+      "test_to_production": 0.45990498423229714
+    },
+    {
+      "repo": "synaptent/aragora",
+      "revision": "80671081ec1558aaf63460f39980b43601a7c44d",
+      "status": "pass",
+      "test_loc": 2881821,
+      "production_loc": 1896925,
+      "test_to_production": 1.5192066106988942
+    },
+    {
+      "repo": "szczyglis-dev/py-gpt",
+      "revision": "75bc06e0a0db2d648e8fdf30b05f1ad403c836e1",
+      "status": "fail",
+      "test_loc": 23993,
+      "production_loc": 396573,
+      "test_to_production": 0.060500840954880945
+    },
+    {
+      "repo": "tandemai-inc/rdkit-mcp-server",
+      "revision": "3a7000ae62e94e095ecd804a403fca12982570cb",
+      "status": "pass",
+      "test_loc": 902,
+      "production_loc": 2793,
+      "test_to_production": 0.32295023272466883
+    },
+    {
+      "repo": "techloset/agentic-ai",
+      "revision": "8bb815471e9a194a7ef8c95b8f8ebf2a800d7bc6",
+      "status": "fail",
+      "test_loc": 23,
+      "production_loc": 6961,
+      "test_to_production": 0.0033041229708375233
+    },
+    {
+      "repo": "temporalio/samples-python",
+      "revision": "05070f64efb66c628d0b1c049a375f3fbd341ce2",
+      "status": "pass",
+      "test_loc": 5820,
+      "production_loc": 19964,
+      "test_to_production": 0.2915247445401723
+    },
+    {
+      "repo": "the-omics-os/lobster",
+      "revision": "d198396446bb86946ce22c41268f9230dbe1edde",
+      "status": "pass",
+      "test_loc": 155590,
+      "production_loc": 211375,
+      "test_to_production": 0.7360851567120047
+    },
+    {
+      "repo": "theexperiencecompany/gaia",
+      "revision": "68b626016b0b3080717fc876420b687470ca30fc",
+      "status": "pass",
+      "test_loc": 163695,
+      "production_loc": 165342,
+      "test_to_production": 0.9900388286097906
+    },
+    {
+      "repo": "themanojdesai/python-a2a",
+      "revision": "40b969a465f85e8156793b7cfac16c5e23ed0b86",
+      "status": "fail",
+      "test_loc": 1439,
+      "production_loc": 47318,
+      "test_to_production": 0.030411259985629147
+    },
+    {
+      "repo": "thiswillbeyourgithub/wdoc",
+      "revision": "6a6ae505c1612e59c17beb8440ebf043089ed2f3",
+      "status": "fail",
+      "test_loc": 2151,
+      "production_loc": 14397,
+      "test_to_production": 0.14940612627630756
+    },
+    {
+      "repo": "tigergraph/graphrag",
+      "revision": "9a00a46f0fa68c045cd4cb90689ccebd69984ba7",
+      "status": "pass",
+      "test_loc": 7617,
+      "production_loc": 24735,
+      "test_to_production": 0.3079442086112796
+    },
+    {
+      "repo": "timbal-ai/timbal",
+      "revision": "dc44d34c391c1355d8145e28a5808e113d7f7800",
+      "status": "pass",
+      "test_loc": 54858,
+      "production_loc": 96784,
+      "test_to_production": 0.566808563398909
+    },
+    {
+      "repo": "timothy-odofin/agenthub-be",
+      "revision": "fc386c23c90aab9897e87aa531c179a7266471fc",
+      "status": "pass",
+      "test_loc": 26377,
+      "production_loc": 25699,
+      "test_to_production": 1.0263823495077629
+    },
+    {
+      "repo": "tinyfish-io/tinyfish-web-agent-integrations",
+      "revision": "f91077cefb40b6802379cd57e9d0dd63439d2b7e",
+      "status": "pass",
+      "test_loc": 1015,
+      "production_loc": 1474,
+      "test_to_production": 0.6886024423337856
+    },
+    {
+      "repo": "tisu19021997/langclaw",
+      "revision": "a59c32750f88bef5db161605b4cb9adbe4d10490",
+      "status": "pass",
+      "test_loc": 7087,
+      "production_loc": 19362,
+      "test_to_production": 0.36602623695899184
+    },
+    {
+      "repo": "tjni/langgraph-checkpoint-mysql",
+      "revision": "16c87be69f4d62d4b933ac13dbd8afc2ef226b32",
+      "status": "pass",
+      "test_loc": 23885,
+      "production_loc": 3305,
+      "test_to_production": 7.2269288956127085
+    },
+    {
+      "repo": "traceloop/openllmetry",
+      "revision": "93429cfb9767e6b51db6cb35f6b70f758117669a",
+      "status": "pass",
+      "test_loc": 61002,
+      "production_loc": 49285,
+      "test_to_production": 1.2377396773866287
+    },
+    {
+      "repo": "tran-daniel4/DynoDocs",
+      "revision": "ba19624fa3cd6b1a79f9f151c6b7ca69cf17554d",
+      "status": "fail",
+      "test_loc": 1078,
+      "production_loc": 9719,
+      "test_to_production": 0.1109167609836403
+    },
+    {
+      "repo": "trpc-group/trpc-agent-python",
+      "revision": "859ac4e8dcf1a8cab8c0a4c75e22a3246c369c05",
+      "status": "pass",
+      "test_loc": 100036,
+      "production_loc": 120909,
+      "test_to_production": 0.8273660356135606
+    },
+    {
+      "repo": "truera/trulens",
+      "revision": "f1c72a764e9ebce0b6b7198e6453cae61d650315",
+      "status": "pass",
+      "test_loc": 33111,
+      "production_loc": 71057,
+      "test_to_production": 0.4659780176478039
+    },
+    {
+      "repo": "ui-insight/vandalizer",
+      "revision": "f22f06cd7121f2a5b900e4dfda4df0b2e647eb53",
+      "status": "pass",
+      "test_loc": 47635,
+      "production_loc": 70522,
+      "test_to_production": 0.6754629760925669
+    },
+    {
+      "repo": "unibaseio/aip-agent",
+      "revision": "5ea2fd8977f532287788c1af42296661ac09c0a8",
+      "status": "fail",
+      "test_loc": 2290,
+      "production_loc": 30420,
+      "test_to_production": 0.07527942143326759
+    },
+    {
+      "repo": "unoplat/unoplat-code-confluence",
+      "revision": "29472803c5188bd9b6c4aab5927632a203b7ca5d",
+      "status": "pass",
+      "test_loc": 11817,
+      "production_loc": 38293,
+      "test_to_production": 0.30859426004752827
+    },
+    {
+      "repo": "upsidelab/enthusiast",
+      "revision": "0e92733bae6f0cd6cc4febee4ace3cf27476cae1",
+      "status": "fail",
+      "test_loc": 2406,
+      "production_loc": 10521,
+      "test_to_production": 0.22868548617051612
+    },
+    {
+      "repo": "urstory/urstory-rag",
+      "revision": "75661c676aec650e52f75dd068b687a4cb6a63b7",
+      "status": "pass",
+      "test_loc": 9347,
+      "production_loc": 7560,
+      "test_to_production": 1.2363756613756614
+    },
+    {
+      "repo": "usemoss/moss",
+      "revision": "de26a4b15f7829276d572829c0d30d290fc86772",
+      "status": "pass",
+      "test_loc": 8084,
+      "production_loc": 17240,
+      "test_to_production": 0.4689095127610209
+    },
+    {
+      "repo": "ustc-ai4science/Science-Star",
+      "revision": "4abe1db2d6d0920aa0a6236ee2f81de872adafa5",
+      "status": "fail",
+      "test_loc": 234,
+      "production_loc": 13800,
+      "test_to_production": 0.016956521739130436
+    },
+    {
+      "repo": "vcoderun/acpkit",
+      "revision": "82ea24c898d16fa1914144aa10e76c9c12962cc4",
+      "status": "pass",
+      "test_loc": 29313,
+      "production_loc": 26280,
+      "test_to_production": 1.1154109589041097
+    },
+    {
+      "repo": "vectorize-io/hindsight",
+      "revision": "b5aec64a49edcf4b9f8350aaa0b1f77604d24b56",
+      "status": "pass",
+      "test_loc": 121408,
+      "production_loc": 174992,
+      "test_to_production": 0.6937917161927403
+    },
+    {
+      "repo": "vertelab/odoo-ai",
+      "revision": "7309e5dcf8668e38a617225d458997e8fe2131b7",
+      "status": "fail",
+      "test_loc": 5976,
+      "production_loc": 43635,
+      "test_to_production": 0.13695427982124442
+    },
+    {
+      "repo": "vibesurf-ai/VibeSurf",
+      "revision": "cd6e519d507cdd4d63061300bf60fb176e1f57e0",
+      "status": "fail",
+      "test_loc": 1420,
+      "production_loc": 100750,
+      "test_to_production": 0.014094292803970223
+    },
+    {
+      "repo": "victordibia/designing-multiagent-systems",
+      "revision": "1aebb3111c667238e31fe3c698af2dc49baf4f3f",
+      "status": "fail",
+      "test_loc": 9032,
+      "production_loc": 41217,
+      "test_to_production": 0.21913288206322634
+    },
+    {
+      "repo": "virattt/ai-hedge-fund",
+      "revision": "69e5946dcb7b5fbe739b516455d1b5392cb5f7ac",
+      "status": "pass",
+      "test_loc": 1745,
+      "production_loc": 5995,
+      "test_to_production": 0.2910758965804837
+    },
+    {
+      "repo": "vndee/local-talking-llm",
+      "revision": "0f538c0e05139010f24b4835f7512c5dbc55624e",
+      "status": "pass",
+      "test_loc": 242,
+      "production_loc": 312,
+      "test_to_production": 0.7756410256410257
+    },
+    {
+      "repo": "volcengine/veadk-python",
+      "revision": "fd284c31dadd3143ae5d682d8c20d01e6843e12e",
+      "status": "pass",
+      "test_loc": 49598,
+      "production_loc": 103755,
+      "test_to_production": 0.4780299744590622
+    },
+    {
+      "repo": "voxel51/voxelgpt",
+      "revision": "5295dc28a0c4e1a908a6f512853aede88a39510f",
+      "status": "fail",
+      "test_loc": 954,
+      "production_loc": 4285,
+      "test_to_production": 0.22263710618436405
+    },
+    {
+      "repo": "vstorm-co/memv",
+      "revision": "fd314bac28247df1149edfbf0d1f7881690ef448",
+      "status": "pass",
+      "test_loc": 2710,
+      "production_loc": 6289,
+      "test_to_production": 0.43091111464461757
+    },
+    {
+      "repo": "vstorm-co/pydantic-ai-backend",
+      "revision": "590630c485a1be63f4858dabfd1bf4d10e4c23bc",
+      "status": "pass",
+      "test_loc": 14004,
+      "production_loc": 11757,
+      "test_to_production": 1.191120183720337
+    },
+    {
+      "repo": "vstorm-co/pydantic-ai-shields",
+      "revision": "254a118e89685aba1b34e10fe1fe084c888ab0c5",
+      "status": "pass",
+      "test_loc": 698,
+      "production_loc": 971,
+      "test_to_production": 0.7188465499485067
+    },
+    {
+      "repo": "vstorm-co/pydantic-ai-todo",
+      "revision": "0717216e71bd47a9da60ab46ab1108bbff3b79db",
+      "status": "pass",
+      "test_loc": 3897,
+      "production_loc": 2250,
+      "test_to_production": 1.732
+    },
+    {
+      "repo": "vstorm-co/pydantic-deepagents",
+      "revision": "32b57ba6df24c744537b9b9080394ead6fc02c10",
+      "status": "pass",
+      "test_loc": 30926,
+      "production_loc": 39267,
+      "test_to_production": 0.7875824483663126
+    },
+    {
+      "repo": "weaviate/elysia",
+      "revision": "0f363c54b4d388e0b2e71f5fba541e6acf1eec42",
+      "status": "pass",
+      "test_loc": 6783,
+      "production_loc": 16928,
+      "test_to_production": 0.40069706994328924
+    },
+    {
+      "repo": "wsargent/groundedllm",
+      "revision": "e63f116b07ccb6e91448cd92030393a8a4c3bacf",
+      "status": "fail",
+      "test_loc": 1260,
+      "production_loc": 6322,
+      "test_to_production": 0.1993040177159127
+    },
+    {
+      "repo": "wshobson/maverick-mcp",
+      "revision": "b6379894880a91604f280abb13fed985fdad7ef3",
+      "status": "pass",
+      "test_loc": 15034,
+      "production_loc": 17634,
+      "test_to_production": 0.8525575592605195
+    },
+    {
+      "repo": "xt765/mermaid-trace",
+      "revision": "6c3a58dd34ff9c3a650a4f34dd092275de951213",
+      "status": "pass",
+      "test_loc": 1640,
+      "production_loc": 3378,
+      "test_to_production": 0.4854943753700414
+    },
+    {
+      "repo": "xunharry4-source/AnimoCerebro",
+      "revision": "b9d825ccfccd75909ec333eb4a9492c648ae0cf1",
+      "status": "fail",
+      "test_loc": 38099,
+      "production_loc": 197225,
+      "test_to_production": 0.19317530739003677
+    },
+    {
+      "repo": "yaalalabs/agent-kernel",
+      "revision": "9df94666bb852ab929781463f662246fb063a8c5",
+      "status": "pass",
+      "test_loc": 19367,
+      "production_loc": 27901,
+      "test_to_production": 0.6941328267804021
+    },
+    {
+      "repo": "yifanfeng97/Hyper-Extract",
+      "revision": "ecba6c5d7da37f23341b910b1c92f4ebe9dac4c3",
+      "status": "pass",
+      "test_loc": 4128,
+      "production_loc": 13972,
+      "test_to_production": 0.29544803893501287
+    },
+    {
+      "repo": "yogeshhk/Sarvadnya",
+      "revision": "bccd21901e85ad862e04f7ffaf7bfc1f8d7ed301",
+      "status": "fail",
+      "test_loc": 1580,
+      "production_loc": 10465,
+      "test_to_production": 0.1509794553272814
+    },
+    {
+      "repo": "youware-labs/pai-agent-sdk",
+      "revision": "af01db8aa540023c2ecd7c697c8a7ec11169c271",
+      "status": "pass",
+      "test_loc": 16152,
+      "production_loc": 22570,
+      "test_to_production": 0.7156402303943288
+    },
+    {
+      "repo": "yueguobin/gns3-copilot",
+      "revision": "928bc3e94696f4685a14dbd0fc8b48b7017d9ee2",
+      "status": "pass",
+      "test_loc": 18544,
+      "production_loc": 16106,
+      "test_to_production": 1.1513721594436856
+    },
+    {
+      "repo": "yusufkaraaslan/Skill_Seekers",
+      "revision": "68dec62744b970c5feb33655f24e15aa500ace04",
+      "status": "pass",
+      "test_loc": 58133,
+      "production_loc": 81399,
+      "test_to_production": 0.7141733927935232
+    },
+    {
+      "repo": "zach-blumenfeld/graph-nd",
+      "revision": "4af75ae2737f8bbf89a2dad0e60a79c2dad8d2e9",
+      "status": "pass",
+      "test_loc": 2158,
+      "production_loc": 2702,
+      "test_to_production": 0.7986676535899334
+    },
+    {
+      "repo": "zbambergerNLP/state-of-thoughts",
+      "revision": "be67902c3a4176f2ba6ecb712fd35724fdc67447",
+      "status": "pass",
+      "test_loc": 27554,
+      "production_loc": 25249,
+      "test_to_production": 1.0912907441878887
+    },
+    {
+      "repo": "zenml-io/kitaru",
+      "revision": "66a06cf14ea06c725fcb186888f2921db971447e",
+      "status": "pass",
+      "test_loc": 71150,
+      "production_loc": 68540,
+      "test_to_production": 1.0380799533119347
+    },
+    {
+      "repo": "zhongyu09/openchatbi",
+      "revision": "c8786cb180081dbdd18d841efa33b70d77b633e9",
+      "status": "pass",
+      "test_loc": 9660,
+      "production_loc": 12621,
+      "test_to_production": 0.7653910149750416
+    },
+    {
+      "repo": "zikuicai/aegisllm",
+      "revision": "0389a4c4dc5024776f1b07e89e67048b2218f3b7",
+      "status": "fail",
+      "test_loc": 181,
+      "production_loc": 30862,
+      "test_to_production": 0.005864817575011341
+    },
+    {
+      "repo": "zjunlp/LightMem",
+      "revision": "8fc9a9179f9170c4a40fc653fcb410375900f26e",
+      "status": "fail",
+      "test_loc": 52,
+      "production_loc": 88004,
+      "test_to_production": 0.0005908822326257898
+    },
+    {
+      "repo": "zjunlp/MemBase",
+      "revision": "d2aca6c7abcb1d67b331586cb834495d037fa3a6",
+      "status": "fail",
+      "test_loc": 1877,
+      "production_loc": 109536,
+      "test_to_production": 0.01713591878469179
+    },
+    {
+      "repo": "zyhuang-gif/agent_project",
+      "revision": "bf6cc5ffde7568f85032a45bccb351480388ca20",
+      "status": "pass",
+      "test_loc": 2242,
+      "production_loc": 8071,
+      "test_to_production": 0.2777846611324495
+    }
+  ]
+}

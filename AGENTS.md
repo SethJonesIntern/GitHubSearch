@@ -18,6 +18,23 @@ do not re-clone or download the 107 GB clone tree. This handoff and the accompan
 tracked evidence are sufficient to inspect the current findings and prepare human
 sampling. Full-corpus source/slice regeneration still needs the PC.
 
+### Paper scope-cut branch (2026-12-12)
+
+On `codex/paper-scope-cuts`, the reviewed test-code-volume screen retained 396
+of the 644 observed applications. The 248 screening exclusions apply to the
+new branch-local outputs. The canonical audit sheet and frozen inventories are
+the source for the earlier counts. See EXCLUSIONS.md §20 for the rule and the
+one user adjudication at the cutoff.
+
+`pipeline/artifacts/test_code_ratio/2026-12-12-retained-statistics-v1/` contains
+two filtered CSVs and a provenance summary with source and output hashes. The
+cut retains 5,837 of 10,922 production-labelled call sites. The corresponding
+filtered complete-case method frame has 4,517 of 7,642 methods in 353 repos.
+It has 189 methods with saved correspondence, 40 with identified automated
+runtime guardrails, and 105 with identified automated test-suite guardrails.
+These counts inherit the frozen source-review and detection limitations. The
+call-graph blast-radius rerun is tracked separately below.
+
 ### User instructions and decisions to preserve
 
 - Two arms: **test-suite guardrails** (pyMethods2Test correspondence plus
@@ -362,6 +379,17 @@ Regenerate: `py -3.14 -m pipeline.waterfall` (population + pending queues),
 `py -3.14 Applications/make_figures.py` (F1–F3 + `FIGURES.md`).
 
 ## Scope rules — settled, do not re-litigate
+
+**Pending blast-radius rerun (2026-12-12).** Once the new paper scope cuts are
+in place, reanalyze and rerun the pyan call-graph blast-radius check on the
+revised scope. Use the historical result in `METHODOLOGY.md` as the comparison
+baseline (700 analyzed repos with usable graphs, per-repo medians of 0.6% direct
+and 5.0% transitive). The requested repository-level measure is the fraction of
+repos with any detected LLM reach. Report the direct-or-transitive share over the
+revised analyzed frame and the downstream (one or more call-graph hops) share
+over repos with usable graphs. Count each repo once, require downstream paths
+to reach an in-scope framework call, and report graph coverage. Record the
+per-repo function medians separately for comparison with the historical check.
 
 1. **An agentic application is one that imports an agentic framework** (2026-08-27).
    A repo reaching a model only through a raw SDK (`openai`, `anthropic`, `ollama`,
