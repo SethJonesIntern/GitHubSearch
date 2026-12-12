@@ -201,9 +201,10 @@ def _names_written(nodes):
 
 
 class _Local:
-    def __init__(self, source, tree, parents, seed, call, scope):
+    def __init__(self, source, tree, parents, seed, call, scope, *, include_return_flow=False):
         self.source, self.tree, self.parents = source, tree, parents
         self.seed, self.call, self.scope = seed, call, scope
+        self.include_return_flow = include_return_flow
         self.env, self.symbols = {}, {}
         self.checks, self.routes, self.limitations = [], [], set()
         self.output_form = 'unassessed'
@@ -491,7 +492,9 @@ class _Local:
                 if node.value is self.seed or isinstance(node.value, ast.Await) and node.value.value is self.seed:
                     self.output_form = 'discarded'
             elif isinstance(node, ast.Return):
-                self.expr(node.value)
+                flow = self.expr(node.value)
+                if self.include_return_flow:
+                    self.sink(node, flow, 'returned_response', route=True)
                 if node.value is self.seed or isinstance(node.value, ast.Await) and node.value.value is self.seed:
                     self.output_form = 'returned_to_caller'
                     self.limit('caller_flow_unassessed')
@@ -607,7 +610,7 @@ class _Local:
                 isinstance(node, ast.Dict) and not node.keys)
 
 
-def analyze_source(source: str, calls: list[dict]) -> list[dict]:
+def analyze_source(source: str, calls: list[dict], *, include_return_flow: bool = False) -> list[dict]:
     calls = _unique_calls(calls)
     results = []
     try:
@@ -659,7 +662,8 @@ def analyze_source(source: str, calls: list[dict]) -> list[dict]:
             if isinstance(cursor, ast.ClassDef) and any(_terminal(b) in {'TestCase', 'IsolatedAsyncioTestCase'} for b in cursor.bases):
                 context.append('TestCase_class:' + cursor.name)
         result['source_test_context'] = sorted(context)
-        worker = _Local(source, tree, parents, seed, call, scope)
+        worker = _Local(source, tree, parents, seed, call, scope,
+                        include_return_flow=include_return_flow)
         # Only prior module-level imports/classes resolve global validation APIs.
         if not isinstance(scope, ast.Module):
             for statement in tree.body:

@@ -44,7 +44,13 @@ no Joern slice IDs. For a slice-based reassessment, trace the production respons
 binding to the returned value or observable effect. Trace the corresponding test
 value or observed effect to an assertion or equivalent test failure. Verify the
 connection across the production/test boundary in source, and record mocks,
-slice identifiers, and unresolved links. The slice-based reassessment has not run.
+slice identifiers, and unresolved links. The first bounded screen is
+`py -3.14 -B -m pipeline.llm_return_test_check`. It reports independently whether
+LLM output reaches a method return and whether the method return reaches a test
+failure condition. Saved Joern line co-membership supplements both signals. A
+smoke run on all 415 retained mappings found both signals on 16 mappings. That
+count does not establish that the test checks the response-derived part of the
+return. Side-effect testing remains outside this screen.
 
 ### User instructions and decisions to preserve
 

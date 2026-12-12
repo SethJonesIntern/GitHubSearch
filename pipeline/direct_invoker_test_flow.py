@@ -285,7 +285,7 @@ def _receiver_owner_conflict(tree, function, seed, target_qname, bindings):
             return None
     return None
 
-def analyze_saved_test(source: str, test_line: int, target_qname: str) -> dict:
+def analyze_saved_test(source: str, test_line: int, target_qname: str, *, include_call_use=False) -> dict:
     if (not isinstance(target_qname, str) or not target_qname
             or not target_qname.rsplit(".", 1)[-1].isidentifier()
             or any(not part or part in {".", ".."} for part in target_qname.split("."))
@@ -322,6 +322,12 @@ def analyze_saved_test(source: str, test_line: int, target_qname: str) -> dict:
         result.update(status="receiver_owner_mismatch", detail=conflict)
         result["limitations"].append("Explicit receiver-owner conflicts abstain; inheritance and actual dispatch are unresolved.")
         return result
+    if include_call_use:
+        parent = {child: node for node in ast.walk(function) for child in ast.iter_child_nodes(node)}
+        use = parent.get(seed)
+        if isinstance(use, ast.Await):
+            use = parent.get(use)
+        result.update(call_line=seed.lineno, call_result_discarded=isinstance(use, ast.Expr))
     env = {}
 
     def merge(parts):
