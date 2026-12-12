@@ -1,0 +1,31 @@
+{
+  "production_calls": 10922,
+  "calls_with_indexed_binding": 7655,
+  "assessed_calls": 6298,
+  "frame_methods": 7642,
+  "frame_with_binding": 5643,
+  "frame_assessed": 4626,
+  "frame_mark_counts": {
+    "output_check": 355,
+    "output_assertion": 32,
+    "rejection_branch": 53,
+    "alternate_return": 13
+  },
+  "frame_any_decision": 441,
+  "frame_candidate_methods": 98,
+  "frame_check_only": 343,
+  "frame_overlaps_previous": 42,
+  "previous_total": 86,
+  "production_mark_rows": {
+    "output_check": 539,
+    "output_assertion": 38,
+    "rejection_branch": 74,
+    "alternate_return": 17
+  },
+  "slice_status": {
+    "Unassessed: no direct result assignment.": 4296,
+    "assessed": 6298,
+    "Unassessed: slice variable is not the result binding.": 818
+  },
+  "detector_sha256": "7ad98a756be1ca811c28481e6344e1990827ee1439098bd426fe68d22c4255d1"
+}

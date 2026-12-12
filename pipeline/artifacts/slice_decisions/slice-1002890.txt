@@ -1,0 +1,31 @@
+Reading a saved slice | generate_overview | response
+Slice 1002890  |  Mode: bidirectional
+
+Slicing criterion: the variable response at source line 121.
+Read top to bottom. Numbers are original source lines; gaps are omitted lines.
+
+Line  Membership  Python source
+----  ----------  -------------
+  87  selected        async def generate_overview(
+ 106  selected            if not self.is_available:
+ 109  context             try:
+ 112  context                 user_prompt = build_user_prompt(query, search_context, result_count, unique_sessions)
+ 114  selected                response = await self._overview_agent.run(
+ 115  context                     [ChatMessage(role=Role.USER, text=user_prompt)]
+ 116  context                 )
+ 120  selected                if response.text:
+ 121  criterion*                  return response.text.strip()
+ 125  context             except Exception as e:
+
+* Line 121 is both the criterion and a selected line.
+Selected = the slicer included this line through its dependence graph.
+Context = additional original lines retained in the saved excerpt.
+
+Follow-up in the original method (outside the slice)
+ 123                          return ""
+
+The slice shows response being assigned, checked, and returned.
+Reading the original method shows the empty-string return when the check fails.
+
+Source: C:\Users\Seth\Documents\papers\GitHubSearch\pipeline\repos\aymenfurter_slidefinder\src\services\ai_overview\service.py
+Saved record: C:\Users\Seth\Documents\papers\GitHubSearch\pipeline\artifacts\slices\aymenfurter_slidefinder\programs.jsonl
