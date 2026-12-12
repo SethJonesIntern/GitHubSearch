@@ -1,5 +1,28 @@
 # Runtime output checks
 
+## Current slice-based rule (2026-12-12)
+
+Start with a saved Joern slice for the LLM response binding. The original source
+must connect the response or a tracked derived value to a test in production
+code and its runtime consequence. Count three detected forms.
+
+| Form | What the evidence must show |
+|---|---|
+| Rejection branch | A response-dependent condition selects an explicit rejection path. The saved detector recognizes a branch-local `raise`. |
+| Assert | A production `assert` checks the response or a response-derived value and raises if the check fails with assertions enabled. |
+| Change in return value | A response check changes what the method returns. The saved `alternate_return` rule recognizes a response-derived return on one path and a replacement on the other. Conditional transformations that keep both returns response-derived can escape this rule. |
+
+Use Joern-selected original lines for the condition. Follow up in original
+source for a consequence omitted from the excerpt. A condition with no recognized
+consequence stays a review lead. Count each call site or each method once in its
+respective analysis, even if it has several findings. Test assertions belong to
+the separate response-testing analysis.
+
+The retained-scope candidate results and evidence are in
+`pipeline/artifacts/test_code_ratio/2026-12-12-slice-runtime-guardrail-candidates-v1/summary.json`.
+
+## Historical output-check criteria
+
 The earlier detector looked for three explicit ways an application checks a generated result.
 
 | Check | Example |

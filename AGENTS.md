@@ -61,6 +61,16 @@ smoke run on all 415 retained mappings found both signals on 16 mappings. That
 count does not establish that the test checks the response-derived part of the
 return. Side-effect testing remains outside this screen.
 
+**Runtime guardrail detection (2026-12-12).** Use the Joern response slice and
+source follow-up to identify rejection branches, assertions, and changes in
+return values. The saved detector filters out predicates with no recognized
+consequence. The retained branch-followup run yields 65 candidate call sites
+out of 5,837 (3,299 assessed) and 58 candidate methods out of 4,517 (2,636
+assessed). The alternate-return rule can miss conditional transformations of
+the same response-derived value. See `specs/runtime-output-checks.md` and
+`pipeline/artifacts/test_code_ratio/2026-12-12-slice-runtime-guardrail-candidates-v1/summary.json`.
+The earlier source-reviewed results remain separate.
+
 ### User instructions and decisions to preserve
 
 - Two arms: **test-suite guardrails** (pyMethods2Test correspondence plus
