@@ -1,0 +1,5333 @@
+{
+  "summary": {
+    "frame": 400,
+    "statuses": {
+      "no_supported_caller": 253,
+      "caller_leads_only": 69,
+      "decorated_or_conditional_definition": 51,
+      "caller_slice_assessed": 27
+    },
+    "action_candidate_producers": 3
+  },
+  "records": {
+    "0ca_BoxPwnr/src/boxpwnr/core/llm_manager.py::1512::23": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_call_model",
+      "definition": 1503,
+      "return_line": 1512,
+      "other_return_lines": []
+    },
+    "0ca_BoxPwnr/src/boxpwnr/core/llm_manager.py::2321::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 2304,
+      "return_line": 2321,
+      "other_return_lines": []
+    },
+    "Agentic-AI-Coach_AgenticAICoach/confidence_language_coach/src/coach_confidence/orchestrator.py::38::11": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_confidence_coach_pipeline",
+      "definition": 6,
+      "return_line": 38,
+      "other_return_lines": []
+    },
+    "Agentic-AI-Coach_AgenticAICoach/feature_clarity_coach/crew.py::144::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 152,
+          "column": 15,
+          "caller": "run_core_problem_agent",
+          "caller_definition": 151,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 156,
+          "column": 15,
+          "caller": "run_core_value_agent",
+          "caller_definition": 155,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 160,
+          "column": 15,
+          "caller": "run_brainstorm_solution_agent",
+          "caller_definition": 159,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 164,
+          "column": 15,
+          "caller": "run_validate_agent",
+          "caller_definition": 163,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "run_agent",
+      "definition": 122,
+      "return_line": 144,
+      "other_return_lines": []
+    },
+    "Aggregate-Intellect_sherpa/src/sherpa_ai/actions/arxiv_search.py::103::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "refine",
+      "definition": 85,
+      "return_line": 103,
+      "other_return_lines": []
+    },
+    "Aggregate-Intellect_sherpa/src/sherpa_ai/actions/context_search.py::116::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "refine",
+      "definition": 98,
+      "return_line": 116,
+      "other_return_lines": []
+    },
+    "Aggregate-Intellect_sherpa/src/sherpa_ai/reflection.py::142::23": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "evaluate_action",
+      "definition": 100,
+      "return_line": 142,
+      "other_return_lines": [
+        124,
+        144
+      ]
+    },
+    "ArchAI-Labs_code_explainer/src/code_explainer/crew.py::221::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "process_in_batches",
+      "definition": 217,
+      "return_line": 221,
+      "other_return_lines": [
+        248
+      ]
+    },
+    "ArchAI-Labs_code_explainer/src/code_explainer/crew.py::267::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 248,
+          "column": 15,
+          "caller": "process_in_batches",
+          "caller_definition": 217,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "_aggregate_results",
+      "definition": 250,
+      "return_line": 267,
+      "other_return_lines": []
+    },
+    "AzulClaw_AzulClaw-Core/azul_backend/azul_brain/cortex/kernel_setup.py::322::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "stream_messages",
+      "definition": 320,
+      "return_line": 322,
+      "other_return_lines": []
+    },
+    "Chrisolande_Medical-Research-Assistant/medical_graph_rag/rag_chain.py::270::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 339,
+          "column": 27,
+          "caller": "_expand_context",
+          "caller_definition": 272,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "final_answer",
+          "slices": [
+            {
+              "slice_id": "83412",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_generate_fallback_answer",
+      "definition": 254,
+      "return_line": 270,
+      "other_return_lines": []
+    },
+    "Corpus-OS_corpusos/corpus_sdk/llm/framework_adapters/autogen.py::1533::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "__call__",
+      "definition": 1527,
+      "return_line": 1533,
+      "other_return_lines": []
+    },
+    "EPFLiGHT_mmore/src/mmore/privacy/agents/base.py::213::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 205,
+      "return_line": 213,
+      "other_return_lines": []
+    },
+    "EfficientContext_ContextPilot/contextpilot/retriever/mem0_retriever.py::208::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "add_memory",
+      "definition": 185,
+      "return_line": 208,
+      "other_return_lines": []
+    },
+    "EpicStaff_EpicStaff/src/crew/libraries/crewAI/src/crewai/crew.py::594::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_crew",
+      "definition": 593,
+      "return_line": 594,
+      "other_return_lines": []
+    },
+    "EpicStaff_EpicStaff/src/crew/libraries/mem0/embedchain/embedchain/llm/aws_bedrock.py::57::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 22,
+          "column": 19,
+          "caller": "get_llm_model_answer",
+          "caller_definition": 21,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "202055",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_get_answer",
+      "definition": 25,
+      "return_line": 57,
+      "other_return_lines": []
+    },
+    "EpicStaff_EpicStaff/src/crew/libraries/mem0/embedchain/embedchain/llm/base.py::195::15": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "access_search_and_get_results",
+      "definition": 178,
+      "return_line": 195
+    },
+    "EpicStaff_EpicStaff/src/crew/libraries/mem0/embedchain/embedchain/llm/huggingface.py::69::15": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_from_model",
+      "definition": 50,
+      "return_line": 69
+    },
+    "EpicStaff_EpicStaff/src/crew/libraries/mem0/embedchain/embedchain/llm/huggingface.py::80::15": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_from_endpoint",
+      "definition": 72,
+      "return_line": 80
+    },
+    "EpicStaff_EpicStaff/src/crew/libraries/mem0/embedchain/embedchain/llm/huggingface.py::99::15": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_from_pipeline",
+      "definition": 83,
+      "return_line": 99
+    },
+    "EpicStaff_EpicStaff/src/crew/libraries/mem0/embedchain/embedchain/llm/llama2.py::53::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "get_llm_model_answer",
+      "definition": 39,
+      "return_line": 53,
+      "other_return_lines": []
+    },
+    "EpicStaff_EpicStaff/src/crew/libraries/mem0/embedchain/embedchain/llm/ollama.py::54::15": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_get_answer",
+      "definition": 39,
+      "return_line": 54
+    },
+    "EpicStaff_EpicStaff/src/crew/libraries/mem0/embedchain/embedchain/llm/vllm.py::40::15": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_get_answer",
+      "definition": 24,
+      "return_line": 40
+    },
+    "EpicStaff_EpicStaff/src/crew/libraries/mem0/mem0/proxy/main.py::172::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 111,
+          "column": 32,
+          "caller": "create",
+          "caller_definition": 57,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "relevant_memories",
+          "slices": [
+            {
+              "slice_id": "204339",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_fetch_relevant_memories",
+      "definition": 168,
+      "return_line": 172,
+      "other_return_lines": []
+    },
+    "EpicStaff_EpicStaff/src/crew/utils/llm_wrapper.py::93::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "call",
+      "definition": 84,
+      "return_line": 93,
+      "other_return_lines": []
+    },
+    "EpicStaff_EpicStaff/src/knowledge/libraries/graphrag/graphrag/api/query.py::1221::17": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "multi_index_basic_search",
+      "definition": 1152,
+      "return_line": 1221
+    },
+    "EvoScientist_EvoScientist/EvoScientist/llm/openai_compat.py::39::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_generate",
+      "definition": 32,
+      "return_line": 39,
+      "other_return_lines": []
+    },
+    "EvoScientist_EvoScientist/EvoScientist/llm/openai_compat.py::54::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_agenerate",
+      "definition": 47,
+      "return_line": 54,
+      "other_return_lines": []
+    },
+    "EvoScientist_EvoScientist/EvoScientist/llm/patches.py::602::15": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_patched_generate",
+      "definition": 599,
+      "return_line": 602
+    },
+    "EvoScientist_EvoScientist/EvoScientist/llm/patches.py::613::25": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_patched_agenerate",
+      "definition": 610,
+      "return_line": 613
+    },
+    "FusionBrainLab_gigaevo-core/gigaevo/memory/storage/research.py::397::25": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 320,
+          "column": 25,
+          "caller": "research",
+          "caller_definition": 313,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "plan",
+          "slices": []
+        }
+      ],
+      "producer": "_plan",
+      "definition": 395,
+      "return_line": 397,
+      "other_return_lines": [
+        406
+      ]
+    },
+    "GetBindu_Bindu/examples/beginner/agno_notion_agent.py::108::11": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "handler",
+      "definition": 106,
+      "return_line": 108,
+      "other_return_lines": []
+    },
+    "GetBindu_Bindu/examples/beginner/beginner_zero_config_agent.py::50::11": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "handler",
+      "definition": 49,
+      "return_line": 50,
+      "other_return_lines": []
+    },
+    "GetBindu_Bindu/examples/cybersecurity-newsletter/cybersecurity_newsletter_agent.py::65::11": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "handler",
+      "definition": 64,
+      "return_line": 65,
+      "other_return_lines": []
+    },
+    "Gianthard-cyh_ValiRef/src/cli.py::309::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 318,
+          "column": 29,
+          "caller": "benchmark",
+          "caller_definition": 265,
+          "resolution": "lexical_direct",
+          "status": "await_not_verified"
+        }
+      ],
+      "producer": "run_benchmark",
+      "definition": 299,
+      "return_line": 309,
+      "other_return_lines": []
+    },
+    "Grigorij-Dudnik_Clean-Coder-AI/src/utilities/langgraph_common_functions.py::36::19": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 54,
+          "column": 15,
+          "caller": "call_model",
+          "caller_definition": 49,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "240039",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_get_llm_response",
+      "definition": 33,
+      "return_line": 36,
+      "other_return_lines": []
+    },
+    "Haohao-end_openagent/api/internal/core/workflow/workflow.py::247::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "stream",
+      "definition": 240,
+      "return_line": 247,
+      "other_return_lines": []
+    },
+    "Haohao-end_openagent/api/internal/service/public_agent_a2a_service.py::779::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 550,
+          "column": 23,
+          "caller": "send_message",
+          "caller_definition": 517,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "agent_result",
+          "slices": [
+            {
+              "slice_id": "254386",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_invoke_public_agent",
+      "definition": 738,
+      "return_line": 779,
+      "other_return_lines": []
+    },
+    "HimanshuMohanty-Git24_RakshaQuant/src/agents/market_regime.py::136::27": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "invoke_llm",
+      "definition": 129,
+      "return_line": 136
+    },
+    "HimanshuMohanty-Git24_RakshaQuant/src/agents/news_analyst.py::219::23": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "invoke_llm",
+      "definition": 218,
+      "return_line": 219
+    },
+    "HimanshuMohanty-Git24_RakshaQuant/src/agents/signal_validation.py::147::19": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "invoke_llm",
+      "definition": 145,
+      "return_line": 147
+    },
+    "HimanshuMohanty-Git24_RakshaQuant/src/agents/strategy_selection.py::122::19": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "invoke_llm",
+      "definition": 120,
+      "return_line": 122
+    },
+    "IABTechLab_seller-agent/src/ad_seller/flows/proposal_handling_flow.py::495::25": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 600,
+          "column": 27,
+          "caller": "run_crew_evaluation",
+          "caller_definition": 566,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "263498",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_run_crew_within_budget",
+      "definition": 486,
+      "return_line": 495,
+      "other_return_lines": [
+        503
+      ]
+    },
+    "IBM_ibm-watsonx-orchestrate-adk/packages/agentic-sdk/ibm_watsonx_orchestrate_sdk/langchain/chat_models.py::306::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 281,
+      "return_line": 306,
+      "other_return_lines": []
+    },
+    "IBM_ibm-watsonx-orchestrate-adk/packages/agentic-sdk/ibm_watsonx_orchestrate_sdk/langchain/chat_models.py::332::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 308,
+      "return_line": 332,
+      "other_return_lines": []
+    },
+    "IBM_ibm-watsonx-orchestrate-adk/packages/agentic-sdk/ibm_watsonx_orchestrate_sdk/langchain/chat_models.py::357::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "stream",
+      "definition": 334,
+      "return_line": 357,
+      "other_return_lines": []
+    },
+    "IBM_ibm-watsonx-orchestrate-adk/packages/agentic-sdk/ibm_watsonx_orchestrate_sdk/langchain/chat_models.py::411::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "batch",
+      "definition": 387,
+      "return_line": 411,
+      "other_return_lines": []
+    },
+    "IBM_ibm-watsonx-orchestrate-adk/packages/agentic-sdk/ibm_watsonx_orchestrate_sdk/langchain/chat_models.py::437::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "abatch",
+      "definition": 413,
+      "return_line": 437,
+      "other_return_lines": []
+    },
+    "IBM_oic-i-agentic-ai-tutorials/siri-watsonx-orchestrate/tools/web_search_expert.py::8::11": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "web_search_expert",
+      "definition": 5,
+      "return_line": 8
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/full_search.py::244::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 247,
+          "column": 15,
+          "caller": "__call__",
+          "caller_definition": 246,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "invoke",
+      "definition": 243,
+      "return_line": 244,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/full_search.py::247::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "__call__",
+      "definition": 246,
+      "return_line": 247,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_arxiv.py::497::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "search_by_author",
+      "definition": 477,
+      "return_line": 497,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_arxiv.py::523::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "search_by_category",
+      "definition": 503,
+      "return_line": 523,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_guardian.py::655::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "search_by_section",
+      "definition": 632,
+      "return_line": 655,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_guardian.py::689::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "get_recent_articles",
+      "definition": 662,
+      "return_line": 689,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_gutenberg.py::471::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "search_by_topic",
+      "definition": 458,
+      "return_line": 471,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_paperless.py::788::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "arun",
+      "definition": 782,
+      "return_line": 788,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_pubmed.py::1739::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "search_by_author",
+      "definition": 1719,
+      "return_line": 1739,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_pubmed.py::1765::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "search_by_journal",
+      "definition": 1745,
+      "return_line": 1765,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_pubmed.py::1795::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "search_recent",
+      "definition": 1771,
+      "return_line": 1795,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_pubmed.py::1828::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "advanced_search",
+      "definition": 1802,
+      "return_line": 1828,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_retriever.py::193::23": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "arun",
+      "definition": 174,
+      "return_line": 193,
+      "other_return_lines": [
+        204,
+        211
+      ]
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_searxng.py::720::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 718,
+      "return_line": 720,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_stackexchange.py::541::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "search_by_tag",
+      "definition": 527,
+      "return_line": 541,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_zenodo.py::388::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "search_datasets",
+      "definition": 375,
+      "return_line": 388,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/engines/search_engine_zenodo.py::405::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "search_software",
+      "definition": 392,
+      "return_line": 405,
+      "other_return_lines": []
+    },
+    "LearningCircuit_local-deep-research/src/local_deep_research/web_search_engines/search_engine_base.py::836::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 834,
+      "return_line": 836,
+      "other_return_lines": []
+    },
+    "NVIDIA-AI-Blueprints_aiq/mcp/src/aiq_mcp/workflow_runner.py::109::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "classify",
+      "definition": 94,
+      "return_line": 109,
+      "other_return_lines": []
+    },
+    "NVIDIA-AI-Blueprints_aiq/src/aiq_agent/agents/chat_researcher/register.py::240::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_run",
+      "definition": 237,
+      "return_line": 240,
+      "other_return_lines": []
+    },
+    "NVIDIA-AI-Blueprints_aiq/src/aiq_agent/agents/shallow_researcher/register.py::186::29": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_run",
+      "definition": 105,
+      "return_line": 186,
+      "other_return_lines": [
+        167
+      ]
+    },
+    "NVIDIA_NeMo-Agent-Toolkit/examples/dynamo_integration/latency_sensitivity_demo/src/latency_sensitivity_demo/workflow.py::124::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_research",
+      "definition": 119,
+      "return_line": 124,
+      "other_return_lines": []
+    },
+    "NVIDIA_NeMo-Agent-Toolkit/examples/dynamo_integration/latency_sensitivity_demo/src/latency_sensitivity_demo/workflow.py::166::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_lookup",
+      "definition": 161,
+      "return_line": 166,
+      "other_return_lines": []
+    },
+    "NVIDIA_NeMo-Agent-Toolkit/examples/dynamo_integration/latency_sensitivity_demo/src/latency_sensitivity_demo/workflow.py::210::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_check",
+      "definition": 205,
+      "return_line": 210,
+      "other_return_lines": []
+    },
+    "NVIDIA_NeMo-Agent-Toolkit/examples/dynamo_integration/latency_sensitivity_demo/src/latency_sensitivity_demo/workflow.py::256::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_analyze",
+      "definition": 251,
+      "return_line": 256,
+      "other_return_lines": []
+    },
+    "NVIDIA_NeMo-Agent-Toolkit/examples/dynamo_integration/latency_sensitivity_demo/src/latency_sensitivity_demo/workflow.py::294::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_draft",
+      "definition": 285,
+      "return_line": 294,
+      "other_return_lines": []
+    },
+    "NVIDIA_NeMo-Agent-Toolkit/examples/dynamo_integration/latency_sensitivity_demo/src/latency_sensitivity_demo/workflow.py::334::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_review",
+      "definition": 329,
+      "return_line": 334,
+      "other_return_lines": []
+    },
+    "NVIDIA_SkillSpector/src/skillspector/llm_utils.py::359::15": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 439,
+          "column": 15,
+          "caller": "chat_completion",
+          "caller_definition": 405,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "385512",
+              "findings": [
+                {
+                  "mark": "output_check",
+                  "detail": "output_check (line 440) | response [caller line 439, producer NVIDIA_SkillSpector/src/skillspector/llm_utils.py::359::15] | hasattr(response, 'text') | true: response [caller line 439, producer NVIDIA_SkillSpector/src/skillspector/llm_utils.py::359::15] -> return response.text [441] | false: return response.content or '' [442]"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "producer": "_invoke_with_usage",
+      "definition": 356,
+      "return_line": 359,
+      "other_return_lines": [
+        361,
+        364,
+        368,
+        369
+      ]
+    },
+    "NVIDIA_SkillSpector/src/skillspector/llm_utils.py::369::11": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 439,
+          "column": 15,
+          "caller": "chat_completion",
+          "caller_definition": 405,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "385512",
+              "findings": [
+                {
+                  "mark": "output_check",
+                  "detail": "output_check (line 440) | response [caller line 439, producer NVIDIA_SkillSpector/src/skillspector/llm_utils.py::369::11] | hasattr(response, 'text') | true: response [caller line 439, producer NVIDIA_SkillSpector/src/skillspector/llm_utils.py::369::11] -> return response.text [441] | false: return response.content or '' [442]"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "producer": "_invoke_with_usage",
+      "definition": 356,
+      "return_line": 369,
+      "other_return_lines": [
+        359,
+        361,
+        364,
+        368
+      ]
+    },
+    "NVIDIA_SkillSpector/src/skillspector/llm_utils.py::377::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_ainvoke_with_usage",
+      "definition": 372,
+      "return_line": 377,
+      "other_return_lines": [
+        379,
+        382,
+        386,
+        387
+      ]
+    },
+    "NVIDIA_SkillSpector/src/skillspector/llm_utils.py::387::17": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_ainvoke_with_usage",
+      "definition": 372,
+      "return_line": 387,
+      "other_return_lines": [
+        377,
+        379,
+        382,
+        386
+      ]
+    },
+    "NorthlandPositronics_Cogtrix/cogtrix_core/registry.py::176::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 175,
+      "return_line": 176,
+      "other_return_lines": []
+    },
+    "NousResearch_hermes-agent/plugins/memory/mem0/_backend.py::288::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "add",
+      "definition": 276,
+      "return_line": 288,
+      "other_return_lines": []
+    },
+    "NousResearch_hermes-agent/plugins/memory/mem0/_backend.py::72::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "add",
+      "definition": 60,
+      "return_line": 72,
+      "other_return_lines": []
+    },
+    "OpenDCAI_Mycel/core/runtime/agent.py::1409::25": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 1419,
+          "column": 31,
+          "caller": "invoke",
+          "caller_definition": 1396,
+          "resolution": "lexical_direct",
+          "status": "await_not_verified"
+        },
+        {
+          "line": 1417,
+          "column": 59,
+          "caller": "invoke",
+          "caller_definition": 1396,
+          "resolution": "lexical_direct",
+          "status": "await_not_verified"
+        }
+      ],
+      "producer": "_ainvoke",
+      "definition": 1408,
+      "return_line": 1409,
+      "other_return_lines": []
+    },
+    "OpenDCAI_Mycel/core/runtime/agent.py::1435::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 1424,
+      "return_line": 1435,
+      "other_return_lines": []
+    },
+    "OpenDCAI_OpenResearchFlow/backend/src/modules/idea2exp/extraction.py::260::19": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 312,
+          "column": 15,
+          "caller": "extract_experiment_design_from_text",
+          "caller_definition": 293,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "443882",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_invoke_llm_with_retry",
+      "definition": 251,
+      "return_line": 260,
+      "other_return_lines": []
+    },
+    "OpenDCAI_OpenResearchFlow/backend/src/modules/idea2exp/paper2exp_workflow.py::201::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 197,
+      "return_line": 201,
+      "other_return_lines": []
+    },
+    "OpenDCAI_OpenResearchFlow/backend/src/modules/idea2exp/workflow.py::454::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 452,
+      "return_line": 454,
+      "other_return_lines": []
+    },
+    "OpenDCAI_OpenResearchFlow/backend/src/modules/papercheck/workflow.py::214::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 212,
+      "return_line": 214,
+      "other_return_lines": []
+    },
+    "PostHog_posthog/ee/hogai/chat_agent/memory/nodes.py::110::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_query",
+      "definition": 106,
+      "return_line": 110,
+      "other_return_lines": []
+    },
+    "PostHog_posthog/ee/hogai/chat_agent/taxonomy/toolkit.py::764::19": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_run_actors_taxonomy_query",
+      "definition": 755,
+      "return_line": 764
+    },
+    "PostHog_posthog/ee/hogai/core/executable.py::83::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_run_with_context",
+      "definition": 81,
+      "return_line": 83,
+      "other_return_lines": []
+    },
+    "PostHog_posthog/ee/hogai/core/executable.py::87::25": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 76,
+          "column": 25,
+          "caller": "_execute",
+          "caller_definition": 74,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "_arun_with_context",
+      "definition": 85,
+      "return_line": 87,
+      "other_return_lines": []
+    },
+    "PostHog_posthog/ee/hogai/core/runner.py::258::21": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 256,
+      "return_line": 258
+    },
+    "PostHog_posthog/ee/hogai/core/title_generator/nodes.py::66::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 43,
+          "column": 27,
+          "caller": "run",
+          "caller_definition": 31,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 81,
+          "column": 19,
+          "caller": "_generate_title_and_topic",
+          "caller_definition": 68,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "_generate_title_only",
+      "definition": 60,
+      "return_line": 66,
+      "other_return_lines": []
+    },
+    "PostHog_posthog/ee/hogai/llm.py::234::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "generate",
+      "definition": 219,
+      "return_line": 234,
+      "other_return_lines": []
+    },
+    "PostHog_posthog/ee/hogai/llm.py::251::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "agenerate",
+      "definition": 236,
+      "return_line": 251,
+      "other_return_lines": []
+    },
+    "PostHog_posthog/ee/hogai/llm.py::318::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "generate",
+      "definition": 306,
+      "return_line": 318,
+      "other_return_lines": []
+    },
+    "PostHog_posthog/ee/hogai/llm.py::332::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "agenerate",
+      "definition": 320,
+      "return_line": 332,
+      "other_return_lines": []
+    },
+    "PostHog_posthog/ee/hogai/summarizers/chains.py::59::17": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "abatch_summarize_actions",
+      "definition": 21,
+      "return_line": 59,
+      "other_return_lines": []
+    },
+    "PrefectHQ_marvin/src/marvin/agents/actor.py::173::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 163,
+      "return_line": 173,
+      "other_return_lines": []
+    },
+    "PrefectHQ_marvin/src/marvin/agents/actor.py::207::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "say",
+      "definition": 200,
+      "return_line": 207,
+      "other_return_lines": []
+    },
+    "PrefectHQ_marvin/src/marvin/fns/run.py::107::11": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_tasks",
+      "definition": 100,
+      "return_line": 107,
+      "other_return_lines": []
+    },
+    "PrefectHQ_marvin/src/marvin/fns/run.py::154::11": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 144,
+      "return_line": 154,
+      "other_return_lines": []
+    },
+    "PurpleAILAB_Decepticon/packages/decepticon/decepticon/core/subagent_streaming.py::472::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 459,
+      "return_line": 472,
+      "other_return_lines": [
+        539,
+        540,
+        560,
+        573
+      ]
+    },
+    "PurpleAILAB_Decepticon/packages/decepticon/decepticon/core/subagent_streaming.py::593::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 575,
+      "return_line": 593,
+      "other_return_lines": [
+        666,
+        667,
+        685,
+        698
+      ]
+    },
+    "PyPilot-ai_PyPilot-ai/src/controlflow/agents/agent.py::246::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 223,
+      "return_line": 246,
+      "other_return_lines": []
+    },
+    "Rishabh-Bajpai_Chanakya-Local-Friend/apps/chanakya_conversation_layer/conversation_layer/services/orchestration_agent.py::152::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 124,
+          "column": 33,
+          "caller": "_run",
+          "caller_definition": 114,
+          "resolution": "dynamic_self_review",
+          "status": "await_not_verified"
+        },
+        {
+          "line": 134,
+          "column": 27,
+          "caller": "_run_async",
+          "caller_definition": 130,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "572730",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_run_a2a",
+      "definition": 145,
+      "return_line": 152,
+      "other_return_lines": []
+    },
+    "Rishabh-Bajpai_Chanakya-Local-Friend/apps/chanakya_conversation_layer/core_agent_app/services/core_agent.py::115::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 88,
+          "column": 41,
+          "caller": "respond",
+          "caller_definition": 86,
+          "resolution": "dynamic_self_review",
+          "status": "await_not_verified"
+        }
+      ],
+      "producer": "_run_agent",
+      "definition": 112,
+      "return_line": 115,
+      "other_return_lines": []
+    },
+    "Root-IO-Labs_open-agent-teams/benchmarks/llm_call.py::286::29": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 389,
+          "column": 12,
+          "caller": "main",
+          "caller_definition": 309,
+          "resolution": "lexical_direct",
+          "status": "await_not_verified"
+        }
+      ],
+      "producer": "_invoke_with_retries",
+      "definition": 264,
+      "return_line": 286,
+      "other_return_lines": [
+        287
+      ]
+    },
+    "Root-IO-Labs_open-agent-teams/benchmarks/llm_call.py::287::25": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 389,
+          "column": 12,
+          "caller": "main",
+          "caller_definition": 309,
+          "resolution": "lexical_direct",
+          "status": "await_not_verified"
+        }
+      ],
+      "producer": "_invoke_with_retries",
+      "definition": 264,
+      "return_line": 287,
+      "other_return_lines": [
+        286
+      ]
+    },
+    "Rvosy_Sakura/third_party/mem0/mem0/proxy/main.py::170::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 106,
+          "column": 32,
+          "caller": "create",
+          "caller_definition": 52,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "relevant_memories",
+          "slices": [
+            {
+              "slice_id": "586943",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_fetch_relevant_memories",
+      "definition": 166,
+      "return_line": 170,
+      "other_return_lines": []
+    },
+    "Rvosy_Sakura/third_party/mem0/mem0/vector_stores/valkey.py::374::19": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 457,
+          "column": 18,
+          "caller": "search",
+          "caller_definition": 423,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "results",
+          "slices": [
+            {
+              "slice_id": "587871",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_execute_search",
+      "definition": 359,
+      "return_line": 374,
+      "other_return_lines": []
+    },
+    "SarthakJariwala_sqlsaber/src/sqlsaber/agents/pydantic_ai_agent.py::230::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 214,
+      "return_line": 230,
+      "other_return_lines": []
+    },
+    "ScrapeGraphAI_Scrapegraph-ai/scrapegraphai/builders/graph_builder.py::134::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "build_graph",
+      "definition": 126,
+      "return_line": 134,
+      "other_return_lines": []
+    },
+    "ScrapeGraphAI_Scrapegraph-ai/scrapegraphai/nodes/generate_code_node.py::412::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 310,
+          "column": 32,
+          "caller": "semantic_comparison_loop",
+          "caller_definition": 298,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "comparison_result",
+          "slices": [
+            {
+              "slice_id": "601072",
+              "findings": [
+                {
+                  "mark": "output_check",
+                  "detail": "output_check (line 313) | comparison_result [caller line 310, producer ScrapeGraphAI_Scrapegraph-ai/scrapegraphai/nodes/generate_code_node.py::412::15] | comparison_result['are_semantically_equivalent'] | true: return state [315, source follow-up] | false: unresolved"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "producer": "semantic_comparison",
+      "definition": 362,
+      "return_line": 412,
+      "other_return_lines": [
+        378
+      ]
+    },
+    "ScrapeGraphAI_Scrapegraph-ai/scrapegraphai/utils/code_error_analysis.py::146::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "syntax_focused_analysis",
+      "definition": 106,
+      "return_line": 146,
+      "other_return_lines": []
+    },
+    "ScrapeGraphAI_Scrapegraph-ai/scrapegraphai/utils/code_error_analysis.py::199::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "execution_focused_analysis",
+      "definition": 159,
+      "return_line": 199,
+      "other_return_lines": []
+    },
+    "ScrapeGraphAI_Scrapegraph-ai/scrapegraphai/utils/code_error_analysis.py::260::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "validation_focused_analysis",
+      "definition": 214,
+      "return_line": 260,
+      "other_return_lines": []
+    },
+    "ScrapeGraphAI_Scrapegraph-ai/scrapegraphai/utils/code_error_analysis.py::324::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "semantic_focused_analysis",
+      "definition": 275,
+      "return_line": 324,
+      "other_return_lines": []
+    },
+    "ScrapeGraphAI_Scrapegraph-ai/scrapegraphai/utils/code_error_correction.py::127::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "syntax_focused_code_generation",
+      "definition": 86,
+      "return_line": 127,
+      "other_return_lines": []
+    },
+    "ScrapeGraphAI_Scrapegraph-ai/scrapegraphai/utils/code_error_correction.py::180::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "execution_focused_code_generation",
+      "definition": 139,
+      "return_line": 180,
+      "other_return_lines": []
+    },
+    "ScrapeGraphAI_Scrapegraph-ai/scrapegraphai/utils/code_error_correction.py::235::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "validation_focused_code_generation",
+      "definition": 192,
+      "return_line": 235,
+      "other_return_lines": []
+    },
+    "ScrapeGraphAI_Scrapegraph-ai/scrapegraphai/utils/code_error_correction.py::301::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "semantic_focused_code_generation",
+      "definition": 251,
+      "return_line": 301,
+      "other_return_lines": []
+    },
+    "TencentBlueKing_bk-aidev-agent/src/agent/aidev_agent/core/tools/a2a_tools/agent_tool.py::222::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "arun",
+      "definition": 206,
+      "return_line": 222,
+      "other_return_lines": []
+    },
+    "TencentBlueKing_bk-aidev-agent/src/agent/aidev_agent/services/agent/chat.py::877::33": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_ainvoke_with_cleanup",
+      "definition": 875,
+      "return_line": 877
+    },
+    "The-School-of-AI_Arcturus/memory/mem0_store.py::57::23": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "search",
+      "definition": 52,
+      "return_line": 57,
+      "other_return_lines": [
+        62
+      ]
+    },
+    "Trampoline-AI_predict-rlm/src/codex-lm/dspy_codex_lm/lm.py::1299::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "forward",
+      "definition": 1297,
+      "return_line": 1299,
+      "other_return_lines": [
+        1362,
+        1364
+      ]
+    },
+    "Trampoline-AI_predict-rlm/src/codex-lm/dspy_codex_lm/lm.py::1362::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "forward",
+      "definition": 1297,
+      "return_line": 1362,
+      "other_return_lines": [
+        1299,
+        1364
+      ]
+    },
+    "Trampoline-AI_predict-rlm/src/codex-lm/dspy_codex_lm/lm.py::1368::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "aforward",
+      "definition": 1366,
+      "return_line": 1368,
+      "other_return_lines": [
+        1438,
+        1444
+      ]
+    },
+    "Trampoline-AI_predict-rlm/src/codex-lm/dspy_codex_lm/lm.py::1438::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "aforward",
+      "definition": 1366,
+      "return_line": 1438,
+      "other_return_lines": [
+        1368,
+        1444
+      ]
+    },
+    "Trampoline-AI_predict-rlm/src/rlm_gepa/runtime/lm_config.py::78::19": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 83,
+          "column": 15,
+          "caller": "forward",
+          "caller_definition": 82,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "_forward_with_rate_limit_retry",
+      "definition": 69,
+      "return_line": 78,
+      "other_return_lines": []
+    },
+    "VirtualPatientEngine_AIAgents4Pharma/aiagents4pharma/talk2biomodels/tools/custom_plotter.py::74::11": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 147,
+          "column": 18,
+          "caller": "_run",
+          "caller_definition": 108,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "results",
+          "slices": [
+            {
+              "slice_id": "767361",
+              "findings": [
+                {
+                  "mark": "rejection_branch",
+                  "detail": "rejection_branch (condition 149, action 150) | results [caller line 147, producer VirtualPatientEngine_AIAgents4Pharma/aiagents4pharma/talk2biomodels/tools/custom_plotter.py::74::11] | results.relevant_species is None | true: raise ValueError('No species found in the simulation results                              that matches the user prompt.') [150, source follow-up] | false: unresolved"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "producer": "extract_relevant_species",
+      "definition": 25,
+      "return_line": 74,
+      "other_return_lines": []
+    },
+    "Wh1isper_ya-mono/packages/ya-agent-sdk/ya_agent_sdk/toolsets/core/document/office.py::63::17": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 136,
+          "column": 18,
+          "caller": "call",
+          "caller_definition": 86,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 138,
+          "column": 18,
+          "caller": "call",
+          "caller_definition": 86,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 143,
+          "column": 31,
+          "caller": "call",
+          "caller_definition": 86,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "769705",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 170,
+          "column": 36,
+          "caller": "call",
+          "caller_definition": 86,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "image_names",
+          "slices": [
+            {
+              "slice_id": "769693",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 172,
+          "column": 38,
+          "caller": "call",
+          "caller_definition": 86,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "img_bytes",
+          "slices": [
+            {
+              "slice_id": "769694",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_run_in_threadpool",
+      "definition": 61,
+      "return_line": 63,
+      "other_return_lines": []
+    },
+    "Wh1isper_ya-mono/packages/ya-agent-sdk/ya_agent_sdk/toolsets/core/document/pdf.py::97::17": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 175,
+          "column": 18,
+          "caller": "call",
+          "caller_definition": 120,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 177,
+          "column": 18,
+          "caller": "call",
+          "caller_definition": 120,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 186,
+          "column": 36,
+          "caller": "call",
+          "caller_definition": 120,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "total_pages",
+          "slices": [
+            {
+              "slice_id": "769747",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 200,
+          "column": 32,
+          "caller": "call",
+          "caller_definition": 120,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "content",
+          "slices": [
+            {
+              "slice_id": "769716",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 232,
+          "column": 36,
+          "caller": "call",
+          "caller_definition": 120,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "image_names",
+          "slices": [
+            {
+              "slice_id": "769726",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 234,
+          "column": 38,
+          "caller": "call",
+          "caller_definition": 120,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "img_bytes",
+          "slices": [
+            {
+              "slice_id": "769727",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_run_in_threadpool",
+      "definition": 95,
+      "return_line": 97,
+      "other_return_lines": []
+    },
+    "Wh1isper_ya-mono/packages/ya-agent-sdk/ya_agent_sdk/utils.py::122::17": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 208,
+          "column": 17,
+          "caller": "compress_image_data",
+          "caller_definition": 180,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 345,
+          "column": 17,
+          "caller": "split_image_data",
+          "caller_definition": 325,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "run_in_threadpool",
+      "definition": 119,
+      "return_line": 122,
+      "other_return_lines": []
+    },
+    "Yanyutin753_LambChat/src/agents/core/recommendations.py::469::25": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 515,
+          "column": 25,
+          "caller": "generate_recommend_questions",
+          "caller_definition": 481,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "804416",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_ainvoke_with_retry",
+      "definition": 459,
+      "return_line": 469,
+      "other_return_lines": []
+    },
+    "Yanyutin753_LambChat/src/infra/tool/image_analysis_tool.py::291::25": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 362,
+          "column": 25,
+          "caller": "image_analyze",
+          "caller_definition": 312,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "814954",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_call_with_retries",
+      "definition": 284,
+      "return_line": 291,
+      "other_return_lines": []
+    },
+    "agencyenterprise_draft-detective/lib/agents/batched_reference_matcher.py::141::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "match_batch",
+      "definition": 131,
+      "return_line": 141,
+      "other_return_lines": []
+    },
+    "agencyenterprise_draft-detective/lib/workflows/citation_detection/nodes/detect_citations.py::127::17": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_detect_batch_citations",
+      "definition": 111,
+      "return_line": 127,
+      "other_return_lines": []
+    },
+    "agentguard-ai_tealtiger/examples/haystack-governance/main.py::406::11": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 444,
+          "column": 4,
+          "caller": "main",
+          "caller_definition": 427,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 432,
+          "column": 51,
+          "caller": "main",
+          "caller_definition": 427,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 433,
+          "column": 49,
+          "caller": "main",
+          "caller_definition": 427,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 440,
+          "column": 8,
+          "caller": "main",
+          "caller_definition": 427,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 448,
+          "column": 8,
+          "caller": "main",
+          "caller_definition": 427,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "run_query",
+      "definition": 404,
+      "return_line": 406,
+      "other_return_lines": []
+    },
+    "agentguard-ai_tealtiger/packages/pydanticai-tealtiger/src/pydanticai_tealtiger/agent.py::104::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_sync",
+      "definition": 100,
+      "return_line": 104,
+      "other_return_lines": []
+    },
+    "agentguard-ai_tealtiger/packages/pydanticai-tealtiger/src/pydanticai_tealtiger/agent.py::98::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 94,
+      "return_line": 98,
+      "other_return_lines": []
+    },
+    "agentscope-ai_agentscope/src/agentscope/middleware/_longterm_memory/_mem0/_middleware.py::569::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 621,
+          "column": 23,
+          "caller": "_async_add_with_fallback",
+          "caller_definition": 571,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "829749",
+              "findings": [
+                {
+                  "mark": "output_check",
+                  "detail": "output_check (line 626) | result [caller line 621, producer agentscope-ai_agentscope/src/agentscope/middleware/_longterm_memory/_mem0/_middleware.py::569::21] | _mem0_extracted_anything(result) | true: result [caller line 621, producer agentscope-ai_agentscope/src/agentscope/middleware/_longterm_memory/_mem0/_middleware.py::569::21] -> return result [627] | false: return await self._async_add([{'role': 'user', 'content': text, 'name': 'user'}], user_id=user_id, agent_id=agent_id, infer=False) [632, source follow-up]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "line": 632,
+          "column": 21,
+          "caller": "_async_add_with_fallback",
+          "caller_definition": 571,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 697,
+          "column": 22,
+          "caller": "_dispatch_write",
+          "caller_definition": 668,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "_async_add",
+      "definition": 536,
+      "return_line": 569,
+      "other_return_lines": []
+    },
+    "ai-christianson_RA.Aid/ra_aid/fallback_handler.py::379::19": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 313,
+          "column": 31,
+          "caller": "invoke_fallback",
+          "caller_definition": 286,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "tool_call_result",
+          "slices": [
+            {
+              "slice_id": "934451",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "invoke_prompt_tool_call",
+      "definition": 363,
+      "return_line": 379,
+      "other_return_lines": [
+        384
+      ]
+    },
+    "ai-christianson_RA.Aid/ra_aid/fallback_handler.py::384::19": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 313,
+          "column": 31,
+          "caller": "invoke_fallback",
+          "caller_definition": 286,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "tool_call_result",
+          "slices": [
+            {
+              "slice_id": "934451",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "invoke_prompt_tool_call",
+      "definition": 363,
+      "return_line": 384,
+      "other_return_lines": [
+        379
+      ]
+    },
+    "ai-forever_giga_agent/backend/giga_agent/core/agent/tool_invoke.py::56::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke_inner_tool",
+      "definition": 40,
+      "return_line": 56,
+      "other_return_lines": [
+        63,
+        64
+      ]
+    },
+    "ai-forever_giga_agent/backend/giga_agent/modules/subagents_legacy/agents/lean_canvas/__init__.py::114::17": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 119,
+          "column": 35,
+          "caller": "customer_segments",
+          "caller_definition": 117,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 124,
+          "column": 29,
+          "caller": "problem",
+          "caller_definition": 123,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 129,
+          "column": 42,
+          "caller": "unique_value_proposition",
+          "caller_definition": 127,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 139,
+          "column": 26,
+          "caller": "solution",
+          "caller_definition": 137,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 149,
+          "column": 26,
+          "caller": "channels",
+          "caller_definition": 147,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 159,
+          "column": 33,
+          "caller": "revenue_streams",
+          "caller_definition": 157,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 169,
+          "column": 32,
+          "caller": "cost_structure",
+          "caller_definition": 167,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 177,
+          "column": 29,
+          "caller": "key_metrics",
+          "caller_definition": 175,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 187,
+          "column": 34,
+          "caller": "unfair_advantage",
+          "caller_definition": 185,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "ask_llm",
+      "definition": 89,
+      "return_line": 114,
+      "other_return_lines": []
+    },
+    "ai-forever_giga_agent/backend/giga_agent/modules/subagents_legacy/runtime.py::191::17": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke_subgraph_cli",
+      "definition": 171,
+      "return_line": 191,
+      "other_return_lines": []
+    },
+    "aivrar_portable-hermes-agent/plugins/memory/mem0/_backend.py::216::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "add",
+      "definition": 204,
+      "return_line": 216,
+      "other_return_lines": []
+    },
+    "aivrar_portable-hermes-agent/plugins/memory/mem0/_backend.py::82::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "add",
+      "definition": 70,
+      "return_line": 82,
+      "other_return_lines": []
+    },
+    "alibaba_loongsuite-python/examples/ecommerce-customer-service/workflow.py::288::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 284,
+      "return_line": 288,
+      "other_return_lines": []
+    },
+    "allenai_agent-baselines/agent_baselines/solvers/datavoyager/dv_core/agent.py::441::27": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "fn_in_context",
+      "definition": 439,
+      "return_line": 441
+    },
+    "amazon-science_CodeAssistBench/tools/src/strands_tools/mem0_memory.py::324::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "store_memory",
+      "definition": 312,
+      "return_line": 324,
+      "other_return_lines": []
+    },
+    "amazon-science_CodeAssistBench/tools/src/strands_tools/mem0_memory.py::342::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "search_memories",
+      "definition": 337,
+      "return_line": 342,
+      "other_return_lines": []
+    },
+    "anchorco_anchor-sdk/python-sdk/src/anchor/integrations/mem0.py::216::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "search",
+      "definition": 185,
+      "return_line": 216,
+      "other_return_lines": []
+    },
+    "apache_burr/burr/integrations/haystack.py::260::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 231,
+      "return_line": 260,
+      "other_return_lines": []
+    },
+    "arm_metis/src/metis/engine/llm_runner.py::331::11": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke_langchain_json_prompt_with_retry",
+      "definition": 309,
+      "return_line": 331,
+      "other_return_lines": []
+    },
+    "arm_metis/src/metis/engine/nodes/simple_llm_review/graph.py::209::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_invoke_review_model",
+      "definition": 207,
+      "return_line": 209,
+      "other_return_lines": []
+    },
+    "arm_metis/src/metis/engine/nodes/triage/workflow/workflow.py::91::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 65,
+          "column": 19,
+          "caller": "_invoke_triage_model",
+          "caller_definition": 64,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "decision",
+          "slices": [
+            {
+              "slice_id": "993755",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 73,
+          "column": 23,
+          "caller": "_invoke_triage_model",
+          "caller_definition": 64,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "decision",
+          "slices": [
+            {
+              "slice_id": "993755",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_invoke_triage_model_once",
+      "definition": 82,
+      "return_line": 91,
+      "other_return_lines": []
+    },
+    "awslabs_threat-designer/backend/threat_designer/workflow_flows.py::109::11": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "dynamic_tool_node",
+      "definition": 105,
+      "return_line": 109,
+      "other_return_lines": []
+    },
+    "awslabs_threat-designer/backend/threat_designer/workflow_threats.py::232::11": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "dynamic_tool_node",
+      "definition": 228,
+      "return_line": 232,
+      "other_return_lines": []
+    },
+    "awslabs_threat-designer/backend/threat_designer/workflow_version.py::80::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 77,
+      "return_line": 80,
+      "other_return_lines": []
+    },
+    "awslabs_threat-designer/backend/threat_designer/workflow_version.py::85::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 82,
+      "return_line": 85,
+      "other_return_lines": []
+    },
+    "beatwad_LinkedIn-AI-Job-Applier-Ultimate/src/llm/llm_manager.py::382::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 372,
+      "return_line": 382,
+      "other_return_lines": []
+    },
+    "beatwad_LinkedIn-AI-Job-Applier-Ultimate/src/llm/llm_manager.py::996::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "generate_resume_text",
+      "definition": 992,
+      "return_line": 996,
+      "other_return_lines": []
+    },
+    "bmigette_BA2TradePlatform/ba2_trade_platform/thirdparties/TradingAgents/tradingagents/db_storage.py::462::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "__call__",
+      "definition": 447,
+      "return_line": 462,
+      "other_return_lines": [
+        535
+      ]
+    },
+    "brevia-ai_brevia/brevia/tasks/text_analysis.py::139::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 82,
+          "column": 17,
+          "caller": "perform_task",
+          "caller_definition": 76,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": []
+        }
+      ],
+      "producer": "run_summarize_chain",
+      "definition": 119,
+      "return_line": 139,
+      "other_return_lines": []
+    },
+    "brevia-ai_brevia/brevia/tasks/text_analysis.py::207::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 162,
+          "column": 17,
+          "caller": "perform_task",
+          "caller_definition": 157,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "1058125",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "run_refine_chain",
+      "definition": 189,
+      "return_line": 207,
+      "other_return_lines": []
+    },
+    "bvcyber_Cyber-AutoAgent-ng/src/modules/tools/memory.py::1001::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 1294,
+          "column": 29,
+          "caller": "store_plan",
+          "caller_definition": 1190,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "previous_plans",
+          "slices": [
+            {
+              "slice_id": "1060681",
+              "findings": [
+                {
+                  "mark": "output_check",
+                  "detail": "output_check (line 1297) | previous_plans [caller line 1294, producer bvcyber_Cyber-AutoAgent-ng/src/modules/tools/memory.py::1001::15] | isinstance(previous_plans, list) | true: unresolved | false: unresolved"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "producer": "search_memories",
+      "definition": 989,
+      "return_line": 1001,
+      "other_return_lines": []
+    },
+    "bytedance_deer-flow/backend/packages/harness/deerflow/subagents/executor.py::357::11": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 1067,
+          "column": 21,
+          "caller": "_execute_in_isolated_loop",
+          "caller_definition": 1055,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "future",
+          "slices": []
+        },
+        {
+          "line": 1173,
+          "column": 35,
+          "caller": "run_task",
+          "caller_definition": 1164,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "execution_future",
+          "slices": []
+        }
+      ],
+      "producer": "_submit_to_isolated_loop_in_context",
+      "definition": 352,
+      "return_line": 357,
+      "other_return_lines": []
+    },
+    "codeligence_dev-agents/src/core/agents/safe_runner.py::110::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_agent_safely",
+      "definition": 50,
+      "return_line": 110,
+      "other_return_lines": [
+        88
+      ]
+    },
+    "codeligence_dev-agents/src/core/agents/safe_runner.py::88::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_agent_safely",
+      "definition": 50,
+      "return_line": 88,
+      "other_return_lines": [
+        110
+      ]
+    },
+    "codemie-ai_codemie/src/codemie/chains/pure_chat_chain.py::77::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "generate",
+      "definition": 76,
+      "return_line": 77,
+      "other_return_lines": []
+    },
+    "codemie-ai_codemie/src/codemie/workflows/assistant_generator/nodes/validation/base_validation_node.py::105::15": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_invoke_llm",
+      "definition": 95,
+      "return_line": 105
+    },
+    "codemie-ai_codemie/src/codemie/workflows/nodes/supervisor_node.py::91::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "execute",
+      "definition": 77,
+      "return_line": 91,
+      "other_return_lines": []
+    },
+    "codemie-ai_codemie/src/codemie/workflows/workflow.py::930::19": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 898,
+          "column": 34,
+          "caller": "_execute_workflow_stream",
+          "caller_definition": 837,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "consumer_future",
+          "slices": []
+        }
+      ],
+      "producer": "_start_thought_consumer_if_enabled",
+      "definition": 927,
+      "return_line": 930,
+      "other_return_lines": [
+        931
+      ]
+    },
+    "codemie-ai_codemie/src/codemie/workflows/workflow_generator/workflow.py::104::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 103,
+      "return_line": 104,
+      "other_return_lines": []
+    },
+    "codemie-ai_codemie/src/codemie/workflows/workflow_generator/workflow_refiner.py::101::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 100,
+      "return_line": 101,
+      "other_return_lines": []
+    },
+    "codemie-ai_codemie/src/codemie_tools/research/tools.py::248::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "execute",
+      "definition": 247,
+      "return_line": 248,
+      "other_return_lines": []
+    },
+    "crestalnetwork_intentkit/intentkit/tools/aave_v3/utils.py::27::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "get_decimals",
+      "definition": 17,
+      "return_line": 27,
+      "other_return_lines": [
+        21,
+        29
+      ]
+    },
+    "crestalnetwork_intentkit/intentkit/tools/aave_v3/utils.py::42::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "get_token_symbol",
+      "definition": 32,
+      "return_line": 42,
+      "other_return_lines": [
+        36,
+        44
+      ]
+    },
+    "crestalnetwork_intentkit/intentkit/tools/aerodrome/utils.py::41::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "get_decimals",
+      "definition": 32,
+      "return_line": 41,
+      "other_return_lines": [
+        35,
+        43
+      ]
+    },
+    "crestalnetwork_intentkit/intentkit/tools/aerodrome/utils.py::64::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "get_token_symbol",
+      "definition": 46,
+      "return_line": 64,
+      "other_return_lines": [
+        49,
+        66
+      ]
+    },
+    "crestalnetwork_intentkit/intentkit/tools/pancakeswap/utils.py::35::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "get_decimals",
+      "definition": 25,
+      "return_line": 35,
+      "other_return_lines": [
+        29,
+        37
+      ]
+    },
+    "crestalnetwork_intentkit/intentkit/tools/pancakeswap/utils.py::59::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "get_token_symbol",
+      "definition": 40,
+      "return_line": 59,
+      "other_return_lines": [
+        44,
+        61
+      ]
+    },
+    "crestalnetwork_intentkit/intentkit/tools/uniswap/utils.py::36::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "get_decimals",
+      "definition": 26,
+      "return_line": 36,
+      "other_return_lines": [
+        30,
+        38
+      ]
+    },
+    "crestalnetwork_intentkit/intentkit/tools/uniswap/utils.py::60::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "get_token_symbol",
+      "definition": 41,
+      "return_line": 60,
+      "other_return_lines": [
+        45,
+        62
+      ]
+    },
+    "datarobot-oss_datarobot-genai/src/datarobot_genai/langgraph/mcp.py::52::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_invoke_inner",
+      "definition": 46,
+      "return_line": 52,
+      "other_return_lines": [
+        51,
+        58,
+        59
+      ]
+    },
+    "datawhalechina_vibe-blog/backend/services/blog_generator/blog_service.py::179::23": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_invoke",
+      "definition": 178,
+      "return_line": 179
+    },
+    "datawhalechina_vibe-blog/backend/services/blog_generator/blog_service.py::437::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "generate_sync",
+      "definition": 416,
+      "return_line": 437,
+      "other_return_lines": []
+    },
+    "daxa-ai_pebblo/pebblo_saferetriever/langchain/identity-rag/googledrive-qdrant/pebblo_identity_rag.py::87::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ask",
+      "definition": 79,
+      "return_line": 87,
+      "other_return_lines": []
+    },
+    "daxa-ai_pebblo/pebblo_saferetriever/langchain/pebblo-saferag/google-qdrant-hf-groq/pebblo_opensource_saferag.py::245::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ask",
+      "definition": 201,
+      "return_line": 245,
+      "other_return_lines": []
+    },
+    "daxa-ai_pebblo/pebblo_saferetriever/langchain/pebblo-saferag/googledrive-pinecone/pebblo_saferag.py::155::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ask",
+      "definition": 125,
+      "return_line": 155,
+      "other_return_lines": []
+    },
+    "daxa-ai_pebblo/pebblo_saferetriever/langchain/pebblo-saferag/googledrive-qdrant/pebblo_saferag.py::132::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ask",
+      "definition": 105,
+      "return_line": 132,
+      "other_return_lines": []
+    },
+    "daxa-ai_pebblo/pebblo_saferetriever/langchain/pebblo-saferag/sharepoint-postgres/pebblo_saferag.py::158::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ask",
+      "definition": 125,
+      "return_line": 158,
+      "other_return_lines": []
+    },
+    "daxa-ai_pebblo/pebblo_saferetriever/langchain/pebblo-saferag/sharepoint-qdrant/pebblo_saferag.py::128::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ask",
+      "definition": 95,
+      "return_line": 128,
+      "other_return_lines": []
+    },
+    "daxa-ai_pebblo/pebblo_saferetriever/langchain/semantic-rag/googledrive-qdrant/pebblo_semantic_rag.py::118::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ask",
+      "definition": 101,
+      "return_line": 118,
+      "other_return_lines": []
+    },
+    "deepset-ai_hayhooks/src/hayhooks/server/pipelines/streaming.py::402::15": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 431,
+          "column": 17,
+          "caller": "_execute_pipeline_in_thread",
+          "caller_definition": 411,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "1422132",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_execute_pipeline_sync",
+      "definition": 388,
+      "return_line": 402,
+      "other_return_lines": [
+        408
+      ]
+    },
+    "deepset-ai_hayhooks/src/hayhooks/server/pipelines/streaming.py::408::11": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 431,
+          "column": 17,
+          "caller": "_execute_pipeline_in_thread",
+          "caller_definition": 411,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "1422132",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_execute_pipeline_sync",
+      "definition": 388,
+      "return_line": 408,
+      "other_return_lines": [
+        402
+      ]
+    },
+    "deepset-ai_hayhooks/src/hayhooks/server/utils/yaml_pipeline_wrapper.py::122::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_api_async",
+      "definition": 108,
+      "return_line": 122,
+      "other_return_lines": []
+    },
+    "deepset-ai_haystack-core-integrations/integrations/anthropic/src/haystack_integrations/components/generators/anthropic/chat/foundry_chat_generator.py::242::15": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "run",
+      "definition": 219,
+      "return_line": 242
+    },
+    "deepset-ai_haystack-core-integrations/integrations/anthropic/src/haystack_integrations/components/generators/anthropic/chat/foundry_chat_generator.py::270::21": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "run_async",
+      "definition": 247,
+      "return_line": 270
+    },
+    "deepset-ai_haystack-core-integrations/integrations/faiss/src/haystack_integrations/components/retrievers/faiss/embedding_retriever.py::156::15": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "run_async",
+      "definition": 136,
+      "return_line": 156
+    },
+    "deepset-ai_haystack-core-integrations/integrations/mirage/src/haystack_integrations/tools/mirage/shell_tool.py::193::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_invoke",
+      "definition": 190,
+      "return_line": 193,
+      "other_return_lines": []
+    },
+    "depalmar_ai_for_the_win/labs/lab16-threat-intel-agent/solution/main.py::936::11": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 987,
+          "column": 17,
+          "caller": "main",
+          "caller_definition": 944,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "1433261",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "investigate_incident",
+      "definition": 909,
+      "return_line": 936,
+      "other_return_lines": []
+    },
+    "depalmar_ai_for_the_win/labs/lab16-threat-intel-agent/starter/agent.py::415::11": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "investigate_incident",
+      "definition": 373,
+      "return_line": 415,
+      "other_return_lines": []
+    },
+    "drussell23_JARVIS/backend/autonomy/autonomous_agent.py::966::17": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_autonomous",
+      "definition": 961,
+      "return_line": 966,
+      "other_return_lines": []
+    },
+    "drussell23_JARVIS/backend/autonomy/langgraph_engine.py::1548::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "resume_from_checkpoint",
+      "definition": 1529,
+      "return_line": 1548,
+      "other_return_lines": []
+    },
+    "dunetrace_dunetrace/packages/sdk-py/dunetrace/integrations/autogen.py::140::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "create_stream",
+      "definition": 139,
+      "return_line": 140,
+      "other_return_lines": []
+    },
+    "emanueleielo_ciana-parrot/src/tools/model_router.py::139::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_route_and_invoke",
+      "definition": 127,
+      "return_line": 139,
+      "other_return_lines": []
+    },
+    "endomorphosis_ipfs_kit_py/ipfs_kit_py/mcp/ai/framework_integration.py::487::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_chain",
+      "definition": 469,
+      "return_line": 487,
+      "other_return_lines": []
+    },
+    "epam_statgpt-backend/statgpt/app/chains/data_query/query_builder/misc/group_expander_chain.py::142::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 117,
+          "column": 24,
+          "caller": "_parse_response",
+          "caller_definition": 72,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "res",
+          "slices": [
+            {
+              "slice_id": "1488193",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "run_fallback",
+      "definition": 123,
+      "return_line": 142,
+      "other_return_lines": []
+    },
+    "epam_statgpt-backend/statgpt/app/chains/main.py::97::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_main_chain",
+      "definition": 79,
+      "return_line": 97,
+      "other_return_lines": [
+        93
+      ]
+    },
+    "epam_statgpt-backend/statgpt/common/hybrid_indexer/indexer.py::309::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_resolve",
+      "definition": 304,
+      "return_line": 309,
+      "other_return_lines": [
+        308
+      ]
+    },
+    "ericjiang18_Agent-Q-Mix/agent_baseline/agent-framework/python/packages/azurefunctions/agent_framework_azurefunctions/_workflow.py::295::11": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 838,
+          "column": 15,
+          "caller": "_prepare_all_tasks",
+          "caller_definition": 779,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "task",
+          "slices": []
+        },
+        {
+          "line": 682,
+          "column": 19,
+          "caller": "run_workflow_orchestrator",
+          "caller_definition": 604,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "task",
+          "slices": []
+        }
+      ],
+      "producer": "_prepare_agent_task",
+      "definition": 274,
+      "return_line": 295,
+      "other_return_lines": []
+    },
+    "ericjiang18_Agent-Q-Mix/agent_baseline/autogen/python/packages/autogen-agentchat/src/autogen_agentchat/agents/_message_filter_agent.py::175::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "on_messages",
+      "definition": 169,
+      "return_line": 175,
+      "other_return_lines": []
+    },
+    "ericjiang18_Agent-Q-Mix/agent_baseline/autogen/python/packages/autogen-ext/src/autogen_ext/experimental/task_centric_memory/utils/chat_completion_client_recorder.py::164::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "create_stream",
+      "definition": 154,
+      "return_line": 164,
+      "other_return_lines": []
+    },
+    "ericjiang18_Agent-Q-Mix/agent_baseline/langgraph/examples/chatbot-simulation-evaluation/simulation_utils.py::153::11": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_invoke_simulated_user",
+      "definition": 144,
+      "return_line": 153,
+      "other_return_lines": []
+    },
+    "ericjiang18_Agent-Q-Mix/agent_baseline/langgraph/libs/cli/examples/graphs/storm.py::177::17": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "survey_subjects",
+      "definition": 166,
+      "return_line": 177
+    },
+    "ericjiang18_Agent-Q-Mix/agent_baseline/langgraph/libs/langgraph/langgraph/_internal/_runnable.py::402::19": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 409,
+          "column": 19,
+          "caller": "ainvoke",
+          "caller_definition": 405,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "invoke",
+      "definition": 329,
+      "return_line": 402,
+      "other_return_lines": [
+        403
+      ]
+    },
+    "ericjiang18_Agent-Q-Mix/agent_baseline/langgraph/libs/langgraph/langgraph/_internal/_runnable.py::409::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 405,
+      "return_line": 409,
+      "other_return_lines": [
+        475,
+        476
+      ]
+    },
+    "ericjiang18_Agent-Q-Mix/agent_baseline/langgraph/libs/langgraph/langgraph/_internal/_runnable.py::475::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 405,
+      "return_line": 475,
+      "other_return_lines": [
+        409,
+        476
+      ]
+    },
+    "ericjiang18_Agent-Q-Mix/agent_baseline/langgraph/libs/langgraph/langgraph/pregel/_read.py::233::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 226,
+      "return_line": 233,
+      "other_return_lines": []
+    },
+    "ericjiang18_Agent-Q-Mix/agent_baseline/langgraph/libs/langgraph/langgraph/pregel/_read.py::246::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 239,
+      "return_line": 246,
+      "other_return_lines": []
+    },
+    "ericjiang18_Agent-Q-Mix/agent_baseline/langgraph/libs/langgraph/langgraph/pregel/_retry.py::163::29": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "arun_with_retry",
+      "definition": 133,
+      "return_line": 163,
+      "other_return_lines": [
+        151
+      ]
+    },
+    "ericjiang18_Agent-Q-Mix/agent_baseline/langgraph/libs/langgraph/langgraph/pregel/_retry.py::71::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_with_retry",
+      "definition": 55,
+      "return_line": 71,
+      "other_return_lines": []
+    },
+    "ginlix-ai_LangAlpha/src/ptc_agent/agent/middleware/background_subagent/orchestrator.py::192::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 172,
+      "return_line": 192,
+      "other_return_lines": []
+    },
+    "goruck_home-generative-agent/custom_components/home_generative_agent/agent/graph.py::2022::25": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 2266,
+          "column": 25,
+          "caller": "_summarize_and_remove_messages",
+          "caller_definition": 2237,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "raw_response",
+          "slices": [
+            {
+              "slice_id": "1597727",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 2054,
+          "column": 21,
+          "caller": "_invoke_chat_model_with_sampling_rebind",
+          "caller_definition": 2033,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 2078,
+          "column": 21,
+          "caller": "_invoke_chat_model_with_sampling_rebind",
+          "caller_definition": 2033,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "_invoke_model",
+      "definition": 2008,
+      "return_line": 2022,
+      "other_return_lines": [
+        2019
+      ]
+    },
+    "goruck_home-generative-agent/custom_components/home_generative_agent/core/fallback.py::127::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 453,
+          "column": 31,
+          "caller": "ainvoke",
+          "caller_definition": 438,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": []
+        },
+        {
+          "line": 564,
+          "column": 29,
+          "caller": "ainvoke",
+          "caller_definition": 550,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "ainvoke_dropping_unsupported_params",
+      "definition": 105,
+      "return_line": 127,
+      "other_return_lines": [
+        135,
+        136
+      ]
+    },
+    "goruck_home-generative-agent/custom_components/home_generative_agent/core/fallback.py::135::29": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 453,
+          "column": 31,
+          "caller": "ainvoke",
+          "caller_definition": 438,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": []
+        },
+        {
+          "line": 564,
+          "column": 29,
+          "caller": "ainvoke",
+          "caller_definition": 550,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "ainvoke_dropping_unsupported_params",
+      "definition": 105,
+      "return_line": 135,
+      "other_return_lines": [
+        127,
+        136
+      ]
+    },
+    "goruck_home-generative-agent/custom_components/home_generative_agent/core/fallback.py::136::25": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 453,
+          "column": 31,
+          "caller": "ainvoke",
+          "caller_definition": 438,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": []
+        },
+        {
+          "line": 564,
+          "column": 29,
+          "caller": "ainvoke",
+          "caller_definition": 550,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "ainvoke_dropping_unsupported_params",
+      "definition": 105,
+      "return_line": 136,
+      "other_return_lines": [
+        127,
+        135
+      ]
+    },
+    "goruck_home-generative-agent/custom_components/home_generative_agent/core/fallback.py::153::23": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke_dropping_unsupported_params",
+      "definition": 141,
+      "return_line": 153,
+      "other_return_lines": [
+        154
+      ]
+    },
+    "goruck_home-generative-agent/custom_components/home_generative_agent/core/fallback.py::154::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke_dropping_unsupported_params",
+      "definition": 141,
+      "return_line": 154,
+      "other_return_lines": [
+        153
+      ]
+    },
+    "ikamensh_kodo/kodo/knowledge/convergence.py::53::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_run",
+      "definition": 47,
+      "return_line": 53,
+      "other_return_lines": []
+    },
+    "ikamensh_kodo/kodo/knowledge/sessions.py::92::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_run",
+      "definition": 89,
+      "return_line": 92,
+      "other_return_lines": []
+    },
+    "ikamensh_kodo/kodo/orchestrators/api.py::451::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_task",
+      "definition": 450,
+      "return_line": 451,
+      "other_return_lines": []
+    },
+    "ikamensh_kodo/kodo/orchestrators/api.py::484::23": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_task",
+      "definition": 483,
+      "return_line": 484
+    },
+    "ilanbenb_wa_llm/src/handler/knowledge_base_answers.py::154::21": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "generation_agent",
+      "definition": 128,
+      "return_line": 154
+    },
+    "ilanbenb_wa_llm/src/handler/knowledge_base_answers.py::175::21": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "rephrasing_agent",
+      "definition": 162,
+      "return_line": 175
+    },
+    "ilanbenb_wa_llm/src/load_new_kbtopics/__init__.py::62::17": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "conversation_splitter_agent",
+      "definition": 50,
+      "return_line": 62
+    },
+    "ilanbenb_wa_llm/src/summarize_and_send_to_groups/__init__.py::46::17": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "summarize",
+      "definition": 32,
+      "return_line": 46
+    },
+    "indexedlabs_pydantic-ai-gepa/src/pydantic_ai_gepa/adapters/agent_adapter.py::1325::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_invoke_agent",
+      "definition": 1299,
+      "return_line": 1325,
+      "other_return_lines": []
+    },
+    "indexedlabs_pydantic-ai-gepa/src/pydantic_ai_gepa/signature_agent.py::552::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_signature",
+      "definition": 470,
+      "return_line": 552,
+      "other_return_lines": []
+    },
+    "indexedlabs_pydantic-ai-gepa/src/pydantic_ai_gepa/signature_agent.py::690::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_signature_sync",
+      "definition": 608,
+      "return_line": 690,
+      "other_return_lines": []
+    },
+    "jataware_archytas/archytas/models/anthropic.py::89::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 83,
+      "return_line": 89,
+      "other_return_lines": [
+        96
+      ]
+    },
+    "jataware_archytas/archytas/models/anthropic.py::96::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 83,
+      "return_line": 96,
+      "other_return_lines": [
+        89
+      ]
+    },
+    "jataware_archytas/archytas/models/gemini.py::119::22": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 116,
+      "return_line": 119,
+      "other_return_lines": []
+    },
+    "jataware_archytas/archytas/models/groq.py::63::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 62,
+      "return_line": 63,
+      "other_return_lines": []
+    },
+    "jataware_archytas/archytas/models/ollama.py::34::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 28,
+      "return_line": 34,
+      "other_return_lines": []
+    },
+    "jataware_archytas/archytas/models/openai.py::125::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 118,
+      "return_line": 125,
+      "other_return_lines": []
+    },
+    "johnson7788_MultiUserClaw/hermes-agent/plugins/memory/mem0/_backend.py::216::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "add",
+      "definition": 204,
+      "return_line": 216,
+      "other_return_lines": []
+    },
+    "johnson7788_MultiUserClaw/hermes-agent/plugins/memory/mem0/_backend.py::82::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "add",
+      "definition": 70,
+      "return_line": 82,
+      "other_return_lines": []
+    },
+    "jxxghp_MoviePilot/app/agent/tools/base.py::361::25": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 319,
+          "column": 27,
+          "caller": "_arun",
+          "caller_definition": 246,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "1772878",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "run_with_timeout",
+      "definition": 357,
+      "return_line": 361,
+      "other_return_lines": [
+        363
+      ]
+    },
+    "kayba-ai_agentic-context-engine/ace/runners/langchain.py::227::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 220,
+      "return_line": 227,
+      "other_return_lines": []
+    },
+    "kayba-ai_agentic-context-engine/ace/runners/litellm.py::398::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "learn",
+      "definition": 373,
+      "return_line": 398,
+      "other_return_lines": []
+    },
+    "kayba-ai_agentic-context-engine/ace/runners/litellm.py::422::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "learn_from_traces",
+      "definition": 400,
+      "return_line": 422,
+      "other_return_lines": []
+    },
+    "kjgpta_tracesage/examples/showcase/09_rag_reranker/after.py::98::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "format_answer",
+      "definition": 94,
+      "return_line": 98,
+      "other_return_lines": []
+    },
+    "kjgpta_tracesage/examples/showcase/09_rag_reranker/before.py::89::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "format_answer",
+      "definition": 85,
+      "return_line": 89,
+      "other_return_lines": []
+    },
+    "kjgpta_tracesage/examples/showcase/27_map_reduce_summarizer/after.py::94::11": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 101,
+          "column": 26,
+          "caller": "main",
+          "caller_definition": 97,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "summarize",
+      "definition": 83,
+      "return_line": 94,
+      "other_return_lines": []
+    },
+    "kjgpta_tracesage/examples/showcase/27_map_reduce_summarizer/before.py::86::11": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 91,
+          "column": 22,
+          "caller": "main",
+          "caller_definition": 89,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "summarize",
+      "definition": 75,
+      "return_line": 86,
+      "other_return_lines": []
+    },
+    "kreneskyp_ix/ix/agents/process.py::74::25": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 45,
+          "column": 25,
+          "caller": "start",
+          "caller_definition": 40,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "1906026",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "chat_with_ai",
+      "definition": 49,
+      "return_line": 74,
+      "other_return_lines": [
+        78
+      ]
+    },
+    "kreneskyp_ix/ix/chains/loaders/tools.py::62::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke_shim",
+      "definition": 61,
+      "return_line": 62,
+      "other_return_lines": []
+    },
+    "kreneskyp_ix/ix/chains/loaders/tools.py::65::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke_shim",
+      "definition": 64,
+      "return_line": 65,
+      "other_return_lines": []
+    },
+    "kreneskyp_ix/ix/runnable/ix.py::122::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "stream",
+      "definition": 118,
+      "return_line": 122,
+      "other_return_lines": []
+    },
+    "kreneskyp_ix/ix/runnable/ix.py::79::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 72,
+      "return_line": 79,
+      "other_return_lines": []
+    },
+    "kreneskyp_ix/ix/runnable/prompt.py::53::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 47,
+      "return_line": 53,
+      "other_return_lines": [
+        54
+      ]
+    },
+    "kreneskyp_ix/ix/runnable/prompt.py::54::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 47,
+      "return_line": 54,
+      "other_return_lines": [
+        53
+      ]
+    },
+    "langasync_langasync/langasync/core/batch_handle.py::66::33": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_process_example_if_successful",
+      "definition": 63,
+      "return_line": 66,
+      "other_return_lines": [
+        71,
+        73
+      ]
+    },
+    "linora-u_AgentLoom/src/lib/smolagents/agent/base_agent.py::1335::27": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 1353,
+          "column": 15,
+          "caller": "run",
+          "caller_definition": 1310,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 1352,
+          "column": 23,
+          "caller": "run",
+          "caller_definition": 1310,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "_run_once",
+      "definition": 1327,
+      "return_line": 1335,
+      "other_return_lines": []
+    },
+    "linora-u_AgentLoom/src/lib/smolagents/agent/base_agent.py::133::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 121,
+      "return_line": 133,
+      "other_return_lines": [
+        158
+      ]
+    },
+    "linora-u_AgentLoom/src/lib/smolagents/agent/loom_mixin.py::126::23": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 90,
+      "return_line": 126,
+      "other_return_lines": [
+        130
+      ]
+    },
+    "linora-u_AgentLoom/src/lib/smolagents/agent/loom_mixin.py::130::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 90,
+      "return_line": 130,
+      "other_return_lines": [
+        126
+      ]
+    },
+    "linora-u_AgentLoom/src/lib/smolagents/monkey_patch/context_propagation.py::33::27": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "execute_in_context",
+      "definition": 32,
+      "return_line": 33,
+      "other_return_lines": []
+    },
+    "lksnext-ai-lab_ai-core-tools/backend/tools/ocrAgentTools.py::177::15": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 288,
+          "column": 25,
+          "caller": "format_data_with_text_llm",
+          "caller_definition": 283,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "formatted_text",
+          "slices": [
+            {
+              "slice_id": "1986150",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "get_data_from_extracted_text",
+      "definition": 164,
+      "return_line": 177,
+      "other_return_lines": [
+        173
+      ]
+    },
+    "lksnext-ai-lab_ai-core-tools/backend/tools/ocrAgentTools.py::281::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "get_document_data_from_pages",
+      "definition": 179,
+      "return_line": 281,
+      "other_return_lines": [
+        277
+      ]
+    },
+    "matthewhand_open-swarm/src/swarm/core/consensus.py::136::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_one",
+      "definition": 134,
+      "return_line": 136,
+      "other_return_lines": []
+    },
+    "mattv8_ragtime/ragtime/rag/components.py::752::25": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 772,
+          "column": 31,
+          "caller": "invoke",
+          "caller_definition": 768,
+          "resolution": "dynamic_self_review",
+          "status": "await_not_verified"
+        }
+      ],
+      "producer": "ainvoke",
+      "definition": 749,
+      "return_line": 752,
+      "other_return_lines": [
+        761
+      ]
+    },
+    "mattv8_ragtime/ragtime/rag/components.py::761::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 772,
+          "column": 31,
+          "caller": "invoke",
+          "caller_definition": 768,
+          "resolution": "dynamic_self_review",
+          "status": "await_not_verified"
+        }
+      ],
+      "producer": "ainvoke",
+      "definition": 749,
+      "return_line": 761,
+      "other_return_lines": [
+        752
+      ]
+    },
+    "microsoft_agent-governance-toolkit/agent-governance-python/agent-mesh/src/agentmesh/integrations/swarm/__init__.py::252::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 234,
+      "return_line": 252,
+      "other_return_lines": []
+    },
+    "microsoft_simplechat/application/single_app/route_backend_chats.py::15282::35": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "invoke_foundry_agent",
+      "definition": 15266,
+      "return_line": 15282
+    },
+    "microsoft_simplechat/application/single_app/route_backend_chats.py::15428::53": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "run_chatcompletion",
+      "definition": 15427,
+      "return_line": 15428
+    },
+    "mifunedev_orchestra/backend/src/agents/__init__.py::516::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 509,
+      "return_line": 516,
+      "other_return_lines": []
+    },
+    "mifunedev_orchestra/backend/src/agents/__init__.py::529::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "astream",
+      "definition": 522,
+      "return_line": 529,
+      "other_return_lines": []
+    },
+    "mindroom-ai_mindroom/src/mindroom/ai_runtime.py::777::17": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "cached_agent_run",
+      "definition": 762,
+      "return_line": 777,
+      "other_return_lines": []
+    },
+    "mindroom-ai_mindroom/src/mindroom/response_runner.py::3809::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 3038,
+          "column": 18,
+          "caller": "_run_and_settle_locked_response",
+          "caller_definition": 3013,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "_run_cancellable_response",
+      "definition": 3797,
+      "return_line": 3809,
+      "other_return_lines": []
+    },
+    "mindroom-ai_mindroom/src/mindroom/teams.py::2873::29": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 2885,
+          "column": 29,
+          "caller": "_run_team_attempt",
+          "caller_definition": 2789,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": []
+        }
+      ],
+      "producer": "_run",
+      "definition": 2859,
+      "return_line": 2873,
+      "other_return_lines": []
+    },
+    "mindroom-ai_mindroom/src/mindroom/teams.py::3112::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 3372,
+          "column": 27,
+          "caller": "_run_team_stream_attempt",
+          "caller_definition": 3224,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "raw_stream",
+          "slices": []
+        }
+      ],
+      "producer": "_team_response_stream_raw",
+      "definition": 3080,
+      "return_line": 3112,
+      "other_return_lines": [
+        3101,
+        3128
+      ]
+    },
+    "modelscope_ms-agent/ms_agent/memory/unified/backends/mem0_adapter.py::52::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_mem0_search",
+      "definition": 49,
+      "return_line": 52,
+      "other_return_lines": [
+        54
+      ]
+    },
+    "modelscope_ms-agent/ms_agent/memory/unified/backends/mem0_adapter.py::54::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_mem0_search",
+      "definition": 49,
+      "return_line": 54,
+      "other_return_lines": [
+        52
+      ]
+    },
+    "mpfaffenberger_code_puppy/code_puppy/agents/_runtime.py::716::25": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_call",
+      "definition": 715,
+      "return_line": 716
+    },
+    "mpfaffenberger_code_puppy/code_puppy/agents/_runtime.py::755::29": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_call_follow_up",
+      "definition": 754,
+      "return_line": 755
+    },
+    "mpfaffenberger_code_puppy/code_puppy/summarization_agent.py::45::17": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_run_agent_async",
+      "definition": 44,
+      "return_line": 45,
+      "other_return_lines": []
+    },
+    "mpfaffenberger_code_puppy/code_puppy/tools/subagent_invocation.py::477::37": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_run_subagent",
+      "definition": 474,
+      "return_line": 477
+    },
+    "mpieniak01_Venom/venom_core/agents/base.py::294::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 246,
+          "column": 29,
+          "caller": "_invoke_chat_with_fallbacks",
+          "caller_definition": 223,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "_invoke_chat_once",
+      "definition": 270,
+      "return_line": 294,
+      "other_return_lines": [
+        290
+      ]
+    },
+    "mpieniak01_Venom/venom_core/core/intent_manager.py::686::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 711,
+          "column": 33,
+          "caller": "_classify_from_llm",
+          "caller_definition": 690,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "2210227",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 740,
+          "column": 37,
+          "caller": "_classify_from_llm",
+          "caller_definition": 690,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "2210227",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_request_intent_response",
+      "definition": 680,
+      "return_line": 686,
+      "other_return_lines": []
+    },
+    "musicmonk42_The_Code_Factory_Working_V2/self_fixing_engineer/test_generation/backends.py::1049::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 1099,
+          "column": 30,
+          "caller": "generate_tests",
+          "caller_definition": 1051,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "test_code",
+          "slices": []
+        }
+      ],
+      "producer": "_invoke_llm",
+      "definition": 1048,
+      "return_line": 1049,
+      "other_return_lines": []
+    },
+    "musicmonk42_The_Code_Factory_Working_V2/self_fixing_engineer/test_generation/backends.py::1168::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 1242,
+          "column": 30,
+          "caller": "generate_tests",
+          "caller_definition": 1170,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "test_code",
+          "slices": []
+        }
+      ],
+      "producer": "_invoke_llm",
+      "definition": 1167,
+      "return_line": 1168,
+      "other_return_lines": []
+    },
+    "musicmonk42_The_Code_Factory_Working_V2/self_fixing_engineer/test_generation/backends.py::837::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 895,
+          "column": 33,
+          "caller": "generate_tests",
+          "caller_definition": 839,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": []
+        }
+      ],
+      "producer": "_invoke_llm",
+      "definition": 836,
+      "return_line": 837,
+      "other_return_lines": []
+    },
+    "mutx-dev_mutx-dev/examples/autogen_agent.py::126::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "example_llm_call",
+      "definition": 125,
+      "return_line": 126,
+      "other_return_lines": []
+    },
+    "mutx-dev_mutx-dev/src/api/integrations/langchain_agent.py::222::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 221,
+      "return_line": 222,
+      "other_return_lines": []
+    },
+    "mutx-dev_mutx-dev/src/api/integrations/langchain_agent.py::225::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 224,
+      "return_line": 225,
+      "other_return_lines": []
+    },
+    "mutx-dev_mutx-dev/src/api/integrations/langchain_agent.py::235::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 234,
+      "return_line": 235,
+      "other_return_lines": []
+    },
+    "mutx-dev_mutx-dev/src/api/integrations/langchain_agent.py::238::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 237,
+      "return_line": 238,
+      "other_return_lines": []
+    },
+    "mutx-dev_mutx-dev/src/api/integrations/langchain_agent.py::246::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 245,
+      "return_line": 246,
+      "other_return_lines": []
+    },
+    "mutx-dev_mutx-dev/src/api/integrations/langchain_agent.py::249::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 248,
+      "return_line": 249,
+      "other_return_lines": []
+    },
+    "najeed_ai-agent-eval-harness/eval_runner/adapters/crewai.py::78::33": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_call",
+      "definition": 73,
+      "return_line": 78
+    },
+    "najeed_ai-agent-eval-harness/eval_runner/adapters/crewai.py::79::23": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_call",
+      "definition": 73,
+      "return_line": 79
+    },
+    "najeed_ai-agent-eval-harness/eval_runner/adapters/langgraph.py::71::29": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_call",
+      "definition": 70,
+      "return_line": 71
+    },
+    "nasa-jpl_rosa/src/turtle_agent/scripts/tools/turtle.py::339::11": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "stop_turtle",
+      "definition": 333,
+      "return_line": 339
+    },
+    "neatlogs_neatlogs/examples/sdk_examples/detection_demo/workflows/workflow_research_assistant.py::239::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "route_based_on_safety",
+      "definition": 234,
+      "return_line": 239,
+      "other_return_lines": [
+        251
+      ]
+    },
+    "neatlogs_neatlogs/examples/sdk_examples/detection_demo/workflows/workflow_research_assistant.py::251::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "route_based_on_safety",
+      "definition": 234,
+      "return_line": 251,
+      "other_return_lines": [
+        239
+      ]
+    },
+    "opinionated-systems_markspace/experiments/comparison/verify_agentframework.py::139::17": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 202,
+          "column": 29,
+          "caller": "main",
+          "caller_definition": 142,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "2392709",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "run_single_agent",
+      "definition": 138,
+      "return_line": 139,
+      "other_return_lines": []
+    },
+    "oracle_accelerated-data-science/ads/llm/chain.py::103::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke",
+      "definition": 95,
+      "return_line": 103,
+      "other_return_lines": []
+    },
+    "oracle_agent-spec/pyagentspec/src/pyagentspec/adapters/langgraph/_node_execution.py::468::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 476,
+          "column": 28,
+          "caller": "_aexecute",
+          "caller_definition": 474,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "tool_output",
+          "slices": []
+        }
+      ],
+      "producer": "_invoke_tool_async",
+      "definition": 464,
+      "return_line": 468,
+      "other_return_lines": []
+    },
+    "pipeshub-ai_pipeshub-ai/backend/python/app/modules/parsers/csv/csv_parser.py::562::21": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_call_llm",
+      "definition": 560,
+      "return_line": 562
+    },
+    "pipeshub-ai_pipeshub-ai/backend/python/app/modules/parsers/excel/excel_parser.py::1283::21": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_call_llm",
+      "definition": 1281,
+      "return_line": 1283
+    },
+    "pipeshub-ai_pipeshub-ai/backend/python/app/utils/query_decompose.py::377::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "get_query_analysis",
+      "definition": 343,
+      "return_line": 377,
+      "other_return_lines": [
+        380
+      ]
+    },
+    "qbtrix_soul-protocol/src/soul_protocol/runtime/cognitive/dspy_adapter.py::110::23": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_run",
+      "definition": 108,
+      "return_line": 110,
+      "other_return_lines": []
+    },
+    "qbtrix_soul-protocol/src/soul_protocol/runtime/cognitive/dspy_adapter.py::170::23": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_run",
+      "definition": 168,
+      "return_line": 170,
+      "other_return_lines": []
+    },
+    "qbtrix_soul-protocol/src/soul_protocol/runtime/cognitive/dspy_adapter.py::209::23": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_run",
+      "definition": 207,
+      "return_line": 209,
+      "other_return_lines": []
+    },
+    "raxe-ai_raxe-ce/src/raxe/sdk/integrations/autogen.py::784::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "on_messages",
+      "definition": 763,
+      "return_line": 784,
+      "other_return_lines": []
+    },
+    "red-hat-data-services_agentic-starter-kits/agents/langgraph/templates/agentic_rag/main.py::242::25": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 291,
+          "column": 27,
+          "caller": "_handle_chat",
+          "caller_definition": 285,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "2479052",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_invoke_with_retry",
+      "definition": 233,
+      "return_line": 242,
+      "other_return_lines": []
+    },
+    "red-hat-data-services_agentic-starter-kits/agents/langgraph/templates/human_in_the_loop/main.py::234::25": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 360,
+          "column": 31,
+          "caller": "_handle_chat",
+          "caller_definition": 317,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "2479248",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_invoke_with_retry",
+      "definition": 225,
+      "return_line": 234,
+      "other_return_lines": []
+    },
+    "red-hat-data-services_agentic-starter-kits/agents/langgraph/templates/react_agent/main.py::239::25": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 289,
+          "column": 27,
+          "caller": "_handle_chat",
+          "caller_definition": 283,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "2479327",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_invoke_with_retry",
+      "definition": 230,
+      "return_line": 239,
+      "other_return_lines": []
+    },
+    "red-hat-data-services_agentic-starter-kits/agents/langgraph/templates/react_with_database_memory/main.py::248::25": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 367,
+          "column": 35,
+          "caller": "_handle_chat",
+          "caller_definition": 336,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "2479404",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 371,
+          "column": 35,
+          "caller": "_handle_chat",
+          "caller_definition": 336,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "2479404",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_invoke_with_retry",
+      "definition": 239,
+      "return_line": 248,
+      "other_return_lines": []
+    },
+    "run-llama_llama_index/llama-index-integrations/memory/llama-index-memory-mem0/llama_index/memory/mem0/base.py::55::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "add",
+      "definition": 45,
+      "return_line": 55,
+      "other_return_lines": [
+        54
+      ]
+    },
+    "sentient-agi_ROMA/prompt_optimization/metrics/number_metric.py::63::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "aforward",
+      "definition": 52,
+      "return_line": 63,
+      "other_return_lines": []
+    },
+    "sentient-agi_ROMA/src/roma_dspy/core/engine/runtime.py::770::21": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_async_execute_module",
+      "definition": 769,
+      "return_line": 770
+    },
+    "sentient-agi_ROMA/src/roma_dspy/core/modules/base_module.py::58::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "__call__",
+      "definition": 56,
+      "return_line": 58,
+      "other_return_lines": []
+    },
+    "sentient-agi_ROMA/src/roma_dspy/utils/async_executor.py::166::33": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_one",
+      "definition": 163,
+      "return_line": 166,
+      "other_return_lines": [
+        169
+      ]
+    },
+    "sentient-agi_ROMA/src/roma_dspy/utils/async_executor.py::71::29": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_run_with_semaphore",
+      "definition": 41,
+      "return_line": 71,
+      "other_return_lines": [
+        75
+      ]
+    },
+    "shotgun-sh_shotgun/src/shotgun/agents/agent_manager.py::842::21": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "_run_agent_with_retry",
+      "definition": 806,
+      "return_line": 842
+    },
+    "shotgun-sh_shotgun/src/shotgun/agents/llm.py::57::17": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "shotgun_model_request",
+      "definition": 15,
+      "return_line": 57,
+      "other_return_lines": []
+    },
+    "siddsachar_row-bot/src/row_bot/document_index.py::271::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "get_relevant_documents",
+      "definition": 270,
+      "return_line": 271,
+      "other_return_lines": []
+    },
+    "siddsachar_row-bot/src/row_bot/providers/transports/codex_responses.py::244::19": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 193,
+          "column": 17,
+          "caller": "_iter_response_events",
+          "caller_definition": 182,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 212,
+          "column": 21,
+          "caller": "_iter_response_events",
+          "caller_definition": 182,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "_stream_once",
+      "definition": 236,
+      "return_line": 244,
+      "other_return_lines": [
+        245
+      ]
+    },
+    "siddsachar_row-bot/src/row_bot/providers/transports/xai_oauth_responses.py::230::19": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 154,
+          "column": 17,
+          "caller": "_iter_response_events",
+          "caller_definition": 138,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 173,
+          "column": 21,
+          "caller": "_iter_response_events",
+          "caller_definition": 138,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "_stream_once",
+      "definition": 222,
+      "return_line": 230,
+      "other_return_lines": [
+        231
+      ]
+    },
+    "siddsachar_row-bot/src/row_bot/tools/discovery.py::413::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_invoke",
+      "definition": 406,
+      "return_line": 413,
+      "other_return_lines": [
+        409,
+        418
+      ]
+    },
+    "siddsachar_row-bot/src/row_bot/tools/discovery.py::434::29": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_ainvoke",
+      "definition": 426,
+      "return_line": 434,
+      "other_return_lines": [
+        429,
+        436,
+        441
+      ]
+    },
+    "siddsachar_row-bot/src/row_bot/tools/discovery.py::436::23": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_ainvoke",
+      "definition": 426,
+      "return_line": 436,
+      "other_return_lines": [
+        429,
+        434,
+        441
+      ]
+    },
+    "skillrepos_ai-aip/agents/secure_agent.py::126::23": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 175,
+          "column": 23,
+          "caller": "main",
+          "caller_definition": 143,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "2594466",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "run_with_retry",
+      "definition": 120,
+      "return_line": 126,
+      "other_return_lines": []
+    },
+    "skillrepos_ai-aip/agents/vulnerable_agent.py::156::23": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 210,
+          "column": 23,
+          "caller": "main",
+          "caller_definition": 173,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "2594501",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "run_with_retry",
+      "definition": 150,
+      "return_line": 156,
+      "other_return_lines": []
+    },
+    "skynetcmd_m3-memory/m3_memory/integrations/langchain/lcel.py::114::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 110,
+      "return_line": 114,
+      "other_return_lines": []
+    },
+    "slimeslab_ComProScanner/examples/piezo_test/comparing_existing_frameworks/Eunomia/eunomia/agents.py::59::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 52,
+      "return_line": 59,
+      "other_return_lines": [
+        57
+      ]
+    },
+    "snowsky_yourfinanceworks/api/commercial/prompt_management/services/prompt_improvement_service.py::97::19": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 130,
+          "column": 19,
+          "caller": "identify_affected_prompt",
+          "caller_definition": 102,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "2602660",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 165,
+          "column": 15,
+          "caller": "generate_improved_prompt",
+          "caller_definition": 141,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 246,
+          "column": 19,
+          "caller": "evaluate_result",
+          "caller_definition": 221,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "response",
+          "slices": [
+            {
+              "slice_id": "2602682",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_call_llm",
+      "definition": 57,
+      "return_line": 97,
+      "other_return_lines": [
+        74,
+        86
+      ]
+    },
+    "spyrae_kronos-agent-os/kronos/llm.py::461::11": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke_with_fallback",
+      "definition": 452,
+      "return_line": 461,
+      "other_return_lines": []
+    },
+    "srtab_daiv/daiv/automation/agent/subagents.py::549::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_invoke",
+      "definition": 547,
+      "return_line": 549,
+      "other_return_lines": [
+        551
+      ]
+    },
+    "srtab_daiv/daiv/automation/agent/subagents.py::555::25": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_ainvoke",
+      "definition": 553,
+      "return_line": 555,
+      "other_return_lines": [
+        557
+      ]
+    },
+    "stackitcloud_rag-template/libs/rag-core-api/src/rag_core_api/impl/answer_generation_chains/answer_generation_chain.py::59::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 34,
+      "return_line": 59,
+      "other_return_lines": []
+    },
+    "stackitcloud_rag-template/libs/rag-core-api/src/rag_core_api/impl/answer_generation_chains/rephrasing_chain.py::57::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "ainvoke",
+      "definition": 33,
+      "return_line": 57,
+      "other_return_lines": []
+    },
+    "stackitcloud_rag-template/libs/rag-core-api/src/rag_core_api/impl/api_endpoints/default_chat.py::52::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "achat",
+      "definition": 25,
+      "return_line": 52,
+      "other_return_lines": []
+    },
+    "stackitcloud_rag-template/services/rag-backend/chat_endpoint.py::49::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "achat",
+      "definition": 20,
+      "return_line": 49,
+      "other_return_lines": []
+    },
+    "strands-agents_tools/src/strands_tools/mem0_memory.py::447::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "store_memory",
+      "definition": 435,
+      "return_line": 447,
+      "other_return_lines": []
+    },
+    "strands-agents_tools/src/strands_tools/mem0_memory.py::465::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "search_memories",
+      "definition": 460,
+      "return_line": 465,
+      "other_return_lines": []
+    },
+    "swarm-ai-research_swarm/examples/run_simworld_personality_sweep.py::99::11": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 133,
+          "column": 27,
+          "caller": "run_sweep",
+          "caller_definition": 119,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "metrics_list",
+          "slices": []
+        }
+      ],
+      "producer": "run_scenario_seed",
+      "definition": 84,
+      "return_line": 99,
+      "other_return_lines": []
+    },
+    "swarm-ai-research_swarm/examples/social_simulacra_study.py::241::11": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 639,
+          "column": 9,
+          "caller": "main",
+          "caller_definition": 539,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "mv",
+          "slices": []
+        }
+      ],
+      "producer": "run_multiverse",
+      "definition": 226,
+      "return_line": 241,
+      "other_return_lines": []
+    },
+    "swarm-ai-research_swarm/swarm/analysis/sweep.py::506::11": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "quick_sweep",
+      "definition": 479,
+      "return_line": 506,
+      "other_return_lines": []
+    },
+    "swarm-ai-research_swarm/swarm/research/workflow.py::379::15": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 391,
+          "column": 22,
+          "caller": "_run_writing_phase",
+          "caller_definition": 386,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 518,
+          "column": 16,
+          "caller": "_revise_paper",
+          "caller_definition": 515,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "paper",
+          "slices": []
+        }
+      ],
+      "producer": "_generate_paper",
+      "definition": 370,
+      "return_line": 379,
+      "other_return_lines": [
+        378
+      ]
+    },
+    "swarm-ai-research_swarm/swarm/research/workflow.py::541::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "replicate",
+      "definition": 525,
+      "return_line": 541,
+      "other_return_lines": []
+    },
+    "temporalio_samples-python/langgraph_plugin/functional_api/control_flow/workflow.py::113::21": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "run",
+      "definition": 112,
+      "return_line": 113
+    },
+    "temporalio_samples-python/langgraph_plugin/functional_api/hello_world/workflow.py::40::21": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "run",
+      "definition": 39,
+      "return_line": 40
+    },
+    "temporalio_samples-python/langgraph_plugin/functional_api/langsmith_tracing/workflow.py::66::21": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "run",
+      "definition": 65,
+      "return_line": 66
+    },
+    "temporalio_samples-python/langgraph_plugin/functional_api/react_agent/workflow.py::88::21": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "run",
+      "definition": 87,
+      "return_line": 88
+    },
+    "theexperiencecompany_gaia/apps/api/app/agents/llm/client.py::503::29": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 671,
+          "column": 14,
+          "caller": "ainvoke_structured",
+          "caller_definition": 650,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "ainvoke_llm",
+      "definition": 453,
+      "return_line": 503,
+      "other_return_lines": [
+        507
+      ]
+    },
+    "theexperiencecompany_gaia/apps/api/app/agents/llm/client.py::529::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "invoke_llm",
+      "definition": 518,
+      "return_line": 529,
+      "other_return_lines": [
+        531
+      ]
+    },
+    "theexperiencecompany_gaia/apps/api/app/services/composio/langchain_composio_service.py::81::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run",
+      "definition": 78,
+      "return_line": 81,
+      "other_return_lines": [
+        83
+      ]
+    },
+    "theexperiencecompany_gaia/apps/api/scripts/evals/suites/capability.py::1312::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "transport",
+      "definition": 1309,
+      "return_line": 1312,
+      "other_return_lines": []
+    },
+    "timbal-ai_timbal/benchmarks/langchain/_bench_ae_quick.py::113::39": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 120,
+          "column": 19,
+          "caller": "main",
+          "caller_definition": 101,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "2738792",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "run",
+      "definition": 113,
+      "return_line": 113,
+      "other_return_lines": []
+    },
+    "timbal-ai_timbal/benchmarks/langchain/_bench_ae_quick.py::114::39": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "run_ls",
+      "definition": 114,
+      "return_line": 114,
+      "other_return_lines": []
+    },
+    "timothy-odofin_agenthub-be/backend/src/app/agent/implementations/langgraph_react_agent.py::181::27": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "run_graph",
+      "definition": 179,
+      "return_line": 181
+    },
+    "timothy-odofin_agenthub-be/backend/src/app/agent/implementations/langgraph_react_agent.py::182::23": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "run_graph",
+      "definition": 179,
+      "return_line": 182
+    },
+    "tinyfish-io_tinyfish-web-agent-integrations/langchain/langchain_tinyfish/tool.py::221::23": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_run",
+      "definition": 206,
+      "return_line": 221,
+      "other_return_lines": [
+        232,
+        235
+      ]
+    },
+    "tinyfish-io_tinyfish-web-agent-integrations/langchain/langchain_tinyfish/tool.py::252::29": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_arun",
+      "definition": 237,
+      "return_line": 252,
+      "other_return_lines": [
+        263,
+        266
+      ]
+    },
+    "tisu19021997_langclaw/langclaw/workflows/bridge.py::261::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 166,
+          "column": 25,
+          "caller": "_executor",
+          "caller_definition": 154,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "_run_llm_step",
+      "definition": 225,
+      "return_line": 261,
+      "other_return_lines": [
+        255,
+        264
+      ]
+    },
+    "traceloop_openllmetry/packages/sample-app/sample_app/langchain_lcel.py::33::17": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "chain",
+      "definition": 23,
+      "return_line": 33,
+      "other_return_lines": []
+    },
+    "trpc-group_trpc-agent-python/trpc_agent_sdk/memory/mem0_memory_service.py::121::25": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 178,
+          "column": 22,
+          "caller": "store_session",
+          "caller_definition": 144,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 181,
+          "column": 22,
+          "caller": "store_session",
+          "caller_definition": 144,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "__mem0_store_session",
+      "definition": 118,
+      "return_line": 121,
+      "other_return_lines": [
+        136
+      ]
+    },
+    "trpc-group_trpc-agent-python/trpc_agent_sdk/memory/mem0_memory_service.py::136::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 178,
+          "column": 22,
+          "caller": "store_session",
+          "caller_definition": 144,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 181,
+          "column": 22,
+          "caller": "store_session",
+          "caller_definition": 144,
+          "resolution": "dynamic_self_review",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "__mem0_store_session",
+      "definition": 118,
+      "return_line": 136,
+      "other_return_lines": [
+        121
+      ]
+    },
+    "trpc-group_trpc-agent-python/trpc_agent_sdk/memory/mem0_memory_service.py::198::29": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "search_fn",
+      "definition": 197,
+      "return_line": 198
+    },
+    "trpc-group_trpc-agent-python/trpc_agent_sdk/memory/mem0_memory_service.py::214::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 229,
+          "column": 40,
+          "caller": "search_memory",
+          "caller_definition": 217,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "search_result",
+          "slices": [
+            {
+              "slice_id": "2784127",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "__mem0_search_memory",
+      "definition": 186,
+      "return_line": 214,
+      "other_return_lines": [
+        205
+      ]
+    },
+    "truera_trulens/examples/expositional/use_cases/snowflake-ai-stack-agentic-eval/src/graph.py::312::15": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "invoke_agent_graph",
+      "definition": 311,
+      "return_line": 312
+    },
+    "truera_trulens/src/providers/langchain/trulens/providers/langchain/provider.py::160::23": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 182,
+          "column": 22,
+          "caller": "_create_chat_completion",
+          "caller_definition": 78,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "predict",
+          "slices": [
+            {
+              "slice_id": "2784338",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 187,
+          "column": 22,
+          "caller": "_create_chat_completion",
+          "caller_definition": 78,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "predict",
+          "slices": [
+            {
+              "slice_id": "2784338",
+              "findings": [
+                {
+                  "mark": "rejection_branch",
+                  "detail": "rejection_branch (condition 189, action 190) | predict [caller line 187, producer truera_trulens/src/providers/langchain/trulens/providers/langchain/provider.py::160::23] | not isinstance(predict, BaseMessage) | true: raise ValueError('`chain.invoke` did not return a `langchain_core.messages.BaseMessage` as expected!') [190, source follow-up] | false: unresolved"
+                },
+                {
+                  "mark": "rejection_branch",
+                  "detail": "rejection_branch (condition 195, action 196) | predict [caller line 187, producer truera_trulens/src/providers/langchain/trulens/providers/langchain/provider.py::160::23] | not isinstance(predict, str) | true: raise ValueError('`chain.invoke` did not return a `str` as expected!') [196, source follow-up] | false: unresolved"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "producer": "_invoke_with_messages",
+      "definition": 113,
+      "return_line": 160,
+      "other_return_lines": [
+        127,
+        148,
+        176
+      ]
+    },
+    "truera_trulens/src/providers/langchain/trulens/providers/langchain/provider.py::176::27": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 182,
+          "column": 22,
+          "caller": "_create_chat_completion",
+          "caller_definition": 78,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "predict",
+          "slices": [
+            {
+              "slice_id": "2784338",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 187,
+          "column": 22,
+          "caller": "_create_chat_completion",
+          "caller_definition": 78,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "predict",
+          "slices": [
+            {
+              "slice_id": "2784338",
+              "findings": [
+                {
+                  "mark": "rejection_branch",
+                  "detail": "rejection_branch (condition 189, action 190) | predict [caller line 187, producer truera_trulens/src/providers/langchain/trulens/providers/langchain/provider.py::176::27] | not isinstance(predict, BaseMessage) | true: raise ValueError('`chain.invoke` did not return a `langchain_core.messages.BaseMessage` as expected!') [190, source follow-up] | false: unresolved"
+                },
+                {
+                  "mark": "rejection_branch",
+                  "detail": "rejection_branch (condition 195, action 196) | predict [caller line 187, producer truera_trulens/src/providers/langchain/trulens/providers/langchain/provider.py::176::27] | not isinstance(predict, str) | true: raise ValueError('`chain.invoke` did not return a `str` as expected!') [196, source follow-up] | false: unresolved"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "producer": "_invoke_with_messages",
+      "definition": 113,
+      "return_line": 176,
+      "other_return_lines": [
+        127,
+        148,
+        160
+      ]
+    },
+    "ui-insight_vandalizer/backend/app/services/kb_question_generator.py::304::29": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 186,
+          "column": 20,
+          "caller": "generate",
+          "caller_definition": 130,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "run",
+          "slices": [
+            {
+              "slice_id": "2785796",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_run_agent_with_retries",
+      "definition": 300,
+      "return_line": 304,
+      "other_return_lines": []
+    },
+    "usemoss_moss/examples/cookbook/openai-agents/example.py::154::17": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 172,
+          "column": 19,
+          "caller": "main",
+          "caller_definition": 157,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "2792131",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "run_agent",
+      "definition": 135,
+      "return_line": 154,
+      "other_return_lines": []
+    },
+    "vstorm-co_pydantic-deepagents/apps/cli/screens/chat.py::104::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_stream_branch_via_iter",
+      "definition": 80,
+      "return_line": 104,
+      "other_return_lines": [
+        112,
+        195
+      ]
+    },
+    "vstorm-co_pydantic-deepagents/apps/cli/screens/chat.py::112::21": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "_stream_branch_via_iter",
+      "definition": 80,
+      "return_line": 112,
+      "other_return_lines": [
+        104,
+        195
+      ]
+    },
+    "vstorm-co_pydantic-deepagents/pydantic_deep/features/forking/coordinator.py::681::21": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 633,
+          "column": 23,
+          "caller": "_run_branch_with_approval",
+          "caller_definition": 603,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "2841734",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 659,
+          "column": 27,
+          "caller": "_run_branch_with_approval",
+          "caller_definition": 603,
+          "resolution": "dynamic_self_review",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "2841734",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_invoke",
+      "definition": 668,
+      "return_line": 681,
+      "other_return_lines": [
+        679
+      ]
+    },
+    "weaviate_elysia/elysia/util/elysia_chain_of_thought.py::403::29": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "aforward_with_feedback_examples",
+      "definition": 353,
+      "return_line": 403,
+      "other_return_lines": [
+        398,
+        408,
+        413,
+        416,
+        421
+      ]
+    },
+    "weaviate_elysia/elysia/util/elysia_chain_of_thought.py::413::29": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "aforward_with_feedback_examples",
+      "definition": 353,
+      "return_line": 413,
+      "other_return_lines": [
+        398,
+        403,
+        408,
+        416,
+        421
+      ]
+    },
+    "weaviate_elysia/elysia/util/elysia_chain_of_thought.py::421::29": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "aforward_with_feedback_examples",
+      "definition": 353,
+      "return_line": 421,
+      "other_return_lines": [
+        398,
+        403,
+        408,
+        413,
+        416
+      ]
+    },
+    "yifanfeng97_Hyper-Extract/hyperextract/methods/rag/cog_rag.py::448::15": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "chat",
+      "definition": 417,
+      "return_line": 448,
+      "other_return_lines": []
+    },
+    "youware-labs_pai-agent-sdk/pai_agent_sdk/toolsets/core/document/office.py::50::17": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 106,
+          "column": 18,
+          "caller": "call",
+          "caller_definition": 70,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 107,
+          "column": 18,
+          "caller": "call",
+          "caller_definition": 70,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 113,
+          "column": 27,
+          "caller": "call",
+          "caller_definition": 70,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "result",
+          "slices": [
+            {
+              "slice_id": "2904735",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 125,
+          "column": 18,
+          "caller": "call",
+          "caller_definition": 70,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 148,
+          "column": 32,
+          "caller": "call",
+          "caller_definition": 70,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "image_files",
+          "slices": [
+            {
+              "slice_id": "2904731",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_run_in_threadpool",
+      "definition": 48,
+      "return_line": 50,
+      "other_return_lines": []
+    },
+    "youware-labs_pai-agent-sdk/pai_agent_sdk/toolsets/core/document/pdf.py::81::17": {
+      "status": "caller_slice_assessed",
+      "callers": [
+        {
+          "line": 140,
+          "column": 18,
+          "caller": "call",
+          "caller_definition": 101,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 141,
+          "column": 18,
+          "caller": "call",
+          "caller_definition": 101,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 152,
+          "column": 32,
+          "caller": "call",
+          "caller_definition": 101,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "total_pages",
+          "slices": [
+            {
+              "slice_id": "2904777",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 166,
+          "column": 28,
+          "caller": "call",
+          "caller_definition": 101,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "content",
+          "slices": [
+            {
+              "slice_id": "2904751",
+              "findings": []
+            }
+          ]
+        },
+        {
+          "line": 183,
+          "column": 18,
+          "caller": "call",
+          "caller_definition": 101,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        },
+        {
+          "line": 205,
+          "column": 32,
+          "caller": "call",
+          "caller_definition": 101,
+          "resolution": "lexical_direct",
+          "route": "assigned_result",
+          "variable": "image_files",
+          "slices": [
+            {
+              "slice_id": "2904760",
+              "findings": []
+            }
+          ]
+        }
+      ],
+      "producer": "_run_in_threadpool",
+      "definition": 79,
+      "return_line": 81,
+      "other_return_lines": []
+    },
+    "youware-labs_pai-agent-sdk/pai_agent_sdk/utils.py::45::17": {
+      "status": "caller_leads_only",
+      "callers": [
+        {
+          "line": 135,
+          "column": 17,
+          "caller": "split_image_data",
+          "caller_definition": 115,
+          "resolution": "lexical_direct",
+          "status": "no_supported_binding"
+        }
+      ],
+      "producer": "run_in_threadpool",
+      "definition": 42,
+      "return_line": 45,
+      "other_return_lines": []
+    },
+    "zbambergerNLP_state-of-thoughts/lm/generative_local_lm.py::687::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "__call__",
+      "definition": 667,
+      "return_line": 687,
+      "other_return_lines": [
+        692,
+        696,
+        698
+      ]
+    },
+    "zbambergerNLP_state-of-thoughts/lm/generative_local_lm.py::696::23": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "__call__",
+      "definition": 667,
+      "return_line": 696,
+      "other_return_lines": [
+        687,
+        692,
+        698
+      ]
+    },
+    "zbambergerNLP_state-of-thoughts/lm/generative_local_lm.py::698::23": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "__call__",
+      "definition": 667,
+      "return_line": 698,
+      "other_return_lines": [
+        687,
+        692,
+        696
+      ]
+    },
+    "zbambergerNLP_state-of-thoughts/lm/scoring_local_lm.py::549::19": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "__call__",
+      "definition": 514,
+      "return_line": 549,
+      "other_return_lines": [
+        541
+      ]
+    },
+    "zbambergerNLP_state-of-thoughts/predict/local_predict.py::397::9": {
+      "status": "no_supported_caller",
+      "callers": [],
+      "producer": "__call__",
+      "definition": 384,
+      "return_line": 397,
+      "other_return_lines": []
+    },
+    "zhongyu09_openchatbi/openchatbi/tool/memory.py::241::15": {
+      "status": "decorated_or_conditional_definition",
+      "callers": [],
+      "producer": "stamped_manage_memory",
+      "definition": 239,
+      "return_line": 241
+    }
+  }
+}

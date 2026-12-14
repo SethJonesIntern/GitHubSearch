@@ -1,0 +1,1304 @@
+{
+  "frame_calls": 5837,
+  "indexed_argument_calls": 3507,
+  "assessed_calls": 2352,
+  "candidate_calls": 83,
+  "argument_slice_statuses": {
+    "no_match_in_screen": 2620,
+    "unverified_call": 230,
+    "outside_direct_named_argument_rule": 1367,
+    "with_predicate": 86
+  },
+  "findings": [
+    {
+      "call_id": "AleksNeStu_ai-real-estate-assistant/apps/api/agents/web_research_agent.py::92::23",
+      "slice_id": "16784",
+      "variable": "url",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 90,
+          "predicate": "not url",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "AstraSolis_astrbot_proactive_reply/llm/message_generator.py::261::33",
+      "slice_id": "32930",
+      "variable": "contexts",
+      "argument_slots": [
+        "contexts"
+      ],
+      "predicates": [
+        {
+          "line": 248,
+          "predicate": "proactive_config.get('include_history_enabled', False) and contexts",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "AstraSolis_astrbot_proactive_reply/llm/message_generator.py::261::33",
+      "slice_id": "32931",
+      "variable": "final_prompt",
+      "argument_slots": [
+        "prompt"
+      ],
+      "predicates": [
+        {
+          "line": 211,
+          "predicate": "not final_prompt",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "AstraSolis_astrbot_proactive_reply/llm/message_generator.py::261::33",
+      "slice_id": "32939",
+      "variable": "provider_id",
+      "argument_slots": [
+        "chat_provider_id"
+      ],
+      "predicates": [
+        {
+          "line": 190,
+          "predicate": "not provider_id",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "AzulClaw_AzulClaw-Core/skills/official/desktop-organizer/workflow/main.py::552::19",
+      "slice_id": "74696",
+      "variable": "checkpoint_id",
+      "argument_slots": [
+        "checkpoint_id"
+      ],
+      "predicates": [
+        {
+          "line": 545,
+          "predicate": "not checkpoint_id",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "Citrus-bit_Anaxa/backend/app/gateway/services.py::377::23",
+      "slice_id": "84506",
+      "variable": "prompt",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 374,
+          "predicate": "not prompt",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "EpicStaff_EpicStaff/src/crew/libraries/mem0/embedchain/embedchain/llm/nvidia.py::65::66",
+      "slice_id": "202195",
+      "variable": "labels",
+      "argument_slots": [
+        "labels"
+      ],
+      "predicates": [
+        {
+          "line": 62,
+          "predicate": "labels",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "GetBindu_Bindu/examples/ai-data-analysis-agent/ai_data_analysis_agent.py::108::17",
+      "slice_id": "236839",
+      "variable": "user_query",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 87,
+          "predicate": "not user_query",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "GetBindu_Bindu/examples/cerina_bindu/cbt/agents.py::106::25",
+      "slice_id": "236865",
+      "variable": "messages",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 101,
+          "predicate": "messages",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "GetBindu_Bindu/examples/medical_agent/medical_agent.py::99::13",
+      "slice_id": "236964",
+      "variable": "user_message",
+      "argument_slots": [
+        "input"
+      ],
+      "predicates": [
+        {
+          "line": 93,
+          "predicate": "not user_message.strip()",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "HKUDS_MGP/adapters/mem0/adapter.py::122::14",
+      "slice_id": "240055",
+      "variable": "effective_query",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 118,
+          "predicate": "not terms or not effective_query",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "MigoXLab_dingo/dingo/model/llm/agent/agent_wrapper.py::135::25",
+      "slice_id": "354470",
+      "variable": "config",
+      "argument_slots": [
+        "positional_1"
+      ],
+      "predicates": [
+        {
+          "line": 134,
+          "predicate": "config",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "MigoXLab_dingo/dingo/model/llm/agent/agent_wrapper.py::184::31",
+      "slice_id": "354477",
+      "variable": "config",
+      "argument_slots": [
+        "positional_1"
+      ],
+      "predicates": [
+        {
+          "line": 183,
+          "predicate": "config",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "NousResearch_hermes-agent/plugins/memory/mem0/_setup.py::211::12",
+      "slice_id": "425579",
+      "variable": "key_match",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 209,
+          "predicate": "key_match and key_match in env_writes",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "NousResearch_hermes-agent/plugins/memory/mem0/_setup.py::862::12",
+      "slice_id": "425584",
+      "variable": "dep",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 861,
+          "predicate": "dep",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "PlagueHO_microsoft-foundry-jumpstart/samples/python/src/microsoft_agent_framework/foundry_agent_service/unpublished_agent.py::334::43",
+      "slice_id": "518103",
+      "variable": "question",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 331,
+          "predicate": "question.lower() in ['quit', 'exit', 'q', '']",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "Rishabh-Bajpai_Chanakya-Local-Friend/apps/chanakya/core/agent_manager.py::5543::17",
+      "slice_id": "570705",
+      "variable": "plan",
+      "argument_slots": [
+        "plan"
+      ],
+      "predicates": [
+        {
+          "line": 5524,
+          "predicate": "plan is None or not plan.needs_subagents or (not plan.helpers)",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "Rishabh-Bajpai_Chanakya-Local-Friend/apps/chanakya/core/maf_workflows.py::578::31",
+      "slice_id": "571356",
+      "variable": "checkpoint_id",
+      "argument_slots": [
+        "checkpoint_id"
+      ],
+      "predicates": [
+        {
+          "line": 577,
+          "predicate": "checkpoint_id is not None and responses is not None",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "Rvosy_Sakura/app/agent/memory.py::786::14",
+      "slice_id": "576665",
+      "variable": "content",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 764,
+          "predicate": "not allow_sensitive and looks_like_sensitive_memory(content)",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "Rvosy_Sakura/app/agent/memory.py::916::14",
+      "slice_id": "576707",
+      "variable": "messages",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 913,
+          "predicate": "not messages",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "Rvosy_Sakura/third_party/mem0/mem0/client/main.py::53::12",
+      "slice_id": "586215",
+      "variable": "anon_id",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 51,
+          "predicate": "not anon_id or anon_id == user_email or anon_id in seen",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "Rvosy_Sakura/third_party/mem0/mem0/llms/langchain.py::93::30",
+      "slice_id": "586522",
+      "variable": "langchain_messages",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 86,
+          "predicate": "not langchain_messages",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "Rvosy_Sakura/third_party/mem0/mem0/memory/main.py::1457::16",
+      "slice_id": "586678",
+      "variable": "key",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 1456,
+          "predicate": "key and key not in seen",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "Rvosy_Sakura/third_party/mem0/mem0/memory/main.py::1956::16",
+      "slice_id": "586725",
+      "variable": "key",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 1954,
+          "predicate": "not key or key in seen",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "Rvosy_Sakura/third_party/mem0/mem0/memory/main.py::2204::16",
+      "slice_id": "586767",
+      "variable": "h",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 2203,
+          "predicate": "h",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "Rvosy_Sakura/third_party/mem0/mem0/memory/main.py::2217::12",
+      "slice_id": "586782",
+      "variable": "mem_hash",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 2214,
+          "predicate": "mem_hash in existing_hashes or mem_hash in seen_hashes",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "Rvosy_Sakura/third_party/mem0/mem0/memory/main.py::2865::16",
+      "slice_id": "586871",
+      "variable": "key",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 2864,
+          "predicate": "key and key not in seen",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "Rvosy_Sakura/third_party/mem0/mem0/utils/entity_extraction.py::332::12",
+      "slice_id": "587017",
+      "variable": "k",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 331,
+          "predicate": "k not in seen and len(k) > 2",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "TencentBlueKing_bk-aidev-agent/src/agent/aidev_agent/core/nodes/model/node.py::224::20",
+      "slice_id": "676847",
+      "variable": "ctx",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 223,
+          "predicate": "ctx.config is not None and ctx.state is not None",
+          "relation": "preceding_assert"
+        }
+      ]
+    },
+    {
+      "call_id": "TencentBlueKing_bk-aidev-agent/src/agent/aidev_agent/core/nodes/model/node.py::247::26",
+      "slice_id": "676847",
+      "variable": "ctx",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 246,
+          "predicate": "ctx.config is not None and ctx.state is not None",
+          "relation": "preceding_assert"
+        }
+      ]
+    },
+    {
+      "call_id": "UiPath_uipath-integrations-python/packages/uipath-agent-framework/src/uipath_agent_framework/runtime/runtime.py::380::35",
+      "slice_id": "752534",
+      "variable": "checkpoint_id",
+      "argument_slots": [
+        "checkpoint_id"
+      ],
+      "predicates": [
+        {
+          "line": 379,
+          "predicate": "checkpoint_id",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "aaronjmars_MiroShark/backend/scripts/run_parallel_simulation.py::583::24",
+      "slice_id": "826656",
+      "variable": "reddit_actions",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 580,
+          "predicate": "reddit_actions",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "aaronjmars_MiroShark/backend/scripts/run_parallel_simulation.py::547::24",
+      "slice_id": "826661",
+      "variable": "twitter_actions",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 544,
+          "predicate": "twitter_actions",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "aaronjmars_MiroShark/backend/scripts/run_parallel_simulation.py::1425::22",
+      "slice_id": "826695",
+      "variable": "initial_actions",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 1424,
+          "predicate": "initial_actions",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "aaronjmars_MiroShark/backend/scripts/run_parallel_simulation.py::1748::22",
+      "slice_id": "826749",
+      "variable": "initial_actions",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 1747,
+          "predicate": "initial_actions",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "aaronjmars_MiroShark/backend/scripts/run_parallel_simulation.py::2499::22",
+      "slice_id": "826863",
+      "variable": "initial_actions",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 2498,
+          "predicate": "initial_actions",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "aaronjmars_MiroShark/backend/scripts/run_reddit_simulation.py::297::18",
+      "slice_id": "826972",
+      "variable": "actions",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 292,
+          "predicate": "not actions",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "aaronjmars_MiroShark/backend/scripts/run_reddit_simulation.py::704::22",
+      "slice_id": "827000",
+      "variable": "initial_actions",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 703,
+          "predicate": "initial_actions",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "aaronjmars_MiroShark/backend/scripts/run_twitter_simulation.py::287::18",
+      "slice_id": "827034",
+      "variable": "actions",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 282,
+          "predicate": "not actions",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "aaronjmars_MiroShark/backend/scripts/run_twitter_simulation.py::643::22",
+      "slice_id": "827057",
+      "variable": "initial_actions",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 642,
+          "predicate": "initial_actions",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "aivrar_portable-hermes-agent/plugins/memory/mem0/_setup.py::200::12",
+      "slice_id": "949561",
+      "variable": "key_match",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 198,
+          "predicate": "key_match and key_match in env_writes",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "aivrar_portable-hermes-agent/plugins/memory/mem0/_setup.py::732::12",
+      "slice_id": "949566",
+      "variable": "dep",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 731,
+          "predicate": "dep",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "alibaba_loongsuite-python/instrumentation-loongsuite/loongsuite-instrumentation-mem0/src/opentelemetry/instrumentation/mem0/__init__.py::611::20",
+      "slice_id": "950844",
+      "variable": "fqcn",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 610,
+          "predicate": "fqcn not in instrumented_classes_set",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "amazon-science_CodeAssistBench/tools/src/strands_tools/mem0_memory.py::342::15",
+      "slice_id": "952786",
+      "variable": "agent_id",
+      "argument_slots": [
+        "agent_id"
+      ],
+      "predicates": [
+        {
+          "line": 339,
+          "predicate": "not user_id and (not agent_id)",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "bmigette_BA2TradePlatform/ba2_trade_platform/thirdparties/TradingAgents/tradingagents/db_storage.py::462::19",
+      "slice_id": "1049518",
+      "variable": "state",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 461,
+          "predicate": "'messages' not in state or not state['messages']",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "bmigette_BA2TradePlatform/ba2_trade_platform/thirdparties/TradingAgents/tradingagents/db_storage.py::530::21",
+      "slice_id": "1049518",
+      "variable": "state",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 461,
+          "predicate": "'messages' not in state or not state['messages']",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "bytedance_deer-flow/backend/packages/harness/deerflow/runtime/runs/worker.py::933::38",
+      "slice_id": "1063040",
+      "variable": "lg_modes",
+      "argument_slots": [
+        "stream_mode"
+      ],
+      "predicates": [
+        {
+          "line": 919,
+          "predicate": "len(lg_modes) == 1 and (not stream_subgraphs)",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "chaosblade-io_chaosblade/blade-ai/src/chaos_agent/server/routes/turn.py::921::32",
+      "slice_id": "1253904",
+      "variable": "recover_initial",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 915,
+          "predicate": "recover_initial is not None",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "deepset-ai_hayhooks/src/hayhooks/server/tracing.py::726::16",
+      "slice_id": "1422209",
+      "variable": "close",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 725,
+          "predicate": "callable(close)",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "ericjiang18_Agent-Q-Mix/agent_baseline/agent-framework/python/packages/ag-ui/agent_framework_ag_ui/_workflow_run.py::585::27",
+      "slice_id": "1494776",
+      "variable": "responses",
+      "argument_slots": [
+        "responses"
+      ],
+      "predicates": [
+        {
+          "line": 584,
+          "predicate": "responses",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "ericjiang18_Agent-Q-Mix/agent_baseline/agent-framework/python/packages/declarative/agent_framework_declarative/_workflows/_executors_agents.py::672::28",
+      "slice_id": "1497734",
+      "variable": "messages_for_agent",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 654,
+          "predicate": "isinstance(messages_for_agent, list) and messages_for_agent",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "ericjiang18_Agent-Q-Mix/agent_baseline/agent-framework/python/packages/devui/agent_framework_devui/__init__.py::243::4",
+      "slice_id": "1497761",
+      "variable": "host",
+      "argument_slots": [
+        "host"
+      ],
+      "predicates": [
+        {
+          "line": 122,
+          "predicate": "not re.match('^(localhost|127\\\\.0\\\\.0\\\\.1|0\\\\.0\\\\.0\\\\.0|[a-zA-Z0-9.-]+)$', host)",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "ericjiang18_Agent-Q-Mix/agent_baseline/agent-framework/python/packages/devui/agent_framework_devui/__init__.py::243::4",
+      "slice_id": "1497766",
+      "variable": "port",
+      "argument_slots": [
+        "port"
+      ],
+      "predicates": [
+        {
+          "line": 126,
+          "predicate": "not isinstance(port, int) or not 1 <= port <= 65535",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "ericjiang18_Agent-Q-Mix/agent_baseline/agent-framework/python/packages/devui/agent_framework_devui/_executor.py::379::35",
+      "slice_id": "1497779",
+      "variable": "user_message",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 360,
+          "predicate": "isinstance(user_message, str)",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "ericjiang18_Agent-Q-Mix/agent_baseline/agent-framework/python/packages/mem0/agent_framework_mem0/_context_provider.py::162::18",
+      "slice_id": "1498161",
+      "variable": "messages",
+      "argument_slots": [
+        "messages"
+      ],
+      "predicates": [
+        {
+          "line": 161,
+          "predicate": "messages",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "ericjiang18_Agent-Q-Mix/agent_baseline/agent-framework/python/samples/03-workflows/checkpoint/checkpoint_with_human_in_the_loop.py::243::31",
+      "slice_id": "1500630",
+      "variable": "checkpoint_id",
+      "argument_slots": [
+        "checkpoint_id"
+      ],
+      "predicates": [
+        {
+          "line": 241,
+          "predicate": "checkpoint_id",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "ericjiang18_Agent-Q-Mix/agent_baseline/agent-framework/python/samples/04-hosting/durabletask/03_single_agent_streaming/client.py::171::4",
+      "slice_id": "1501307",
+      "variable": "session",
+      "argument_slots": [
+        "session"
+      ],
+      "predicates": [
+        {
+          "line": 149,
+          "predicate": "not session.session_id",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "ericjiang18_Agent-Q-Mix/agent_baseline/agent-framework/python/samples/05-end-to-end/chatkit-integration/app.py::383::27",
+      "slice_id": "1501367",
+      "variable": "agent_messages",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 376,
+          "predicate": "not agent_messages",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "ericjiang18_Agent-Q-Mix/agent_baseline/agent-framework/python/samples/05-end-to-end/m365-agent/m365_agent_demo/app.py::215::25",
+      "slice_id": "1501448",
+      "variable": "user_message",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 212,
+          "predicate": "not user_message.strip()",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "ericjiang18_Agent-Q-Mix/agent_baseline/autogen/python/packages/autogen-agentchat/src/autogen_agentchat/teams/_group_chat/_magentic_one/_magentic_one_orchestrator.py::151::14",
+      "slice_id": "1502075",
+      "variable": "message",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 145,
+          "predicate": "message is not None and message.messages is not None",
+          "relation": "preceding_assert"
+        }
+      ]
+    },
+    {
+      "call_id": "gizmax_Sandcastle/src/sandcastle/engine/memory.py::578::12",
+      "slice_id": "1593485",
+      "variable": "w",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 577,
+          "predicate": "w not in seen",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "goruck_home-generative-agent/custom_components/home_generative_agent/core/fallback.py::136::25",
+      "slice_id": "1597847",
+      "variable": "call_config",
+      "argument_slots": [
+        "positional_1"
+      ],
+      "predicates": [
+        {
+          "line": 134,
+          "predicate": "call_config is None",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "goruck_home-generative-agent/custom_components/home_generative_agent/core/fallback.py::154::19",
+      "slice_id": "1597853",
+      "variable": "call_config",
+      "argument_slots": [
+        "positional_1"
+      ],
+      "predicates": [
+        {
+          "line": 152,
+          "predicate": "call_config is None",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "ironcladgeek_FalconSignals/src/agents/llm/technical.py::216::25",
+      "slice_id": "1739786",
+      "variable": "ticker",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 179,
+          "predicate": "not ticker",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "johnson7788_MultiUserClaw/hermes-agent/plugins/memory/mem0/_setup.py::200::12",
+      "slice_id": "1744411",
+      "variable": "key_match",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 198,
+          "predicate": "key_match and key_match in env_writes",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "johnson7788_MultiUserClaw/hermes-agent/plugins/memory/mem0/_setup.py::732::12",
+      "slice_id": "1744416",
+      "variable": "dep",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 731,
+          "predicate": "dep",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "kvyb_opentulpa/src/opentulpa/mcp/langchain_tools.py::79::23",
+      "slice_id": "1916579",
+      "variable": "context",
+      "argument_slots": [
+        "context"
+      ],
+      "predicates": [
+        {
+          "line": 66,
+          "predicate": "not isinstance(context, AgentRunContext)",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "mattv8_ragtime/ragtime/tools/git_history.py::319::41",
+      "slice_id": "2101118",
+      "variable": "index_name",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 318,
+          "predicate": "index_name in rag.faiss_dbs",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "microsoft_content-processing-solution-accelerator/src/ContentProcessorWorkflow/src/libs/agent_framework/groupchat_orchestrator.py::480::12",
+      "slice_id": "2116724",
+      "variable": "agent_name",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 476,
+          "predicate": "not agent_name or agent_name == self.coordinator_name",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "microsoft_content-processing-solution-accelerator/src/ContentProcessorWorkflow/src/libs/agent_framework/groupchat_orchestrator.py::969::8",
+      "slice_id": "2116778",
+      "variable": "call_key",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 966,
+          "predicate": "stream_callback is None or call_key in self._tool_call_emitted",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "microsoft_content-processing-solution-accelerator/src/ContentProcessorWorkflow/src/libs/agent_framework/groupchat_orchestrator.py::1075::20",
+      "slice_id": "2116787",
+      "variable": "key",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 1058,
+          "predicate": "key in self._tool_call_recorded",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "oracle_accelerated-data-science/ads/llm/autogen/v02/client.py::271::25",
+      "slice_id": "2401912",
+      "variable": "messages",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 266,
+          "predicate": "streaming and messages",
+          "relation": "enclosing_false_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "oracle_agent-spec/docs/pyagentspec/source/code_examples/adapter_autogen_quickstart.py::57::23",
+      "slice_id": "2416308",
+      "variable": "input_cmd",
+      "argument_slots": [
+        "task"
+      ],
+      "predicates": [
+        {
+          "line": 55,
+          "predicate": "input_cmd == 'q'",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "pixell-global_sayou/benchmarks/runner/adapters/mem0_adapter.py::325::32",
+      "slice_id": "2453000",
+      "variable": "sid",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 323,
+          "predicate": "sid and sid not in seen_sessions",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "pixell-global_sayou/benchmarks/runner/adapters/mem0_adapter.py::346::32",
+      "slice_id": "2453000",
+      "variable": "sid",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 344,
+          "predicate": "sid and sid not in seen_sessions",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "shotgun-sh_shotgun/src/shotgun/tui/screens/chat/chat_screen.py::1411::18",
+      "slice_id": "2586675",
+      "variable": "file_contents",
+      "argument_slots": [
+        "file_contents"
+      ],
+      "predicates": [
+        {
+          "line": 1397,
+          "predicate": "not file_contents",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "skynetcmd_m3-memory/m3_memory/integrations/langchain/lcel.py::161::16",
+      "slice_id": "2597618",
+      "variable": "result",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 160,
+          "predicate": "capture_output and result is not None",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "stackitcloud_rag-template/libs/rag-core-api/src/rag_core_api/impl/graph/chat_graph.py::225::35",
+      "slice_id": "2645159",
+      "variable": "state",
+      "argument_slots": [
+        "chain_input"
+      ],
+      "predicates": [
+        {
+          "line": 223,
+          "predicate": "not state.get('history')",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "strands-agents_tools/src/strands_tools/mem0_memory.py::465::15",
+      "slice_id": "2646336",
+      "variable": "agent_id",
+      "argument_slots": [
+        "agent_id"
+      ],
+      "predicates": [
+        {
+          "line": 462,
+          "predicate": "not user_id and (not agent_id)",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "swarm-ai-research_swarm/swarm/research/workflow.py::379::15",
+      "slice_id": "2649423",
+      "variable": "analysis",
+      "argument_slots": [
+        "analysis"
+      ],
+      "predicates": [
+        {
+          "line": 377,
+          "predicate": "not literature or not analysis or (not experiments)",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "swarm-ai-research_swarm/swarm/research/workflow.py::490::21",
+      "slice_id": "2649429",
+      "variable": "data",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 487,
+          "predicate": "data is None",
+          "relation": "enclosing_false_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "timothy-odofin_agenthub-be/backend/src/app/agent/implementations/langgraph_react_agent.py::181::27",
+      "slice_id": "2739164",
+      "variable": "thread_config",
+      "argument_slots": [
+        "config"
+      ],
+      "predicates": [
+        {
+          "line": 180,
+          "predicate": "thread_config",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "yaalalabs_agent-kernel/ak-py/src/agentkernel/framework/pydanticai/pydanticai.py::155::27",
+      "slice_id": "2903561",
+      "variable": "content",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 144,
+          "predicate": "not content",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "yaalalabs_agent-kernel/ak-py/src/agentkernel/framework/pydanticai/pydanticai.py::200::23",
+      "slice_id": "2903574",
+      "variable": "content",
+      "argument_slots": [
+        "positional_0"
+      ],
+      "predicates": [
+        {
+          "line": 191,
+          "predicate": "not content",
+          "relation": "preceding_if"
+        }
+      ]
+    },
+    {
+      "call_id": "zbambergerNLP_state-of-thoughts/lm/generative_local_lm.py::696::23",
+      "slice_id": "2924742",
+      "variable": "prompt",
+      "argument_slots": [
+        "prompt"
+      ],
+      "predicates": [
+        {
+          "line": 695,
+          "predicate": "prompt is not None",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    },
+    {
+      "call_id": "zbambergerNLP_state-of-thoughts/lm/scoring_local_lm.py::549::19",
+      "slice_id": "2924743",
+      "variable": "document",
+      "argument_slots": [
+        "document"
+      ],
+      "predicates": [
+        {
+          "line": 544,
+          "predicate": "query is not None or document is not None",
+          "relation": "enclosing_true_arm"
+        }
+      ]
+    }
+  ]
+}

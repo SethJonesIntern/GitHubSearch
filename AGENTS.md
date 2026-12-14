@@ -44,6 +44,77 @@ transitive invokers or missed calls. See
 `pipeline/artifacts/test_code_ratio/2026-12-12-paired-focal-comparison-v1/summary.json`
 for per-repo counts, exact-match sensitivity, and saved input hashes.
 
+**Input conditions (2026-12-14).** The retained-scope pilot uses
+`py -3.14 -B -m pipeline.input_slice_conditions --output NEW.json`.
+Of 5,837 production-labelled framework call sites, 3,507 have indexed argument
+slices, 2,352 have an assessed direct named argument, and 83 have a preceding
+or enclosing local `if` or preceding `assert` on that argument with saved
+Joern line co-membership. Review argument slots, producer identity, predicate
+and consequence before interpreting a finding as input sanitization. The
+screen includes configuration and operational arguments and misses aliases,
+rewrites and conditions inside helpers. Saved slice IDs and predicates are in
+`pipeline/artifacts/test_code_ratio/2026-12-14-input-slice-conditions-v1.json`.
+
+The follow-up `pipeline.input_argument_inventory --output NEW.json` verifies
+all 5,837 source call expressions. 254 take no explicit arguments and 5,583
+take one or more. Among the latter, 5,167 have a name read in a supported
+argument expression, including nested expressions. For 347 sites, a preceding
+local predicate reads a name used in an argument; 217 have original line
+co-membership for that predicate and call in the name's argument slice.
+4,402 sites have a matched argument slice, retaining duplicate entries' variable
+identities. These signals include non-payload arguments and shared object names.
+Receiver-held input and conditions in callers/helpers remain outside this screen.
+See `pipeline/artifacts/test_code_ratio/2026-12-14-input-argument-inventory-v1.json`.
+
+The slice-first follow-up is `py -3.14 -B -m pipeline.input_slice_decisions
+--output NEW.json`. It starts at an indexed argument or simple receiver and
+uses hash-verified source for local assignment links and branch consequences.
+It assessed 5,166/5,837 sites (140/254 zero-argument sites). 547 sites had a
+slice-selected local predicate. 280 had a candidate early exit, assertion or
+conditional reassignment. Enclosing conditions are separate evidence of
+conditional execution. These counts include configuration and receiver state.
+Source review must verify payload identity and intervention. Assignment traces
+are bounded to four local links and do not inspect helper implementations.
+The JSON records the slice IDs, joins and source action lines in
+`pipeline/artifacts/test_code_ratio/2026-12-14-input-slice-decisions-v1.json`.
+
+**Input/output coverage recovery (2026-12-14).** Run
+`py -3.14 -B -m pipeline.recover_slice_coverage --output NEW.json`.
+Over previously unassessed call sites, verify the AST binding against indexed
+slice variables, including duplicate and differently labelled entries. Accept
+named loop items and assigned field/subscript projections of results. For
+inputs, check comprehension iterables and arguments used to construct a receiver.
+Input coverage reaches 5,219/5,837 (+53; no additional action candidates).
+Output coverage reaches 4,065/5,837 (+766; 11 additional action candidates).
+The 766 comprise 338 direct bindings, 45 assigned projections and 383 iteration
+items. Paths and marks are in
+`pipeline/artifacts/test_code_ratio/2026-12-14-slice-coverage-recovery-v1.json`.
+Use the broader rules explicitly when comparing to the frozen runs. Direct
+returns, opaque wrappers and discarded values need separate source follow-up.
+
+**Direct-return caller follow-up (2026-12-14).** Run
+`py -3.14 -B -m pipeline.returned_output_callers --output NEW.json`.
+Of the 400 unresolved direct-return sites, 27 have a same-file direct caller
+resolved by lexical name and a saved production slice for its result binding.
+Three producer sites have caller-side rejection candidates. Two are TruLens
+retry paths sharing the same downstream checks. Total output coverage is
+4,092/5,837 with 79 action-candidate sites under the expanded rules. Another
+69 sites have caller leads only, 51 have decorated or conditional definitions,
+and 253 lack a supported caller. Dynamic self dispatch remains a review lead.
+Saved source locations, slice IDs and alternate return lines are in
+`pipeline/artifacts/test_code_ratio/2026-12-14-returned-output-callers-v1.json`.
+
+**Nested output follow-up (2026-12-14).** Of 509 unresolved nested expressions,
+307 pass through a wrapper call. The producer `pipeline.nested_output_consumers`
+recognizes import-verified typing.cast, asyncio.run and awaited asyncio.wait_for.
+Source establishes the inner call's value slot and local result binding. Requiring
+the inner call line in the result slice recovered eight sites (v1). Allowing
+the verified binding line as a slice anchor recovered 51 total (v2), with zero
+new action candidates. The saved flags distinguish these evidence routes.
+Output coverage is 4,143/5,837 with 79 candidate sites and 1,694 unresolved;
+458 unresolved sites are in the nested-expression group. See
+`pipeline/artifacts/test_code_ratio/2026-12-14-nested-output-consumers-v2.json`.
+
 **Testing terminology and Joern follow-up (2026-12-12).** In current reporting,
 checks made by tests are **tests of LLM responses or response-dependent effects**.
 Use **guardrail** for runtime mechanisms. Historical artifacts retain their saved
