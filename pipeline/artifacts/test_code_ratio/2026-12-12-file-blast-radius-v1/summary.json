@@ -1,0 +1,35 @@
+{
+  "repository_report": "pipeline\\artifacts\\test_code_ratio\\2026-12-12-retained-blast-radius-v1\\report.json",
+  "inputs": {
+    "decisions": {
+      "path": "pipeline\\artifacts\\test_code_ratio\\2026-12-12-observed-decisions-v1\\report.json",
+      "sha256": "caca264faef660d9bec9799aed77c57400c004fdfefae7a5520f58332752096b"
+    },
+    "calls": {
+      "path": "pipeline\\artifacts\\response_guardrail_slices\\2026-11-04-v1\\calls.csv",
+      "sha256": "403a11c2b0fa6ec357b8d86e49db7dfc01624c25481946db0e0394986216f929"
+    },
+    "invokers": {
+      "path": "pipeline\\artifacts\\llm_invokers_all.csv",
+      "sha256": "7bfdbd006fd43c6d86e74a020a390d542b2a8bb1ab0bbac1600a2e9103a86a50"
+    },
+    "health": {
+      "path": "pipeline\\artifacts\\call_graph_health.csv",
+      "sha256": "e51e36fb0d3c0ee7ebe9b5d6af7052e466708997e870ff26f5926c6d3cb618cd"
+    }
+  },
+  "denominator": "Tracked regular .py files at the recorded decision revision, including tests.",
+  "caller_pct": "Files containing a caller at positive distance from an eligible call, including same-file callers.",
+  "additional_pct": "Caller files without an eligible direct call.",
+  "any_touched_pct": "Distinct direct-call or caller files as a percentage of tracked Python files.",
+  "limitation": "Saved static caller paths retain one parent per invoker. Blank percentages indicate unavailable measurements.",
+  "repositories": 396,
+  "measured": 361,
+  "median_percent": {
+    "direct_pct": 2.4390243902439024,
+    "caller_pct": 4.43213296398892,
+    "additional_pct": 2.7777777777777777,
+    "any_touched_pct": 7.216494845360825
+  },
+  "repos_with_additional_files": 264
+}

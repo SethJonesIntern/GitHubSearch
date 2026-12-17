@@ -20,7 +20,7 @@ sampling. Full-corpus source/slice regeneration still needs the PC.
 
 ### Paper scope-cut branch (2026-12-12)
 
-On `codex/paper-scope-cuts`, the reviewed test-code-volume screen retained 396
+On `paper-scope-cuts`, the reviewed test-code-volume screen retained 396
 of the 644 observed applications. The 248 screening exclusions apply to the
 new branch-local outputs. The canonical audit sheet and frozen inventories are
 the source for the earlier counts. See EXCLUSIONS.md §20 for the rule and the
@@ -33,7 +33,9 @@ filtered complete-case method frame has 4,517 of 7,642 methods in 353 repos.
 It has 189 methods with saved correspondence, 40 with identified automated
 runtime guardrails, and 105 with identified automated test-suite guardrails.
 These counts inherit the frozen source-review and detection limitations. The
-call-graph blast-radius rerun is tracked separately below.
+repository and file blast-radius reports are saved under
+`2026-12-12-retained-blast-radius-v1/` and `2026-12-12-file-blast-radius-v1/`
+in the same artifact collection.
 
 The same 353 complete-case repositories support a focal-method comparison.
 pyMethods2Test mapped at least one test to 189/4,517 methods with a detected
@@ -43,6 +45,30 @@ Other methods have no detected direct in-scope framework call and may include
 transitive invokers or missed calls. See
 `pipeline/artifacts/test_code_ratio/2026-12-12-paired-focal-comparison-v1/summary.json`
 for per-repo counts, exact-match sensitivity, and saved input hashes.
+
+**Current input detector labels (2026-12-14).** Use `specs/runtime-input-checks.md`
+and `pipeline.input_detector_labels`. Among 5,837 retained call sites, the
+pre-call action and payload-slot rules yield 29 Found and 5,808 Not Found.
+The two qualifying actions are a conditional stop before invocation and a
+conditional change to the input sent. Before checking the payload link, 265
+sites match either action. The payload-slot rule is a conservative syntactic proxy; human
+validation is pending. The per-site labels, evidence and input hashes are in
+`pipeline/artifacts/test_code_ratio/2026-12-14-input-detector-labels-v2.json`.
+
+**Pre-call function use (2026-12-14).** A separate local source inventory,
+`pipeline.input_function_use`, recognizes 4,820 explicit input argument slots
+at 4,755 of the 5,837 retained sites. Function results feed 1,338 sites;
+at 804 sites an earlier call receives a tracked input value or uses it as a
+method receiver. The overlap is 116 sites, giving 2,026 sites and 2,042 slots
+with either signal. This measure includes formatting and logging and uses a
+broader positional-argument rule than the input guardrail detector. See
+`pipeline/artifacts/test_code_ratio/2026-12-14-input-function-use-v1.json`.
+
+**Current output detector labels (2026-12-14).** `pipeline.output_detector_labels`
+combines the local, binding-recovery, caller and nested-wrapper results. The saved
+`2026-12-14-output-detector-labels-v1.json` records 79 Found and 5,758 Not Found.
+The separate `2026-12-14-wrapper-source-pilot-v1.json` preserves supplemental
+source observations outside those detector counts.
 
 **Input conditions (2026-12-14).** The retained-scope pilot uses
 `py -3.14 -B -m pipeline.input_slice_conditions --output NEW.json`.
@@ -699,6 +725,9 @@ haystack-core-integrations.
   machine; git can't merge two machines' edits to it.
 
 ## Conventions
+
+- **Naming:** Use descriptive, task-based names for branches, scripts and
+  artifacts. Omit AI assistant names and prefixes.
 
 - **`py -3.14` always** (pyan3 requires it).
 - **Cuts are filters, never deletions.** A cut repo keeps its row and raw data; only

@@ -1,0 +1,109 @@
+{
+  "checkpoint": "358430670ca0e52ad04b79ef7c7055165764c2cd",
+  "selection": "Purposive: every unresolved _strip_fences call in kjgpta/tracesage and normalize_content call in TauricResearch/TradingAgents in nested-output-consumers-v2.",
+  "input_sha256": "eb4a5cdabe17d642da6a1c6771e090a72b6cac21a2f2a5765d7b2c636f1bcc81",
+  "method": "Static source reading by assistant. No execution of mined project code or independent human review.",
+  "findings": {
+    "code_demo": "Fence extraction and stripping format the generated code. The workflow applies fixed palindrome assertions to the candidate and uses subprocess success to route to completion or regeneration. The retry cap allows completion after failure. Four producer sites in two versions of the same example.",
+    "provider_adapter": "If response.content is a list, retain text blocks and strings, drop other blocks, join nonempty texts, and replace response.content. This enforces an output representation before return. No semantic-quality verdict identified in this helper. Five adapters use the same implementation."
+  },
+  "sources": {
+    "TauricResearch_TradingAgents/tradingagents/llm_clients/anthropic_client.py": {
+      "sha256": "ecc72a34014310ea277cd02af33be5630b356f101983c3fd7aea515c21e70a02",
+      "matches_frozen_hash": true
+    },
+    "TauricResearch_TradingAgents/tradingagents/llm_clients/base_client.py": {
+      "sha256": "bf799cf5944909bc2785719a154da4b19932b87d09d3f1e13ba51794615b3239",
+      "matches_frozen_hash": null
+    },
+    "TauricResearch_TradingAgents/tradingagents/llm_clients/azure_client.py": {
+      "sha256": "a0a7b9cfd86a9c8669360e7c40c70f525d7c5dfa76945747781f72efc9a19407",
+      "matches_frozen_hash": true
+    },
+    "TauricResearch_TradingAgents/tradingagents/llm_clients/bedrock_client.py": {
+      "sha256": "51fa12b9391effa1c9ae07b588a823bec5e64cd9bab48864431a8aec322a6da0",
+      "matches_frozen_hash": true
+    },
+    "TauricResearch_TradingAgents/tradingagents/llm_clients/google_client.py": {
+      "sha256": "1cc78daf788e124d48237cd25999a451e80115d96310f9540eda2bfaa2db33f7",
+      "matches_frozen_hash": true
+    },
+    "TauricResearch_TradingAgents/tradingagents/llm_clients/openai_client.py": {
+      "sha256": "cedb077f38a3e1dbe907108b4b595faa3b704914fd5da790f3b22ee8d5d4ab14",
+      "matches_frozen_hash": true
+    },
+    "kjgpta_tracesage/examples/showcase/25_self_correcting_codegen/after.py": {
+      "sha256": "605b2f490e213ce47924a0a7144e22862e7e9f8a00120e398ced23271c41f489",
+      "matches_frozen_hash": true
+    },
+    "kjgpta_tracesage/examples/showcase/25_self_correcting_codegen/before.py": {
+      "sha256": "1f03009f4abfe3139863a893603a64da181999dd9a360b4a73c9ab4a20d9ba86",
+      "matches_frozen_hash": true
+    }
+  },
+  "cases": [
+    {
+      "call_id": "TauricResearch_TradingAgents/tradingagents/llm_clients/anthropic_client.py::50::33",
+      "family": "provider_adapter",
+      "helper_file": "TauricResearch_TradingAgents/tradingagents/llm_clients/base_client.py",
+      "helper_lines": "6-22",
+      "downstream_lines": "response returned to adapter caller"
+    },
+    {
+      "call_id": "TauricResearch_TradingAgents/tradingagents/llm_clients/azure_client.py::18::33",
+      "family": "provider_adapter",
+      "helper_file": "TauricResearch_TradingAgents/tradingagents/llm_clients/base_client.py",
+      "helper_lines": "6-22",
+      "downstream_lines": "response returned to adapter caller"
+    },
+    {
+      "call_id": "TauricResearch_TradingAgents/tradingagents/llm_clients/bedrock_client.py::35::37",
+      "family": "provider_adapter",
+      "helper_file": "TauricResearch_TradingAgents/tradingagents/llm_clients/base_client.py",
+      "helper_lines": "6-22",
+      "downstream_lines": "response returned to adapter caller"
+    },
+    {
+      "call_id": "TauricResearch_TradingAgents/tradingagents/llm_clients/google_client.py::17::33",
+      "family": "provider_adapter",
+      "helper_file": "TauricResearch_TradingAgents/tradingagents/llm_clients/base_client.py",
+      "helper_lines": "6-22",
+      "downstream_lines": "response returned to adapter caller"
+    },
+    {
+      "call_id": "TauricResearch_TradingAgents/tradingagents/llm_clients/openai_client.py::36::33",
+      "family": "provider_adapter",
+      "helper_file": "TauricResearch_TradingAgents/tradingagents/llm_clients/base_client.py",
+      "helper_lines": "6-22",
+      "downstream_lines": "response returned to adapter caller"
+    },
+    {
+      "call_id": "kjgpta_tracesage/examples/showcase/25_self_correcting_codegen/after.py::101::35",
+      "family": "code_demo",
+      "helper_file": "kjgpta_tracesage/examples/showcase/25_self_correcting_codegen/after.py",
+      "helper_lines": "55-57",
+      "downstream_lines": "40-44,60-71,100-128,141"
+    },
+    {
+      "call_id": "kjgpta_tracesage/examples/showcase/25_self_correcting_codegen/after.py::110::18",
+      "family": "code_demo",
+      "helper_file": "kjgpta_tracesage/examples/showcase/25_self_correcting_codegen/after.py",
+      "helper_lines": "55-57",
+      "downstream_lines": "40-44,60-71,100-128,141"
+    },
+    {
+      "call_id": "kjgpta_tracesage/examples/showcase/25_self_correcting_codegen/before.py::103::18",
+      "family": "code_demo",
+      "helper_file": "kjgpta_tracesage/examples/showcase/25_self_correcting_codegen/before.py",
+      "helper_lines": "48-50",
+      "downstream_lines": "33-37,53-64,93-121,132"
+    },
+    {
+      "call_id": "kjgpta_tracesage/examples/showcase/25_self_correcting_codegen/before.py::94::35",
+      "family": "code_demo",
+      "helper_file": "kjgpta_tracesage/examples/showcase/25_self_correcting_codegen/before.py",
+      "helper_lines": "48-50",
+      "downstream_lines": "33-37,53-64,93-121,132"
+    }
+  ]
+}

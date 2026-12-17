@@ -1,0 +1,3607 @@
+{
+  "any_llm_reach": {
+    "count": 396,
+    "denominator": 396,
+    "percent": 100.0
+  },
+  "usable_graph_coverage": {
+    "count": 361,
+    "denominator": 396,
+    "percent": 91.16161616161617
+  },
+  "downstream_reach": {
+    "count": 305,
+    "denominator": 361,
+    "percent": 84.48753462603878
+  },
+  "function_share_median_pct": {
+    "indexed_direct_functions": 0.5388272583201268,
+    "transitive_only_functions": 1.2552301255230125
+  },
+  "repos_in_function_medians": 361,
+  "interpretation": "Static detections in the supplied call inventory and saved single-parent invoker paths.",
+  "repositories": [
+    {
+      "repo": "0ca/BoxPwnr",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1678,
+      "indexed_direct_functions": 7,
+      "transitive_only_functions": 83
+    },
+    {
+      "repo": "10xHub/Agentflow",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 5701,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 24
+    },
+    {
+      "repo": "AI-NAtive-I/agent-ros-bridge",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 5706,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "Acacian/aegis",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 8970,
+      "indexed_direct_functions": 9,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "Agentic-AI-Coach/AgenticAICoach",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 393,
+      "indexed_direct_functions": 16,
+      "transitive_only_functions": 20
+    },
+    {
+      "repo": "Aggregate-Intellect/sherpa",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1112,
+      "indexed_direct_functions": 33,
+      "transitive_only_functions": 307
+    },
+    {
+      "repo": "AleksNeStu/ai-real-estate-assistant",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 10573,
+      "indexed_direct_functions": 21,
+      "transitive_only_functions": 114
+    },
+    {
+      "repo": "Alex8791-cyber/cognithor",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 29560,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "ArchAI-Labs/code_explainer",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 87,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "Arize-ai/openinference",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4698,
+      "indexed_direct_functions": 154,
+      "transitive_only_functions": 21
+    },
+    {
+      "repo": "AstraSolis/astrbot_proactive_reply",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 571,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 4
+    },
+    {
+      "repo": "Ayleovelle/astrbot_plugin_sylanne",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 7610,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 80
+    },
+    {
+      "repo": "AzulClaw/AzulClaw-Core",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1355,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 525
+    },
+    {
+      "repo": "Azure-Samples/holiday-peak-hub",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4801,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "Azure/agentops",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 2601,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "Azure/gpt-rag-orchestrator",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1282,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 9
+    },
+    {
+      "repo": "BG8CFB/TradingAgents-CN",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4824,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 26
+    },
+    {
+      "repo": "BeautyyuYanli/Kapybara",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1090,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 27
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 62962,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 41
+    },
+    {
+      "repo": "BioGeMT/agentomics-ml",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 754,
+      "indexed_direct_functions": 7,
+      "transitive_only_functions": 6
+    },
+    {
+      "repo": "BjornMelin/docmind-ai-llm",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3155,
+      "indexed_direct_functions": 17,
+      "transitive_only_functions": 68
+    },
+    {
+      "repo": "Chrisolande/Medical-Research-Assistant",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 288,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 12
+    },
+    {
+      "repo": "Cisco-Talos/PEAK-Assistant",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 524,
+      "indexed_direct_functions": 13,
+      "transitive_only_functions": 23
+    },
+    {
+      "repo": "Citrus-bit/Anaxa",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2825,
+      "indexed_direct_functions": 32,
+      "transitive_only_functions": 49
+    },
+    {
+      "repo": "Corpus-OS/corpusos",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 5575,
+      "indexed_direct_functions": 52,
+      "transitive_only_functions": 48
+    },
+    {
+      "repo": "DataDog/dd-trace-py",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 26267,
+      "indexed_direct_functions": 171,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "Devsoul2026/Hermes-One-Click",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 47004,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "ENDEVSOLS/Long-Trainer",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 316,
+      "indexed_direct_functions": 13,
+      "transitive_only_functions": 7
+    },
+    {
+      "repo": "EPFLiGHT/mmore",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1318,
+      "indexed_direct_functions": 22,
+      "transitive_only_functions": 495
+    },
+    {
+      "repo": "EfficientContext/ContextPilot",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1314,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 55
+    },
+    {
+      "repo": "EpicStaff/EpicStaff",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 12485,
+      "indexed_direct_functions": 219,
+      "transitive_only_functions": 3406
+    },
+    {
+      "repo": "EvoScientist/EvoScientist",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6412,
+      "indexed_direct_functions": 29,
+      "transitive_only_functions": 2290
+    },
+    {
+      "repo": "ExtensionShield/ExtensionShield",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1742,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 72
+    },
+    {
+      "repo": "FaustoS88/Pydantic-AI-Pinescript-Expert",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 201,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 6
+    },
+    {
+      "repo": "FlanChanXwO/astrbot_plugin_rsshub",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2283,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 3
+    },
+    {
+      "repo": "FlanChanXwO/astrbot_plugin_status",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 191,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "FusionBrainLab/gigaevo-core",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 14496,
+      "indexed_direct_functions": 151,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "GetBindu/Bindu",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2146,
+      "indexed_direct_functions": 33,
+      "transitive_only_functions": 5
+    },
+    {
+      "repo": "GhostInShells/MOSShell",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 8142,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "Gianthard-cyh/ValiRef",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 634,
+      "indexed_direct_functions": 7,
+      "transitive_only_functions": 4
+    },
+    {
+      "repo": "GoogleCloudPlatform/cloud-learning-platform",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4644,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 14
+    },
+    {
+      "repo": "GoogleCloudPlatform/core-solution-services",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1306,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 39
+    },
+    {
+      "repo": "GoogleCloudPlatform/terraform-genai-rag",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 301,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 11
+    },
+    {
+      "repo": "GrafeoDB/grafeo-memory",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 822,
+      "indexed_direct_functions": 10,
+      "transitive_only_functions": 347
+    },
+    {
+      "repo": "Grigorij-Dudnik/Clean-Coder-AI",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 222,
+      "indexed_direct_functions": 13,
+      "transitive_only_functions": 23
+    },
+    {
+      "repo": "HKUDS/MGP",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 821,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "HKUDS/ViMax",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 630,
+      "indexed_direct_functions": 17,
+      "transitive_only_functions": 39
+    },
+    {
+      "repo": "HKUDS/Vibe-Trading",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 14386,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "Haohao-end/openagent",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4134,
+      "indexed_direct_functions": 49,
+      "transitive_only_functions": 137
+    },
+    {
+      "repo": "Health-Informatics-UoN/lettuce",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 227,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "HimanshuMohanty-Git24/RakshaQuant",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1003,
+      "indexed_direct_functions": 7,
+      "transitive_only_functions": 33
+    },
+    {
+      "repo": "Hmbown/rlmagents",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4137,
+      "indexed_direct_functions": 140,
+      "transitive_only_functions": 331
+    },
+    {
+      "repo": "IABTechLab/buyer-agent",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 5185,
+      "indexed_direct_functions": 7,
+      "transitive_only_functions": 40
+    },
+    {
+      "repo": "IABTechLab/seller-agent",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2959,
+      "indexed_direct_functions": 7,
+      "transitive_only_functions": 47
+    },
+    {
+      "repo": "IBM/ibm-watsonx-orchestrate-adk",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 5099,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 3614
+    },
+    {
+      "repo": "IBM/oic-i-agentic-ai-tutorials",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 986,
+      "indexed_direct_functions": 13,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "Insight-Services-APAC/ingenious",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2803,
+      "indexed_direct_functions": 16,
+      "transitive_only_functions": 33
+    },
+    {
+      "repo": "JetXu-LLM/llama-github",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 297,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "JohnnyFiv3r/Core-Memory",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6074,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 2104
+    },
+    {
+      "repo": "KasarLabs/cairo-coder",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 424,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "LearningCircuit/local-deep-research",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 44748,
+      "indexed_direct_functions": 106,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "Leeroo-AI/kapso",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2345,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 5
+    },
+    {
+      "repo": "MODSetter/SurfSense",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 11635,
+      "indexed_direct_functions": 59,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "MSDLLCpapers/teal-agents",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2001,
+      "indexed_direct_functions": 20,
+      "transitive_only_functions": 10
+    },
+    {
+      "repo": "MantisAI/sieves",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 706,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "MarksStuff/github-agent",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1819,
+      "indexed_direct_functions": 11,
+      "transitive_only_functions": 16
+    },
+    {
+      "repo": "MemMachine/MemMachine",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 5103,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "MemoriLabs/Memori",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 2199,
+      "indexed_direct_functions": 48,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "MigoXLab/dingo",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2092,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 3
+    },
+    {
+      "repo": "NVIDIA-AI-Blueprints/aiq",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 5009,
+      "indexed_direct_functions": 168,
+      "transitive_only_functions": 923
+    },
+    {
+      "repo": "NVIDIA-AI-Blueprints/biomedical-aiq-research-agent",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 72,
+      "indexed_direct_functions": 13,
+      "transitive_only_functions": 6
+    },
+    {
+      "repo": "NVIDIA/NeMo-Agent-Toolkit",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 12437,
+      "indexed_direct_functions": 100,
+      "transitive_only_functions": 128
+    },
+    {
+      "repo": "NVIDIA/SkillSpector",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2730,
+      "indexed_direct_functions": 17,
+      "transitive_only_functions": 303
+    },
+    {
+      "repo": "Nantero1/ai-first-devops-toolkit",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 506,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 64
+    },
+    {
+      "repo": "NorthlandPositronics/Cogtrix",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 15775,
+      "indexed_direct_functions": 111,
+      "transitive_only_functions": 7286
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 68051,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "Noveum/noveum-trace",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4345,
+      "indexed_direct_functions": 68,
+      "transitive_only_functions": 19
+    },
+    {
+      "repo": "NuGuardAI/nuguard",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6726,
+      "indexed_direct_functions": 14,
+      "transitive_only_functions": 65
+    },
+    {
+      "repo": "OPPO-PersonalAI/Agent-KB",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6514,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 3
+    },
+    {
+      "repo": "Open-Source-Legal/OpenContracts",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 18687,
+      "indexed_direct_functions": 9,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "OpenDCAI/Mycel",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6738,
+      "indexed_direct_functions": 63,
+      "transitive_only_functions": 675
+    },
+    {
+      "repo": "OpenDCAI/OpenResearchFlow",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4597,
+      "indexed_direct_functions": 23,
+      "transitive_only_functions": 1857
+    },
+    {
+      "repo": "OpenDataBox/Workspace-Bench",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6365,
+      "indexed_direct_functions": 177,
+      "transitive_only_functions": 1461
+    },
+    {
+      "repo": "OpenGradient/tee-gateway",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 781,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 90
+    },
+    {
+      "repo": "PlagueHO/microsoft-foundry-jumpstart",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 856,
+      "indexed_direct_functions": 9,
+      "transitive_only_functions": 12
+    },
+    {
+      "repo": "PostHog/posthog",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 161716,
+      "indexed_direct_functions": 255,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "PostHog/posthog-python",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 3123,
+      "indexed_direct_functions": 53,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "PrefectHQ/marvin",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1105,
+      "indexed_direct_functions": 26,
+      "transitive_only_functions": 202
+    },
+    {
+      "repo": "Privatris/AgentLeak",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1171,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 3
+    },
+    {
+      "repo": "PurpleAILAB/Decepticon",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 7558,
+      "indexed_direct_functions": 42,
+      "transitive_only_functions": 8
+    },
+    {
+      "repo": "PyPilot-ai/PyPilot-ai",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 772,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 33
+    },
+    {
+      "repo": "Qredence/agentic-kernel",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1622,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 15
+    },
+    {
+      "repo": "Qredence/fleet-rlm",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 4369,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "RHEcosystemAppEng/sast-ai-workflow",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1709,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 61
+    },
+    {
+      "repo": "Renyus/astrbot_plugin_self_evolution",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1511,
+      "indexed_direct_functions": 7,
+      "transitive_only_functions": 12
+    },
+    {
+      "repo": "Rishabh-Bajpai/Chanakya-Local-Friend",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1709,
+      "indexed_direct_functions": 19,
+      "transitive_only_functions": 365
+    },
+    {
+      "repo": "Root-IO-Labs/open-agent-teams",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3736,
+      "indexed_direct_functions": 133,
+      "transitive_only_functions": 256
+    },
+    {
+      "repo": "Rvosy/Sakura",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6499,
+      "indexed_direct_functions": 41,
+      "transitive_only_functions": 2820
+    },
+    {
+      "repo": "SALT-NLP/autometrics",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1685,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 522
+    },
+    {
+      "repo": "SHAdd0WTAka/Zen-Ai-Pentest",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 36569,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 252
+    },
+    {
+      "repo": "SREGym/SREGym",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3431,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 7
+    },
+    {
+      "repo": "SarthakJariwala/sqlsaber",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2420,
+      "indexed_direct_functions": 17,
+      "transitive_only_functions": 1432
+    },
+    {
+      "repo": "Scottcjn/rustchain-bounties",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 2037,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "ScrapeGraphAI/Scrapegraph-ai",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 848,
+      "indexed_direct_functions": 29,
+      "transitive_only_functions": 112
+    },
+    {
+      "repo": "Serverless-Devs/agentrun-sdk-python",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6724,
+      "indexed_direct_functions": 38,
+      "transitive_only_functions": 3
+    },
+    {
+      "repo": "Significant-Gravitas/AutoGPT",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 22411,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "SocialAI-tianji/Tianji",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 292,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "SponsioLabs/Sponsio",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3808,
+      "indexed_direct_functions": 7,
+      "transitive_only_functions": 7
+    },
+    {
+      "repo": "SuperagenticAI/superqode",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 13514,
+      "indexed_direct_functions": 10,
+      "transitive_only_functions": 8521
+    },
+    {
+      "repo": "TauricResearch/TradingAgents",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 820,
+      "indexed_direct_functions": 15,
+      "transitive_only_functions": 141
+    },
+    {
+      "repo": "TencentBlueKing/bk-aidev-agent",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4483,
+      "indexed_direct_functions": 125,
+      "transitive_only_functions": 336
+    },
+    {
+      "repo": "Text2SqlAgent/text2sql-framework",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 180,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 5
+    },
+    {
+      "repo": "The-School-of-AI/Arcturus",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4806,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 2957
+    },
+    {
+      "repo": "The-Swarm-Corporation/swarms-memory",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 301,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "ThreeMoonsLab/agents-shipgate",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 7865,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "TracecatHQ/tracecat",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 16767,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "Trampoline-AI/predict-rlm",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3998,
+      "indexed_direct_functions": 52,
+      "transitive_only_functions": 69
+    },
+    {
+      "repo": "UiPath/uipath-integrations-python",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2035,
+      "indexed_direct_functions": 55,
+      "transitive_only_functions": 89
+    },
+    {
+      "repo": "Upsonic/Upsonic",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 12641,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 40
+    },
+    {
+      "repo": "VirtualPatientEngine/AIAgents4Pharma",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1500,
+      "indexed_direct_functions": 78,
+      "transitive_only_functions": 38
+    },
+    {
+      "repo": "Wh1isper/ya-mono",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 7751,
+      "indexed_direct_functions": 74,
+      "transitive_only_functions": 1428
+    },
+    {
+      "repo": "WhitzardAgent/snowl",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3282,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 25
+    },
+    {
+      "repo": "Yanyutin753/LambChat",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 8353,
+      "indexed_direct_functions": 28,
+      "transitive_only_functions": 376
+    },
+    {
+      "repo": "Zhenhaooo/PCASim",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 459,
+      "indexed_direct_functions": 45,
+      "transitive_only_functions": 15
+    },
+    {
+      "repo": "aaronjmars/MiroShark",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3295,
+      "indexed_direct_functions": 15,
+      "transitive_only_functions": 10
+    },
+    {
+      "repo": "aegra/aegra",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3235,
+      "indexed_direct_functions": 7,
+      "transitive_only_functions": 50
+    },
+    {
+      "repo": "agencyenterprise/draft-detective",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2172,
+      "indexed_direct_functions": 58,
+      "transitive_only_functions": 124
+    },
+    {
+      "repo": "agentbay-ai/wuying-agentbay-sdk",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6119,
+      "indexed_direct_functions": 18,
+      "transitive_only_functions": 13
+    },
+    {
+      "repo": "agentguard-ai/tealtiger",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1768,
+      "indexed_direct_functions": 15,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "agentiqs/mcp-kit-python",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 469,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "agentscope-ai/agentscope",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4993,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 4
+    },
+    {
+      "repo": "agentscope-ai/agentscope-runtime",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2665,
+      "indexed_direct_functions": 11,
+      "transitive_only_functions": 3
+    },
+    {
+      "repo": "agentstack-ai/AgentStack",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 824,
+      "indexed_direct_functions": 10,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "agiresearch/AIOS",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1518,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 6
+    },
+    {
+      "repo": "agiresearch/Cerebrum",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1533,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "ai-christianson/RA.Aid",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1475,
+      "indexed_direct_functions": 24,
+      "transitive_only_functions": 71
+    },
+    {
+      "repo": "ai-forever/giga_agent",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4395,
+      "indexed_direct_functions": 55,
+      "transitive_only_functions": 1272
+    },
+    {
+      "repo": "aiteachme/AITeachMe",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 5997,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "aivrar/portable-hermes-agent",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 56371,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "alibaba/loongsuite-python",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 12028,
+      "indexed_direct_functions": 109,
+      "transitive_only_functions": 17
+    },
+    {
+      "repo": "allenai/agent-baselines",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 436,
+      "indexed_direct_functions": 7,
+      "transitive_only_functions": 124
+    },
+    {
+      "repo": "amazon-science/CodeAssistBench",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2291,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 13
+    },
+    {
+      "repo": "anchorco/anchor-sdk",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 279,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 4
+    },
+    {
+      "repo": "andrewbartels1/SolidworksMCP-python",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3387,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 1307
+    },
+    {
+      "repo": "apache/airflow",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 57029,
+      "indexed_direct_functions": 16,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "apache/burr",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2458,
+      "indexed_direct_functions": 18,
+      "transitive_only_functions": 106
+    },
+    {
+      "repo": "arcprize/ARC-AGI-3-Agents",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 246,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 4
+    },
+    {
+      "repo": "arieradle/shekel",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 2640,
+      "indexed_direct_functions": 128,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "arklexai/arksim",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1521,
+      "indexed_direct_functions": 13,
+      "transitive_only_functions": 4
+    },
+    {
+      "repo": "arm/metis",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1945,
+      "indexed_direct_functions": 16,
+      "transitive_only_functions": 903
+    },
+    {
+      "repo": "arun-gupta/agentic-tictactoe",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 843,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 65
+    },
+    {
+      "repo": "ascending-llc/jarvis-registry",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 5090,
+      "indexed_direct_functions": 18,
+      "transitive_only_functions": 50
+    },
+    {
+      "repo": "auth0/auth0-ai-python",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 335,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "avnlp/dspy-opt",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 118,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "aws-samples/sample-apj-sup-sa",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 4501,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "awslabs/llm-evaluation-system",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 1538,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "awslabs/threat-designer",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 997,
+      "indexed_direct_functions": 20,
+      "transitive_only_functions": 25
+    },
+    {
+      "repo": "axsaucedo/pydantic-ai-server",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 701,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 28
+    },
+    {
+      "repo": "baserow/baserow",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 20240,
+      "indexed_direct_functions": 14,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "basicmachines-co/basic-memory",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 10947,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "basnijholt/agent-cli",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2744,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 101
+    },
+    {
+      "repo": "beatwad/LinkedIn-AI-Job-Applier-Ultimate",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1521,
+      "indexed_direct_functions": 42,
+      "transitive_only_functions": 141
+    },
+    {
+      "repo": "benseverndev-oss/goldenmatch",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 26734,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "bibinprathap/VeritasGraph",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 8609,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "bmigette/BA2TradePlatform",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 10026,
+      "indexed_direct_functions": 37,
+      "transitive_only_functions": 544
+    },
+    {
+      "repo": "borealBytes/dokploy-wizard",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4327,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 288
+    },
+    {
+      "repo": "boringdata/boring-semantic-layer",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2986,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 147
+    },
+    {
+      "repo": "braintrustdata/braintrust-sdk-python",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 4887,
+      "indexed_direct_functions": 67,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "brevia-ai/brevia",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 505,
+      "indexed_direct_functions": 24,
+      "transitive_only_functions": 16
+    },
+    {
+      "repo": "bvcyber/Cyber-AutoAgent-ng",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1809,
+      "indexed_direct_functions": 7,
+      "transitive_only_functions": 627
+    },
+    {
+      "repo": "bytedance/deer-flow",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 17902,
+      "indexed_direct_functions": 160,
+      "transitive_only_functions": 8748
+    },
+    {
+      "repo": "chaosblade-io/chaosblade",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6017,
+      "indexed_direct_functions": 37,
+      "transitive_only_functions": 3179
+    },
+    {
+      "repo": "chattermate/chattermate.chat",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 5279,
+      "indexed_direct_functions": 11,
+      "transitive_only_functions": 74
+    },
+    {
+      "repo": "cisco-ai-defense/ai-defense-python-sdk",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3590,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 39
+    },
+    {
+      "repo": "cmpnd-ai/dspy-cli",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 355,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "codeligence/dev-agents",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1734,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 13
+    },
+    {
+      "repo": "codemie-ai/codemie",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 24702,
+      "indexed_direct_functions": 99,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "cognizant-ai-lab/neuro-san-studio",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1823,
+      "indexed_direct_functions": 10,
+      "transitive_only_functions": 287
+    },
+    {
+      "repo": "coredipper/operon",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4838,
+      "indexed_direct_functions": 7,
+      "transitive_only_functions": 21
+    },
+    {
+      "repo": "crestalnetwork/intentkit",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3931,
+      "indexed_direct_functions": 68,
+      "transitive_only_functions": 155
+    },
+    {
+      "repo": "cvs-health/uqlm",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 934,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 190
+    },
+    {
+      "repo": "datarobot-community/datarobot-agent-templates",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 429,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "datarobot-oss/datarobot-genai",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 7433,
+      "indexed_direct_functions": 34,
+      "transitive_only_functions": 18
+    },
+    {
+      "repo": "datastax/ragstack-ai",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 598,
+      "indexed_direct_functions": 12,
+      "transitive_only_functions": 8
+    },
+    {
+      "repo": "datawhalechina/vibe-blog",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3440,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 229
+    },
+    {
+      "repo": "daxa-ai/pebblo",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 516,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "dbt-labs/dbt-mcp",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 1440,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "deepset-ai/hayhooks",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1301,
+      "indexed_direct_functions": 26,
+      "transitive_only_functions": 116
+    },
+    {
+      "repo": "deepset-ai/haystack-core-integrations",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 10432,
+      "indexed_direct_functions": 2064,
+      "transitive_only_functions": 224
+    },
+    {
+      "repo": "depalmar/ai_for_the_win",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3194,
+      "indexed_direct_functions": 21,
+      "transitive_only_functions": 47
+    },
+    {
+      "repo": "diaomin66/astrbot_plugin_omnidraw",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 419,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 139
+    },
+    {
+      "repo": "digitalocean/gradient-adk",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 929,
+      "indexed_direct_functions": 15,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "django-haystack/django-haystack",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1693,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 1144
+    },
+    {
+      "repo": "dog-qiuqiu/invincat",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 5423,
+      "indexed_direct_functions": 18,
+      "transitive_only_functions": 218
+    },
+    {
+      "repo": "double16/Cyber-AutoAgent-ng",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3795,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 1183
+    },
+    {
+      "repo": "drussell23/JARVIS",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 145941,
+      "indexed_direct_functions": 15,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "dshivendra/crewai_mcp_adapter",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 69,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "dunetrace/dunetrace",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 5655,
+      "indexed_direct_functions": 116,
+      "transitive_only_functions": 12
+    },
+    {
+      "repo": "dustland/vibex-py",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1454,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "emanueleielo/ciana-parrot",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 887,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 3
+    },
+    {
+      "repo": "endomorphosis/ipfs_kit_py",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 48892,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "enoch3712/ExtractThinker",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 724,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 101
+    },
+    {
+      "repo": "epam/statgpt-backend",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3963,
+      "indexed_direct_functions": 30,
+      "transitive_only_functions": 1864
+    },
+    {
+      "repo": "ericjiang18/Agent-Q-Mix",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 17575,
+      "indexed_direct_functions": 2249,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "eval-protocol/python-sdk",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3998,
+      "indexed_direct_functions": 14,
+      "transitive_only_functions": 23
+    },
+    {
+      "repo": "evalops/cognitive-dissonance-dspy",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 710,
+      "indexed_direct_functions": 11,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "ezyang/codemcp",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 283,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "facebookresearch/prompt-siren",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1563,
+      "indexed_direct_functions": 12,
+      "transitive_only_functions": 30
+    },
+    {
+      "repo": "forge-sdlc/forge",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3580,
+      "indexed_direct_functions": 10,
+      "transitive_only_functions": 283
+    },
+    {
+      "repo": "future-agi/traceAI",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4861,
+      "indexed_direct_functions": 78,
+      "transitive_only_functions": 8
+    },
+    {
+      "repo": "generative-computing/mellea",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 6207,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "getsentry/sentry-python",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 5156,
+      "indexed_direct_functions": 88,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "getzep/zep",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2559,
+      "indexed_direct_functions": 35,
+      "transitive_only_functions": 10
+    },
+    {
+      "repo": "ggozad/haiku.rag",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3079,
+      "indexed_direct_functions": 17,
+      "transitive_only_functions": 392
+    },
+    {
+      "repo": "ggozad/oterm",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 798,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "ginlix-ai/LangAlpha",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 14637,
+      "indexed_direct_functions": 38,
+      "transitive_only_functions": 6840
+    },
+    {
+      "repo": "gizmax/Sandcastle",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 17247,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 752
+    },
+    {
+      "repo": "googleapis/python-aiplatform",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 76465,
+      "indexed_direct_functions": 12,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "goruck/home-generative-agent",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3563,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 572
+    },
+    {
+      "repo": "gravel-01/proview-desktop",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1343,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 9
+    },
+    {
+      "repo": "grll/mcpadapt",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 123,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "growgraph/ontocast",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2982,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 5
+    },
+    {
+      "repo": "gstranded/RAGLEX",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 478,
+      "indexed_direct_functions": 9,
+      "transitive_only_functions": 6
+    },
+    {
+      "repo": "gusye1234/nano-graphrag",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 364,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "haohervchb/GooseLLM",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 30062,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "hashgraph/hedera-agent-kit-py",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 2013,
+      "indexed_direct_functions": 36,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "hidai25/eval-view",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 4177,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "hinthornw/trustcall",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 88,
+      "indexed_direct_functions": 11,
+      "transitive_only_functions": 8
+    },
+    {
+      "repo": "hsliuping/TradingAgents-CN",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 5073,
+      "indexed_direct_functions": 62,
+      "transitive_only_functions": 122
+    },
+    {
+      "repo": "huggingface/optimum-habana",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 4189,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "hybroai/a2a-adapter",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1170,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 15
+    },
+    {
+      "repo": "i-am-bee/agentstack",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 2087,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "ikamensh/kodo",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2728,
+      "indexed_direct_functions": 13,
+      "transitive_only_functions": 685
+    },
+    {
+      "repo": "ilanbenb/wa_llm",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 217,
+      "indexed_direct_functions": 10,
+      "transitive_only_functions": 9
+    },
+    {
+      "repo": "inclusionAI/AWorld",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 16418,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 9
+    },
+    {
+      "repo": "indexedlabs/pydantic-ai-gepa",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1812,
+      "indexed_direct_functions": 24,
+      "transitive_only_functions": 159
+    },
+    {
+      "repo": "ironcladgeek/FalconSignals",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1524,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 14
+    },
+    {
+      "repo": "it-at-m/zammad-ai",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 510,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 142
+    },
+    {
+      "repo": "jagmarques/asqav-sdk",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 2376,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "jataware/archytas",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 680,
+      "indexed_direct_functions": 14,
+      "transitive_only_functions": 94
+    },
+    {
+      "repo": "jleechanorg/claude-commands",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 5306,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "johnson7788/MultiUserClaw",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 54090,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "jxxghp/MoviePilot",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 13367,
+      "indexed_direct_functions": 13,
+      "transitive_only_functions": 8659
+    },
+    {
+      "repo": "kawayiYokami/astrbot_plugin_angel_heart",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 798,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 8
+    },
+    {
+      "repo": "kayba-ai/agentic-context-engine",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1271,
+      "indexed_direct_functions": 12,
+      "transitive_only_functions": 56
+    },
+    {
+      "repo": "kd-research/Techies",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 171,
+      "indexed_direct_functions": 9,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "kenhuangus/ZeroTrustAgent",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 742,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "kjgpta/tracesage",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 868,
+      "indexed_direct_functions": 143,
+      "transitive_only_functions": 192
+    },
+    {
+      "repo": "kmavrodis/noRAG-multiagent-doc-qna",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 366,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "kreneskyp/ix",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1331,
+      "indexed_direct_functions": 89,
+      "transitive_only_functions": 65
+    },
+    {
+      "repo": "kvyb/opentulpa",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4914,
+      "indexed_direct_functions": 32,
+      "transitive_only_functions": 2995
+    },
+    {
+      "repo": "langasync/langasync",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 641,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 51
+    },
+    {
+      "repo": "langchain-ai/open-swe",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4117,
+      "indexed_direct_functions": 10,
+      "transitive_only_functions": 14
+    },
+    {
+      "repo": "lastmile-ai/mcp-agent",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 4155,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "learntocloud/learn-to-cloud-app",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1717,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 3
+    },
+    {
+      "repo": "linora-u/AgentLoom",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6919,
+      "indexed_direct_functions": 43,
+      "transitive_only_functions": 4314
+    },
+    {
+      "repo": "lksnext-ai-lab/ai-core-tools",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4657,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 19
+    },
+    {
+      "repo": "llm-workflow-engine/llm-workflow-engine",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 892,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 73
+    },
+    {
+      "repo": "lxfight-s-Astrbot-Plugins/astrbot_plugin_livingmemory",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1566,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 31
+    },
+    {
+      "repo": "mann1x/claude-hooks",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 8808,
+      "indexed_direct_functions": 34,
+      "transitive_only_functions": 249
+    },
+    {
+      "repo": "manthanguptaa/water",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 2292,
+      "indexed_direct_functions": 10,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "marcgs/lob-agent-evaluation",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 128,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 9
+    },
+    {
+      "repo": "marieai/marie-ai",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 18280,
+      "indexed_direct_functions": 14,
+      "transitive_only_functions": 7
+    },
+    {
+      "repo": "maseval/MASEval",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4156,
+      "indexed_direct_functions": 46,
+      "transitive_only_functions": 14
+    },
+    {
+      "repo": "matthewhand/open-swarm",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3134,
+      "indexed_direct_functions": 196,
+      "transitive_only_functions": 141
+    },
+    {
+      "repo": "mattv8/ragtime",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 7777,
+      "indexed_direct_functions": 24,
+      "transitive_only_functions": 687
+    },
+    {
+      "repo": "mcasalaina/QuestionnaireAgent_v3",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 680,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 161
+    },
+    {
+      "repo": "mdhaarishussain/chaos-kitten",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 753,
+      "indexed_direct_functions": 10,
+      "transitive_only_functions": 63
+    },
+    {
+      "repo": "microsoft/Agent365-python",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 1490,
+      "indexed_direct_functions": 15,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1452,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 39
+    },
+    {
+      "repo": "microsoft/Sico",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6964,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 133
+    },
+    {
+      "repo": "microsoft/agent-governance-toolkit",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 25983,
+      "indexed_direct_functions": 28,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "microsoft/agent-lightning",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3215,
+      "indexed_direct_functions": 31,
+      "transitive_only_functions": 19
+    },
+    {
+      "repo": "microsoft/content-generation-solution-accelerator",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 724,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 40
+    },
+    {
+      "repo": "microsoft/content-processing-solution-accelerator",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2405,
+      "indexed_direct_functions": 12,
+      "transitive_only_functions": 13
+    },
+    {
+      "repo": "microsoft/simplechat",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 8259,
+      "indexed_direct_functions": 11,
+      "transitive_only_functions": 34
+    },
+    {
+      "repo": "microsoft/spec-to-agents",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 106,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 37
+    },
+    {
+      "repo": "mifunedev/orchestra",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1811,
+      "indexed_direct_functions": 20,
+      "transitive_only_functions": 111
+    },
+    {
+      "repo": "milvus-io/milvus-haystack",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 117,
+      "indexed_direct_functions": 11,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "mindroom-ai/mindroom",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 26535,
+      "indexed_direct_functions": 40,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "mixedbread-ai/mixedbread-ai-haystack",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 123,
+      "indexed_direct_functions": 41,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "mixseek/mixseek-core",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2645,
+      "indexed_direct_functions": 22,
+      "transitive_only_functions": 759
+    },
+    {
+      "repo": "mlflow/mlflow",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 30530,
+      "indexed_direct_functions": 150,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "mochow13/pydantic-ai-litellm",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 57,
+      "indexed_direct_functions": 11,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "modelscope/ms-agent",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 5804,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 2744
+    },
+    {
+      "repo": "mpfaffenberger/code_puppy",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 11496,
+      "indexed_direct_functions": 13,
+      "transitive_only_functions": 5524
+    },
+    {
+      "repo": "mpieniak01/Venom",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 13409,
+      "indexed_direct_functions": 11,
+      "transitive_only_functions": 398
+    },
+    {
+      "repo": "musicmonk42/The_Code_Factory_Working_V2",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 21087,
+      "indexed_direct_functions": 24,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "mutx-dev/mutx-dev",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6774,
+      "indexed_direct_functions": 20,
+      "transitive_only_functions": 97
+    },
+    {
+      "repo": "muyouzhi6/astrbot_plugin_gitee_aiimg",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1125,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 3
+    },
+    {
+      "repo": "muyouzhi6/astrbot_plugin_life_scheduler",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 111,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 9
+    },
+    {
+      "repo": "mxgoai/mxgo-core",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 941,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "mycustomai/ACES",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 711,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 10
+    },
+    {
+      "repo": "najeed/ai-agent-eval-harness",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3728,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 44
+    },
+    {
+      "repo": "nalamap/nalamap",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1675,
+      "indexed_direct_functions": 22,
+      "transitive_only_functions": 139
+    },
+    {
+      "repo": "nasa-jpl/rosa",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 265,
+      "indexed_direct_functions": 19,
+      "transitive_only_functions": 8
+    },
+    {
+      "repo": "nativ3ai/hermes-agent-camel",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 29667,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "neatlogs/neatlogs",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1415,
+      "indexed_direct_functions": 105,
+      "transitive_only_functions": 10
+    },
+    {
+      "repo": "neo4j-labs/agent-memory",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4808,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 14
+    },
+    {
+      "repo": "neul-labs/fast-langgraph",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 393,
+      "indexed_direct_functions": 17,
+      "transitive_only_functions": 3
+    },
+    {
+      "repo": "nolabs-ai/AgentUp",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2495,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 3
+    },
+    {
+      "repo": "notadev-iamaura/OneRAG",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6935,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 3014
+    },
+    {
+      "repo": "ob-labs/agentseek-api",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1963,
+      "indexed_direct_functions": 19,
+      "transitive_only_functions": 124
+    },
+    {
+      "repo": "oleksiijko/pmb",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3146,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "open-edge-platform/edge-ai-libraries",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 9928,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 18
+    },
+    {
+      "repo": "openagents-org/openagents",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 5852,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 4
+    },
+    {
+      "repo": "opinionated-systems/markspace",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 902,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "oracle/accelerated-data-science",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 8171,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 5512
+    },
+    {
+      "repo": "oracle/agent-spec",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2316,
+      "indexed_direct_functions": 84,
+      "transitive_only_functions": 13
+    },
+    {
+      "repo": "pathwaycom/pathway",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6418,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 16
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 10537,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 6
+    },
+    {
+      "repo": "pipeshub-ai/pipeshub-ai",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 81148,
+      "indexed_direct_functions": 41,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "pixell-global/sayou",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 829,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "posit-dev/py-shiny",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 4006,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "potpie-ai/potpie",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 7771,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 40
+    },
+    {
+      "repo": "pratikxpanda/agentskills-sdk",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 1153,
+      "indexed_direct_functions": 12,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "prebid/salesagent",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 14407,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 1234
+    },
+    {
+      "repo": "promptdriven/pdd",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 26577,
+      "indexed_direct_functions": 19,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "prospectio-ai/prospectio-api-mcp",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1108,
+      "indexed_direct_functions": 11,
+      "transitive_only_functions": 44
+    },
+    {
+      "repo": "pydantic/logfire",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 3473,
+      "indexed_direct_functions": 9,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "qbtrix/soul-protocol",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4108,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 35
+    },
+    {
+      "repo": "quantifylabs/aegis-memory",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 2194,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "raxe-ai/raxe-ce",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 8793,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "red-hat-data-services/agentic-starter-kits",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1606,
+      "indexed_direct_functions": 28,
+      "transitive_only_functions": 49
+    },
+    {
+      "repo": "redis-applied-ai/redis-sre-agent",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 8295,
+      "indexed_direct_functions": 53,
+      "transitive_only_functions": 3512
+    },
+    {
+      "repo": "redis-developer/langgraph-redis",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1351,
+      "indexed_direct_functions": 38,
+      "transitive_only_functions": 5
+    },
+    {
+      "repo": "respanai/respan",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4884,
+      "indexed_direct_functions": 40,
+      "transitive_only_functions": 15
+    },
+    {
+      "repo": "responsibleai/ASSERT",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3421,
+      "indexed_direct_functions": 25,
+      "transitive_only_functions": 29
+    },
+    {
+      "repo": "rhesis-ai/rhesis",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 15492,
+      "indexed_direct_functions": 59,
+      "transitive_only_functions": 92
+    },
+    {
+      "repo": "robertwhiffin/ai-slide-generator",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3240,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 42
+    },
+    {
+      "repo": "rocketride-org/rocketride-server",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 13566,
+      "indexed_direct_functions": 9,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "rte-france/BERTrend",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1444,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 87
+    },
+    {
+      "repo": "run-llama/llama_index",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 17923,
+      "indexed_direct_functions": 9,
+      "transitive_only_functions": 11
+    },
+    {
+      "repo": "saxenauts/persona",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 406,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "sentient-agi/ROMA",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3431,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 1463
+    },
+    {
+      "repo": "shihongDev/evalyn",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4717,
+      "indexed_direct_functions": 21,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "shotgun-sh/shotgun",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4363,
+      "indexed_direct_functions": 24,
+      "transitive_only_functions": 2055
+    },
+    {
+      "repo": "shyftlabs/continuum",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 4841,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "siddsachar/row-bot",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 12030,
+      "indexed_direct_functions": 134,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "skillrepos/ai-aip",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 81,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 5
+    },
+    {
+      "repo": "skynetcmd/m3-memory",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6527,
+      "indexed_direct_functions": 12,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "slimeslab/ComProScanner",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1216,
+      "indexed_direct_functions": 16,
+      "transitive_only_functions": 39
+    },
+    {
+      "repo": "snowsky/yourfinanceworks",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 10064,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 5506
+    },
+    {
+      "repo": "soliplex/soliplex",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2641,
+      "indexed_direct_functions": 23,
+      "transitive_only_functions": 7
+    },
+    {
+      "repo": "sondera-ai/sondera-harness-python",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1455,
+      "indexed_direct_functions": 40,
+      "transitive_only_functions": 27
+    },
+    {
+      "repo": "splunk/splunk-sdk-python",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1482,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "spyrae/kronos-agent-os",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4566,
+      "indexed_direct_functions": 92,
+      "transitive_only_functions": 1451
+    },
+    {
+      "repo": "srtab/daiv",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 5805,
+      "indexed_direct_functions": 35,
+      "transitive_only_functions": 766
+    },
+    {
+      "repo": "stackitcloud/rag-template",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1138,
+      "indexed_direct_functions": 28,
+      "transitive_only_functions": 29
+    },
+    {
+      "repo": "stair-lab/kg-gen",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 225,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 3
+    },
+    {
+      "repo": "strands-agents/tools",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2157,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 22
+    },
+    {
+      "repo": "suitenumerique/conversations",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1824,
+      "indexed_direct_functions": 12,
+      "transitive_only_functions": 99
+    },
+    {
+      "repo": "sunbeam-labs/sunbeam",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 147,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 9
+    },
+    {
+      "repo": "superlinked/sie",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 10238,
+      "indexed_direct_functions": 60,
+      "transitive_only_functions": 5
+    },
+    {
+      "repo": "swarm-ai-research/swarm",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 15009,
+      "indexed_direct_functions": 257,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "synaptent/aragora",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 324905,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "tandemai-inc/rdkit-mcp-server",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 183,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 2
+    },
+    {
+      "repo": "temporalio/samples-python",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1307,
+      "indexed_direct_functions": 61,
+      "transitive_only_functions": 227
+    },
+    {
+      "repo": "the-omics-os/lobster",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 14423,
+      "indexed_direct_functions": 65,
+      "transitive_only_functions": 124
+    },
+    {
+      "repo": "theexperiencecompany/gaia",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 19037,
+      "indexed_direct_functions": 139,
+      "transitive_only_functions": 5613
+    },
+    {
+      "repo": "tigergraph/graphrag",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1310,
+      "indexed_direct_functions": 15,
+      "transitive_only_functions": 75
+    },
+    {
+      "repo": "timbal-ai/timbal",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 8713,
+      "indexed_direct_functions": 36,
+      "transitive_only_functions": 6
+    },
+    {
+      "repo": "timothy-odofin/agenthub-be",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3127,
+      "indexed_direct_functions": 24,
+      "transitive_only_functions": 30
+    },
+    {
+      "repo": "tinyfish-io/tinyfish-web-agent-integrations",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 151,
+      "indexed_direct_functions": 5,
+      "transitive_only_functions": 25
+    },
+    {
+      "repo": "tisu19021997/langclaw",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1295,
+      "indexed_direct_functions": 15,
+      "transitive_only_functions": 323
+    },
+    {
+      "repo": "tjni/langgraph-checkpoint-mysql",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 439,
+      "indexed_direct_functions": 175,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "traceloop/openllmetry",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 5082,
+      "indexed_direct_functions": 129,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "trpc-group/trpc-agent-python",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 15738,
+      "indexed_direct_functions": 16,
+      "transitive_only_functions": 42
+    },
+    {
+      "repo": "truera/trulens",
+      "any_llm_call_detected": true,
+      "graph_status": "unusable",
+      "downstream_detected": null,
+      "total_functions": 4215,
+      "indexed_direct_functions": 26,
+      "transitive_only_functions": null
+    },
+    {
+      "repo": "ui-insight/vandalizer",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6108,
+      "indexed_direct_functions": 27,
+      "transitive_only_functions": 423
+    },
+    {
+      "repo": "unoplat/unoplat-code-confluence",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1641,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 29
+    },
+    {
+      "repo": "urstory/urstory-rag",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1158,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 55
+    },
+    {
+      "repo": "usemoss/moss",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1212,
+      "indexed_direct_functions": 8,
+      "transitive_only_functions": 5
+    },
+    {
+      "repo": "vcoderun/acpkit",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2713,
+      "indexed_direct_functions": 32,
+      "transitive_only_functions": 60
+    },
+    {
+      "repo": "vectorize-io/hindsight",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 14142,
+      "indexed_direct_functions": 9,
+      "transitive_only_functions": 14
+    },
+    {
+      "repo": "virattt/ai-hedge-fund",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 526,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "vndee/local-talking-llm",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 35,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "volcengine/veadk-python",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 5628,
+      "indexed_direct_functions": 2,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "vstorm-co/memv",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 686,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 45
+    },
+    {
+      "repo": "vstorm-co/pydantic-ai-backend",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2313,
+      "indexed_direct_functions": 9,
+      "transitive_only_functions": 1
+    },
+    {
+      "repo": "vstorm-co/pydantic-ai-shields",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 123,
+      "indexed_direct_functions": 56,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "vstorm-co/pydantic-ai-todo",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 407,
+      "indexed_direct_functions": 3,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "vstorm-co/pydantic-deepagents",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 4525,
+      "indexed_direct_functions": 32,
+      "transitive_only_functions": 1447
+    },
+    {
+      "repo": "weaviate/elysia",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 755,
+      "indexed_direct_functions": 16,
+      "transitive_only_functions": 241
+    },
+    {
+      "repo": "wshobson/maverick-mcp",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2048,
+      "indexed_direct_functions": 4,
+      "transitive_only_functions": 355
+    },
+    {
+      "repo": "xt765/mermaid-trace",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 272,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "yaalalabs/agent-kernel",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 3501,
+      "indexed_direct_functions": 33,
+      "transitive_only_functions": 37
+    },
+    {
+      "repo": "yifanfeng97/Hyper-Extract",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 749,
+      "indexed_direct_functions": 24,
+      "transitive_only_functions": 53
+    },
+    {
+      "repo": "youware-labs/pai-agent-sdk",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 2133,
+      "indexed_direct_functions": 10,
+      "transitive_only_functions": 85
+    },
+    {
+      "repo": "yueguobin/gns3-copilot",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1362,
+      "indexed_direct_functions": 10,
+      "transitive_only_functions": 107
+    },
+    {
+      "repo": "yusufkaraaslan/Skill_Seekers",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": false,
+      "total_functions": 7081,
+      "indexed_direct_functions": 1,
+      "transitive_only_functions": 0
+    },
+    {
+      "repo": "zach-blumenfeld/graph-nd",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 198,
+      "indexed_direct_functions": 10,
+      "transitive_only_functions": 4
+    },
+    {
+      "repo": "zbambergerNLP/state-of-thoughts",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1059,
+      "indexed_direct_functions": 19,
+      "transitive_only_functions": 3
+    },
+    {
+      "repo": "zenml-io/kitaru",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 6936,
+      "indexed_direct_functions": 68,
+      "transitive_only_functions": 12
+    },
+    {
+      "repo": "zhongyu09/openchatbi",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 1276,
+      "indexed_direct_functions": 24,
+      "transitive_only_functions": 179
+    },
+    {
+      "repo": "zyhuang-gif/agent_project",
+      "any_llm_call_detected": true,
+      "graph_status": "usable",
+      "downstream_detected": true,
+      "total_functions": 690,
+      "indexed_direct_functions": 6,
+      "transitive_only_functions": 44
+    }
+  ],
+  "inputs": {
+    "decisions": {
+      "path": "pipeline\\artifacts\\test_code_ratio\\2026-12-12-observed-decisions-v1\\report.json",
+      "sha256": "caca264faef660d9bec9799aed77c57400c004fdfefae7a5520f58332752096b"
+    },
+    "calls": {
+      "path": "pipeline\\artifacts\\response_guardrail_slices\\2026-11-04-v1\\calls.csv",
+      "sha256": "403a11c2b0fa6ec357b8d86e49db7dfc01624c25481946db0e0394986216f929"
+    },
+    "invokers": {
+      "path": "pipeline\\artifacts\\llm_invokers_all.csv",
+      "sha256": "7bfdbd006fd43c6d86e74a020a390d542b2a8bb1ab0bbac1600a2e9103a86a50"
+    },
+    "health": {
+      "path": "pipeline\\artifacts\\call_graph_health.csv",
+      "sha256": "e51e36fb0d3c0ee7ebe9b5d6af7052e466708997e870ff26f5926c6d3cb618cd"
+    }
+  }
+}
