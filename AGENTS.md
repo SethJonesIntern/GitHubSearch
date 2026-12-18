@@ -9,14 +9,90 @@ The full Stage-5 run is done (1,033 of 1,055 processed). Current work: data qual
 test-to-code traceability. This file is the single handoff: keep it current instead of
 writing dated `HANDOFF_*.md` files.
 
-## Resume here — guardrail findings and laptop handoff (2026-11-12)
+## Resume here — laptop handoff (2026-12-18)
 
 **Read this section before the historical September inventory below.** Work is on
-`codex/invoker-result-checks`, remote `origin` =
-`https://github.com/SethJonesIntern/GitHubSearch`. Pull this branch on the laptop;
-do not re-clone or download the 107 GB clone tree. This handoff and the accompanying
-tracked evidence are sufficient to inspect the current findings and prepare human
-sampling. Full-corpus source/slice regeneration still needs the PC.
+`tool-detector-development` at `https://github.com/SethJonesIntern/GitHubSearch`.
+Use Git LFS for the two large tracked CSVs. The tracked evidence supports
+review and sampling. The private laptop package supplies local indexes,
+slices, mapping outputs and drafts. Keep its local Git exclusions in place
+before restoring drafts. Keep credentials separate. Full source reruns need
+the PC or a separate copy of `pipeline/repos` (113 GB). The older
+`codex/invoker-result-checks` branch covers the November findings.
+
+### Tool detector development (2026-12-17)
+
+`pipeline/tool_binding_strategies.py` indexes binding APIs under the 18 observed
+framework families using the F3 grouping. There are 41 API entries across 16
+families. Mem0 and GraphRAG have no verified binding route in the dictionary.
+Each documented API identifies its tool argument or decorated function and
+the object carrying the configuration. Entries guide backward tracing from
+a call site. The trace marks exact API matches separately from syntactic leads.
+
+On `tool-detector-development`, start with decorated Python functions and
+methods in the frozen revisions of all 396 retained applications. Run
+`py -3.14 -B -m pipeline.tool_decorators --output NEW.json`. Git prefilters
+tracked Python files containing the case-insensitive literal `tool` or a
+keyword-free dictionary name. The current dictionary includes the original eight
+exact final names plus `kernel_function`, `ai_function`, `tool_plain`, and
+`register_tool`. Keyword and dictionary matches may overlap. Same-file
+import aliases provide additional review leads. The v1 artifact below predates
+the expanded dictionary. The AST
+screen checks the last name of each decorator callable, including decorator
+factories. Stacked matches share one definition record. Same-file aliased
+from-imports with a matching original name are additional review leads and
+may be shadowed. The output records snapshot, path, qualified name, definition
+and decorator lines, code context, and parse failures. Examples and vendored
+copies can carry the production label.
+
+`pipeline/artifacts/test_code_ratio/2026-12-17-tool-decorators-v1.json`
+records 10,195 keyword-matched definitions in 265 repositories (8,017
+production-labelled, 2,109 test support, 69 test). Two additional alias-only
+leads occur in the same 265 repositories. Of 260,070 tracked Python files,
+64,056 passed the keyword prefilter and 80 of those could not be parsed.
+Three focused synthetic tests cover decorator naming, stacking and aliases.
+
+The expanded `2026-12-17-tool-decorators-v2.json` has 10,514 candidate
+definitions in 272 of 396 repositories. It includes 8,461 exact dictionary
+matches, 2,052 additional keyword matches and one alias-only lead. This
+candidate frame includes handlers, instrumentation, tests and examples.
+
+Run `py -3.14 -B -m pipeline.tool_binding_trace --output NEW.json` to
+trace the v2 inventory through static bindings and direct arguments.
+The current `2026-12-17-tool-binding-trace-v2.json` checks the original call
+manifest hashes with newline normalization. All 5,837 call locations matched.
+The scan encountered 78 unparseable files. Of 1,374 definitions with binding
+or direct-argument evidence, 257 link to 237 retained calls in 39 repositories
+(384 distinct pairs). Of those calls, 71 have a documented API binding match,
+27 have explicit call arguments and 139 rely on inferred bindings. The JSON
+`method` field preserves the saved frame label. For 18 linked calls the
+innermost function name differs. Use source spans for method attribution.
+1,117 definitions have binding evidence only and 9,140 have no link found.
+
+Within each repository, index `definitions` by the numeric keys in a binding's
+`tools` object, and `bindings` by the indices in each call. Trace steps record
+file, line and conditional status. Full AST spans distinguish chained calls.
+Dynamic providers and unresolved expressions stay attached to source slots.
+Explicit tool arguments take priority in this screen. Check framework semantics,
+scope, restrictions, indirect mutations, branch merges, factory parameters and
+receiver identity before inferring availability. Review syntactic leads for
+out-of-scope APIs. Missing links include unsupported flows and undecorated tools.
+
+**Independent binding inventory (2026-12-17).** Run
+`py -3.14 -B -m pipeline.tool_binding_inventory --output NEW.json`.
+The producer searches the retained revisions from the scope decisions,
+then compares source spans against the v2 trace. See
+`pipeline/artifacts/test_code_ratio/2026-12-17-tool-binding-inventory-v1.json`.
+Of 260,070 tracked Python files, 69,624 went through the AST screen and 81
+failed to parse. The 4,201 candidate binding sites across 265 repositories
+include 1,413 documented API matches and 2,788 inferred matches. These counts
+include tests, examples and potential framework collisions. A further 13,132
+keyword-only hits need review. Of 5,837 retained call sites, 83 supply a named
+argument directly and 453 link to an earlier binding. Of these 536, 237 had
+a prior decorated-definition link. Among the other 299, 160 have a nonempty
+collection or a function, 16 explicitly empty or None and 123 unresolved.
+An unpacked options argument can hide additional tools. Site and call counts
+measure syntax and static links, with applicability and effective access pending.
 
 ### Paper scope-cut branch (2026-12-12)
 

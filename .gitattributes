@@ -1,3 +1,4 @@
 pipeline/artifacts/llm_invokers_all.csv filter=lfs diff=lfs merge=lfs -text
 pipeline/artifacts/llm_tests_all.csv filter=lfs diff=lfs merge=lfs -text
 /pipeline/artifacts/llm_invokers_all.csv filter=lfs diff=lfs merge=lfs -text
+/pipeline/artifacts/test_code_ratio/2026-12-17-retained-ratio-distribution-v1/repositories.csv -text
