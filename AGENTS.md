@@ -11,13 +11,16 @@ writing dated `HANDOFF_*.md` files.
 
 ## Resume here — laptop handoff (2026-12-18)
 
+**Restoring the Windows kit?** Follow [RESTORE-KIT.md](RESTORE-KIT.md)
+before moving any files. The full kit includes the application repositories.
+
 **Read this section before the historical September inventory below.** Work is on
 `tool-detector-development` at `https://github.com/SethJonesIntern/GitHubSearch`.
 Use Git LFS for the two large tracked CSVs. The tracked evidence supports
 review and sampling. The private laptop package supplies local indexes,
 slices, mapping outputs and drafts. Keep its local Git exclusions in place
 before restoring drafts. Keep credentials separate. Full source reruns need
-the PC or a separate copy of `pipeline/repos` (113 GB). The older
+the restored `pipeline/repos` tree (113 GB). The older
 `codex/invoker-result-checks` branch covers the November findings.
 
 ### Tool detector development (2026-12-17)
